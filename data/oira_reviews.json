@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T20:25:16Z",
-  "count": 181,
+  "generated_at": "2026-11-29T20:45:12Z",
+  "count": 180,
   "reviews": [
     {
       "rin": "3150-AL53",
@@ -1261,15 +1261,6 @@
       "received_date": "2026-08-27",
       "rrid": "1357163",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1357163"
-    },
-    {
-      "rin": "1117-AB40",
-      "agency_code": "1117",
-      "agency": "DOJ/DEA",
-      "title": "Special Registrations for Telemedicine and Limited State Telemedicine Registrations",
-      "received_date": "2026-08-25",
-      "rrid": "1510512",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1510512"
     },
     {
       "rin": "1615-AD00",
