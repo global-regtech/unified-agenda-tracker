@@ -1,7 +1,106 @@
 {
-  "generated_at": "2026-12-01T02:48:45Z",
-  "count": 180,
+  "generated_at": "2026-12-02T11:02:02Z",
+  "count": 185,
   "reviews": [
+    {
+      "rin": "1105-AB85",
+      "agency_code": "1105",
+      "agency": "DOJ/LA",
+      "title": "Policy Regarding Obtaining Information from, or Records of, Members of the News Media; and Regarding Questioning, Arresting, or Charging Members of the News Media",
+      "received_date": "2026-12-01",
+      "rrid": "1612612",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1612612"
+    },
+    {
+      "rin": "1093-AA31",
+      "agency_code": "1093",
+      "agency": "DOI/OS",
+      "title": "Defense Production Act Implementing Regulations",
+      "received_date": "2026-12-01",
+      "rrid": "1615518",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1615518"
+    },
+    {
+      "rin": "0955-AA10",
+      "agency_code": "0955",
+      "agency": "HHS/ONC",
+      "title": "Health Data, Technology, and Interoperability: Application Programming Interfaces and Information Blocking",
+      "received_date": "2026-12-01",
+      "rrid": "1615217",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1615217"
+    },
+    {
+      "rin": "0790-AM05",
+      "agency_code": "0790",
+      "agency": "DOW/OS",
+      "title": "Implementation of HAVANA Act of 2021; Amendment of Eligibility Date",
+      "received_date": "2026-12-01",
+      "rrid": "1615514",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1615514"
+    },
+    {
+      "rin": "0938-AW15",
+      "agency_code": "0938",
+      "agency": "HHS/CMS",
+      "title": "Hospital Inpatient Prospective Payment Systems for Acute Care Hospitals; the Long-Term Care Hospital Prospective Payment System; and FY 2028 Rates (CMS-1874)",
+      "received_date": "2026-12-01",
+      "rrid": "1615512",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1615512"
+    },
+    {
+      "rin": "2105-AF35",
+      "agency_code": "2105",
+      "agency": "DOT/OST",
+      "title": "Airline Obligations to Accommodate Air Travelers with Disabilities Using Wheelchairs",
+      "received_date": "2026-11-30",
+      "rrid": "1615219",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1615219"
+    },
+    {
+      "rin": "2590-AB23",
+      "agency_code": "2590",
+      "agency": "FHFA",
+      "title": "Suspended Counterparty Program Amendment",
+      "received_date": "2026-11-30",
+      "rrid": "1615218",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1615218"
+    },
+    {
+      "rin": "0910-ZE12",
+      "agency_code": "0910",
+      "agency": "HHS/FDA",
+      "title": "Recommendations To Reduce the Risk of Transmission of Disease Agents Associated with Sepsis by Human Cells, Tissues, and Cellular and Tissue-Based Products (HCT/Ps)",
+      "received_date": "2026-11-30",
+      "rrid": "1615212",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1615212"
+    },
+    {
+      "rin": "0910-ZE13",
+      "agency_code": "0910",
+      "agency": "HHS/FDA",
+      "title": "Recommendations To Reduce the Risk of Transmission of Mycobacterium tuberculosis (Mtb) by Human Cells, Tissues, and Cellular and Tissue-Based Products (HCT/Ps)",
+      "received_date": "2026-11-30",
+      "rrid": "1615213",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1615213"
+    },
+    {
+      "rin": "3060-AM59",
+      "agency_code": "3060",
+      "agency": "FCC",
+      "title": "Auctioning the 2690-2800 MHz Band, GN Docket No. 27-XXX",
+      "received_date": "2026-11-30",
+      "rrid": "1612813",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1612813"
+    },
+    {
+      "rin": "3060-AM58",
+      "agency_code": "3060",
+      "agency": "FCC",
+      "title": "Implementation of the Mystic Alerts Act, PS Docket No. 26-XXX",
+      "received_date": "2026-11-30",
+      "rrid": "1612812",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1612812"
+    },
     {
       "rin": "3150-AL53",
       "agency_code": "3150",
@@ -390,15 +489,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1599618"
     },
     {
-      "rin": "1004-ZB08",
-      "agency_code": "1004",
-      "agency": "DOI/BLM",
-      "title": "Intent to Prepare an EIS and to Amend the RMPs for the Yuma F.O., Calif. Desert Conservation Area (including the Imperial Sand Dunes Rec. Area) for the Proposed Ironwood Transmission Line, AZ and CA",
-      "received_date": "2026-11-18",
-      "rrid": "1602264",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1602264"
-    },
-    {
       "rin": "4030-ZA02",
       "agency_code": "4030",
       "agency": "FSOC",
@@ -730,15 +820,6 @@
       "received_date": "2026-11-03",
       "rrid": "1589014",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1589014"
-    },
-    {
-      "rin": "0970-AD51",
-      "agency_code": "0970",
-      "agency": "HHS/ACF",
-      "title": "Increasing the Limit for Nonrecurring Adoption Expenses",
-      "received_date": "2026-11-02",
-      "rrid": "1589017",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1589017"
     },
     {
       "rin": "1120-AB71",
@@ -1074,15 +1155,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1545967"
     },
     {
-      "rin": "0503-AA93",
-      "agency_code": "0503",
-      "agency": "USDA/AgSEC",
-      "title": "Research and Higher Education Grants",
-      "received_date": "2026-09-28",
-      "rrid": "1530365",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1530365"
-    },
-    {
       "rin": "1210-ZA38",
       "agency_code": "1210",
       "agency": "DOL/EBSA",
@@ -1353,15 +1425,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1452363"
     },
     {
-      "rin": "0910-ZD60",
-      "agency_code": "0910",
-      "agency": "HHS/FDA",
-      "title": "White Paper: Proposed Definition of Ultra-Processed Food",
-      "received_date": "2026-08-03",
-      "rrid": "1495413",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1495413"
-    },
-    {
       "rin": "1105-AB70",
       "agency_code": "1105",
       "agency": "DOJ/LA",
@@ -1398,15 +1461,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1475164"
     },
     {
-      "rin": "1018-BI75",
-      "agency_code": "1018",
-      "agency": "DOI/FWS",
-      "title": "Endangered and Threatened Wildlife and Plants; Interagency Cooperation",
-      "received_date": "2026-07-22",
-      "rrid": "1475162",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1475162"
-    },
-    {
       "rin": "0648-BN79",
       "agency_code": "0648",
       "agency": "DOC/NOAA",
@@ -1416,13 +1470,13 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1475166"
     },
     {
-      "rin": "0584-AF17",
-      "agency_code": "0584",
-      "agency": "USDA/FNA",
-      "title": "Child Nutrition Programs: Aligning Program Requirements with the 2025-2030 Dietary Guidelines for Americans",
-      "received_date": "2026-07-20",
-      "rrid": "1470212",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1470212"
+      "rin": "1018-BI75",
+      "agency_code": "1018",
+      "agency": "DOI/FWS",
+      "title": "Endangered and Threatened Wildlife and Plants; Interagency Cooperation",
+      "received_date": "2026-07-22",
+      "rrid": "1475162",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1475162"
     },
     {
       "rin": "2120-AL82",
@@ -1432,15 +1486,6 @@
       "received_date": "2026-07-10",
       "rrid": "1457213",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1457213"
-    },
-    {
-      "rin": "0910-AI05",
-      "agency_code": "0910",
-      "agency": "HHS/FDA",
-      "title": "Administrative Detention of Tobacco Products",
-      "received_date": "2026-07-09",
-      "rrid": "1459664",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1459664"
     },
     {
       "rin": "3170-ZA54",
