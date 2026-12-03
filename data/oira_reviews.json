@@ -1,7 +1,79 @@
 {
-  "generated_at": "2026-12-02T11:02:02Z",
-  "count": 185,
+  "generated_at": "2026-12-03T15:10:26Z",
+  "count": 184,
   "reviews": [
+    {
+      "rin": "1125-AB28",
+      "agency_code": "1125",
+      "agency": "DOJ/EOIR",
+      "title": "Office of the Chief Administrative Hearing Officer, Review Procedures for Cases Arising Under INA 274B, 8 U.S.C. 1324b",
+      "received_date": "2026-12-02",
+      "rrid": "1615519",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1615519"
+    },
+    {
+      "rin": "0970-AD33",
+      "agency_code": "0970",
+      "agency": "HHS/ACF",
+      "title": "Enhancing Child Support Enforcement to Improve Outcomes for Unborn Children and Women",
+      "received_date": "2026-12-02",
+      "rrid": "1617618",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1617618"
+    },
+    {
+      "rin": "0648-BO31",
+      "agency_code": "0648",
+      "agency": "DOC/NOAA",
+      "title": "Amendment 19 to the Fishery Management Plan for the Shrimp Fishery of the Gulf (Shrimp FMP): Shrimp Permit Moratorium",
+      "received_date": "2026-12-02",
+      "rrid": "1615215",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1615215"
+    },
+    {
+      "rin": "1004-ZB11",
+      "agency_code": "1004",
+      "agency": "DOI/BLM",
+      "title": "MOU Between Association of Fish and Wildlife Agencies, Et al. and the U.S. Department of the Interior, USDA Forest Service, and U.S. Army Corps of  Engineers, U.S. Department of the Army",
+      "received_date": "2026-12-02",
+      "rrid": "1604762",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1604762"
+    },
+    {
+      "rin": "0925-ZA30",
+      "agency_code": "0925",
+      "agency": "HHS/NIH",
+      "title": "Cap on the Number of NIH Research Project Grants that Individuals Can Simultaneously Serve on as Principal Investigators or Multi-Principal Investigators",
+      "received_date": "2026-12-02",
+      "rrid": "1617613",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1617613"
+    },
+    {
+      "rin": "1004-AE82",
+      "agency_code": "1004",
+      "agency": "DOI/BLM",
+      "title": "Grazing Administration-Exclusive of Alaska",
+      "received_date": "2026-12-02",
+      "rrid": "1615517",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1615517"
+    },
+    {
+      "rin": "0970-AD10",
+      "agency_code": "0970",
+      "agency": "HHS/ACF",
+      "title": "Office of Refugee Resettlement Child Abuse and Neglect Investigations Rule",
+      "received_date": "2026-12-02",
+      "rrid": "1617614",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1617614"
+    },
+    {
+      "rin": "2040-AG10",
+      "agency_code": "2040",
+      "agency": "EPA/OW",
+      "title": "Clean Water Act Effluent Limitations Guidelines and Standards for PFAS Manufacturers Under the Organic Chemicals, Plastics and Synthetic Fibers Point Source Category",
+      "received_date": "2026-12-02",
+      "rrid": "1612617",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1612617"
+    },
     {
       "rin": "1105-AB85",
       "agency_code": "1105",
@@ -10,15 +82,6 @@
       "received_date": "2026-12-01",
       "rrid": "1612612",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1612612"
-    },
-    {
-      "rin": "1093-AA31",
-      "agency_code": "1093",
-      "agency": "DOI/OS",
-      "title": "Defense Production Act Implementing Regulations",
-      "received_date": "2026-12-01",
-      "rrid": "1615518",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1615518"
     },
     {
       "rin": "0955-AA10",
@@ -84,15 +147,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1615213"
     },
     {
-      "rin": "3060-AM59",
-      "agency_code": "3060",
-      "agency": "FCC",
-      "title": "Auctioning the 2690-2800 MHz Band, GN Docket No. 27-XXX",
-      "received_date": "2026-11-30",
-      "rrid": "1612813",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1612813"
-    },
-    {
       "rin": "3060-AM58",
       "agency_code": "3060",
       "agency": "FCC",
@@ -100,6 +154,15 @@
       "received_date": "2026-11-30",
       "rrid": "1612812",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1612812"
+    },
+    {
+      "rin": "3060-AM59",
+      "agency_code": "3060",
+      "agency": "FCC",
+      "title": "Auctioning the 2690-2800 MHz Band, GN Docket No. 27-XXX",
+      "received_date": "2026-11-30",
+      "rrid": "1612813",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1612813"
     },
     {
       "rin": "3150-AL53",
@@ -327,15 +390,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1607669"
     },
     {
-      "rin": "3038-AF65",
-      "agency_code": "3038",
-      "agency": "CFTC",
-      "title": "Prediction Markets; Public Interest Determinations",
-      "received_date": "2026-11-20",
-      "rrid": "1607266",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1607266"
-    },
-    {
       "rin": "3084-ZA04",
       "agency_code": "3084",
       "agency": "FTC",
@@ -552,24 +606,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1602265"
     },
     {
-      "rin": "2120-AM45",
-      "agency_code": "2120",
-      "agency": "DOT/FAA",
-      "title": "Population Exposure Analysis Burden Reducing Clarification",
-      "received_date": "2026-11-16",
-      "rrid": "1594163",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1594163"
-    },
-    {
-      "rin": "2120-AM44",
-      "agency_code": "2120",
-      "agency": "DOT/FAA",
-      "title": "Ground Safety Requirements Exception for Commercial Sites Located on Federal Launch or Reentry Sites",
-      "received_date": "2026-11-16",
-      "rrid": "1594162",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1594162"
-    },
-    {
       "rin": "0970-AD07",
       "agency_code": "0970",
       "agency": "HHS/ACF",
@@ -622,6 +658,24 @@
       "received_date": "2026-11-13",
       "rrid": "1599612",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1599612"
+    },
+    {
+      "rin": "1557-AF52",
+      "agency_code": "1557",
+      "agency": "TREAS/OCC",
+      "title": "Regulatory Capital Rule: Category I and II Banking Organizations, Banking Organizations with Significant Trading Activity, and Optional Adoption for Other Banking Organizations",
+      "received_date": "2026-11-13",
+      "rrid": "1599615",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1599615"
+    },
+    {
+      "rin": "1557-AF49",
+      "agency_code": "1557",
+      "agency": "TREAS/OCC",
+      "title": "Regulatory Capital Rules: Regulatory Capital and Standardized Approach for Risk-weighted Assets",
+      "received_date": "2026-11-13",
+      "rrid": "1599614",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1599614"
     },
     {
       "rin": "0970-AD30",
@@ -694,24 +748,6 @@
       "received_date": "2026-11-10",
       "rrid": "1599163",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1599163"
-    },
-    {
-      "rin": "3046-AB37",
-      "agency_code": "3046",
-      "agency": "EEOC",
-      "title": "Rescission of EEO-1, EEO-2, EEO-3, EEO-4. EEO-5, And Reporting Requirement Under Title VII, the ADA, GINA, and the PWFA  [TCJA]",
-      "received_date": "2026-11-09",
-      "rrid": "1596570",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1596570"
-    },
-    {
-      "rin": "1004-ZB10",
-      "agency_code": "1004",
-      "agency": "DOI/BLM",
-      "title": "Notice of Intent to Prepare Resource Management Plans in Southern Utah and an Associated Environmental Impact Statement",
-      "received_date": "2026-11-09",
-      "rrid": "1596566",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1596566"
     },
     {
       "rin": "2130-AD65",
@@ -804,15 +840,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1591867"
     },
     {
-      "rin": "3235-AN48",
-      "agency_code": "3235",
-      "agency": "SEC",
-      "title": "Amendments to Broker-Dealer Financial Responsibility and Recordkeeping and Reporting Rules Regarding Crypto Assets",
-      "received_date": "2026-11-03",
-      "rrid": "1571318",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1571318"
-    },
-    {
       "rin": "0648-BO68",
       "agency_code": "0648",
       "agency": "DOC/NOAA",
@@ -847,15 +874,6 @@
       "received_date": "2026-11-02",
       "rrid": "1583562",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1583562"
-    },
-    {
-      "rin": "3038-AF84",
-      "agency_code": "3038",
-      "agency": "CFTC",
-      "title": "Regulation Customer Protection and Identification",
-      "received_date": "2026-11-02",
-      "rrid": "1586013",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1586013"
     },
     {
       "rin": "0572-AC72",
@@ -1065,15 +1083,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1541662"
     },
     {
-      "rin": "1615-AD25",
-      "agency_code": "1615",
-      "agency": "DHS/USCIS",
-      "title": "Amending the Premium Processing Timeframe",
-      "received_date": "2026-10-13",
-      "rrid": "1563462",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1563462"
-    },
-    {
       "rin": "0625-AB33",
       "agency_code": "0625",
       "agency": "DOC/ITA",
@@ -1281,15 +1290,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1523068"
     },
     {
-      "rin": "3076-AA32",
-      "agency_code": "3076",
-      "agency": "FMCS",
-      "title": "Federal Sector Labor Arbitration Requests",
-      "received_date": "2026-09-02",
-      "rrid": "1522863",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1522863"
-    },
-    {
       "rin": "0910-AI42",
       "agency_code": "0910",
       "agency": "HHS/FDA",
@@ -1315,15 +1315,6 @@
       "received_date": "2026-08-27",
       "rrid": "1500912",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1500912"
-    },
-    {
-      "rin": "2126-AC63",
-      "agency_code": "2126",
-      "agency": "DOT/FMCSA",
-      "title": "Transparency in Property Broker Transactions",
-      "received_date": "2026-08-27",
-      "rrid": "1515365",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1515365"
     },
     {
       "rin": "3037-AA24",
@@ -1461,15 +1452,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1475164"
     },
     {
-      "rin": "0648-BN79",
-      "agency_code": "0648",
-      "agency": "DOC/NOAA",
-      "title": "Endangered and Threatened Wildlife and Plants; Interagency Cooperation Regulations",
-      "received_date": "2026-07-22",
-      "rrid": "1475166",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1475166"
-    },
-    {
       "rin": "1018-BI75",
       "agency_code": "1018",
       "agency": "DOI/FWS",
@@ -1477,6 +1459,15 @@
       "received_date": "2026-07-22",
       "rrid": "1475162",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1475162"
+    },
+    {
+      "rin": "0648-BN79",
+      "agency_code": "0648",
+      "agency": "DOC/NOAA",
+      "title": "Endangered and Threatened Wildlife and Plants; Interagency Cooperation Regulations",
+      "received_date": "2026-07-22",
+      "rrid": "1475166",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1475166"
     },
     {
       "rin": "2120-AL82",
