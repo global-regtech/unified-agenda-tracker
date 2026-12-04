@@ -1,7 +1,52 @@
 {
-  "generated_at": "2026-12-03T15:10:26Z",
-  "count": 184,
+  "generated_at": "2026-12-04T21:03:17Z",
+  "count": 185,
   "reviews": [
+    {
+      "rin": "3150-ZA36",
+      "agency_code": "3150",
+      "agency": "NRC",
+      "title": "NRC White Paper, \"Preparing for Scaled Deployment of Mass-Manufactured Fusion Machines\"",
+      "received_date": "2026-12-03",
+      "rrid": "1618066",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1618066"
+    },
+    {
+      "rin": "1545-BS00",
+      "agency_code": "1545",
+      "agency": "TREAS/IRS",
+      "title": "Election for Trump accounts contribution pilot program",
+      "received_date": "2026-12-03",
+      "rrid": "1617620",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1617620"
+    },
+    {
+      "rin": "1545-BR85",
+      "agency_code": "1545",
+      "agency": "TREAS/IRS",
+      "title": "Guidance Related to Foreign Derived Deduction Eligible Income and Net CFC Tested Income Under Section 250",
+      "received_date": "2026-12-03",
+      "rrid": "1615513",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1615513"
+    },
+    {
+      "rin": "0607-AA76",
+      "agency_code": "0607",
+      "agency": "DOC/CENSUS",
+      "title": "Decennial Census of the Population of Americans; Residence Criteria",
+      "received_date": "2026-12-03",
+      "rrid": "1615516",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1615516"
+    },
+    {
+      "rin": "0607-AA75",
+      "agency_code": "0607",
+      "agency": "DOC/CENSUS",
+      "title": "Decennial Census of the Population of Americans; Regulations for Demographic Questions",
+      "received_date": "2026-12-03",
+      "rrid": "1615515",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1615515"
+    },
     {
       "rin": "1125-AB28",
       "agency_code": "1125",
@@ -147,15 +192,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1615213"
     },
     {
-      "rin": "3060-AM58",
-      "agency_code": "3060",
-      "agency": "FCC",
-      "title": "Implementation of the Mystic Alerts Act, PS Docket No. 26-XXX",
-      "received_date": "2026-11-30",
-      "rrid": "1612812",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1612812"
-    },
-    {
       "rin": "3060-AM59",
       "agency_code": "3060",
       "agency": "FCC",
@@ -163,6 +199,15 @@
       "received_date": "2026-11-30",
       "rrid": "1612813",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1612813"
+    },
+    {
+      "rin": "3060-AM58",
+      "agency_code": "3060",
+      "agency": "FCC",
+      "title": "Implementation of the Mystic Alerts Act, PS Docket No. 26-XXX",
+      "received_date": "2026-11-30",
+      "rrid": "1612812",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1612812"
     },
     {
       "rin": "3150-AL53",
@@ -658,24 +703,6 @@
       "received_date": "2026-11-13",
       "rrid": "1599612",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1599612"
-    },
-    {
-      "rin": "1557-AF52",
-      "agency_code": "1557",
-      "agency": "TREAS/OCC",
-      "title": "Regulatory Capital Rule: Category I and II Banking Organizations, Banking Organizations with Significant Trading Activity, and Optional Adoption for Other Banking Organizations",
-      "received_date": "2026-11-13",
-      "rrid": "1599615",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1599615"
-    },
-    {
-      "rin": "1557-AF49",
-      "agency_code": "1557",
-      "agency": "TREAS/OCC",
-      "title": "Regulatory Capital Rules: Regulatory Capital and Standardized Approach for Risk-weighted Assets",
-      "received_date": "2026-11-13",
-      "rrid": "1599614",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1599614"
     },
     {
       "rin": "0970-AD30",
@@ -1299,15 +1326,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1517864"
     },
     {
-      "rin": "2130-AC82",
-      "agency_code": "2130",
-      "agency": "DOT/FRA",
-      "title": "Amendments to Brake System Safety Standards Governing Operations Using Electronic Air Brake Slip System",
-      "received_date": "2026-08-28",
-      "rrid": "1517863",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1517863"
-    },
-    {
       "rin": "0648-BN63",
       "agency_code": "0648",
       "agency": "DOC/NOAA",
@@ -1621,15 +1639,6 @@
       "received_date": "2026-01-23",
       "rrid": "1252114",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1252114"
-    },
-    {
-      "rin": "0348-AB93",
-      "agency_code": "0348",
-      "agency": "OMB",
-      "title": "American Security Drone Act of 2023; Unmanned Aircraft System List of Associated Elements",
-      "received_date": "2025-12-01",
-      "rrid": "1194614",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1194614"
     },
     {
       "rin": "2070-AL33",
