@@ -1,7 +1,52 @@
 {
-  "generated_at": "2026-12-04T21:03:17Z",
-  "count": 185,
+  "generated_at": "2026-12-05T20:45:43Z",
+  "count": 187,
   "reviews": [
+    {
+      "rin": "3133-AG10",
+      "agency_code": "3133",
+      "agency": "NCUA",
+      "title": "Implementation of the GENIUS Act - Standards",
+      "received_date": "2026-12-04",
+      "rrid": "1618063",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1618063"
+    },
+    {
+      "rin": "0938-ZC10",
+      "agency_code": "0938",
+      "agency": "HHS/CMS",
+      "title": "Advance Notice of Methodological Changes for Calendar Year (CY) 2028 for Medicare Advantage (MA) Capitation Rates and Part C and Part D Payment Policies",
+      "received_date": "2026-12-04",
+      "rrid": "1618414",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1618414"
+    },
+    {
+      "rin": "2060-AW76",
+      "agency_code": "2060",
+      "agency": "EPA/OAR",
+      "title": "Partial Repeal of the Greenhouse Gas Reporting Program to Remove Burdensome Information Collections",
+      "received_date": "2026-12-04",
+      "rrid": "1618065",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1618065"
+    },
+    {
+      "rin": "0596-AD76",
+      "agency_code": "0596",
+      "agency": "USDA/FS",
+      "title": "National Forest Prohibitions",
+      "received_date": "2026-12-04",
+      "rrid": "1618412",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1618412"
+    },
+    {
+      "rin": "1875-AA18",
+      "agency_code": "1875",
+      "agency": "ED/OPEPD",
+      "title": "International Foreign Language and Education Programs",
+      "received_date": "2026-12-04",
+      "rrid": "1618067",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1618067"
+    },
     {
       "rin": "3150-ZA36",
       "agency_code": "3150",
@@ -192,15 +237,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1615213"
     },
     {
-      "rin": "3060-AM59",
-      "agency_code": "3060",
-      "agency": "FCC",
-      "title": "Auctioning the 2690-2800 MHz Band, GN Docket No. 27-XXX",
-      "received_date": "2026-11-30",
-      "rrid": "1612813",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1612813"
-    },
-    {
       "rin": "3060-AM58",
       "agency_code": "3060",
       "agency": "FCC",
@@ -208,6 +244,15 @@
       "received_date": "2026-11-30",
       "rrid": "1612812",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1612812"
+    },
+    {
+      "rin": "3060-AM59",
+      "agency_code": "3060",
+      "agency": "FCC",
+      "title": "Auctioning the 2690-2800 MHz Band, GN Docket No. 27-XXX",
+      "received_date": "2026-11-30",
+      "rrid": "1612813",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1612813"
     },
     {
       "rin": "3150-AL53",
@@ -460,15 +505,6 @@
       "received_date": "2026-11-20",
       "rrid": "1607664",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1607664"
-    },
-    {
-      "rin": "0648-BO38",
-      "agency_code": "0648",
-      "agency": "DOC/NOAA",
-      "title": "Omnibus Management Flexibility Amendment to New England Fishery Management Council Fishery Management Plans",
-      "received_date": "2026-11-20",
-      "rrid": "1599265",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1599265"
     },
     {
       "rin": "3060-AM36",
@@ -847,15 +883,6 @@
       "received_date": "2026-11-05",
       "rrid": "1591865",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1591865"
-    },
-    {
-      "rin": "2070-AL27",
-      "agency_code": "2070",
-      "agency": "EPA/OCSPP",
-      "title": "Procedures for Chemical Risk Evaluation Under the Toxic Substances Control Act (TSCA)",
-      "received_date": "2026-11-04",
-      "rrid": "1591862",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1591862"
     },
     {
       "rin": "0790-AK98",
@@ -1425,15 +1452,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1495765"
     },
     {
-      "rin": "1901-AB75",
-      "agency_code": "1901",
-      "agency": "DOE/ENDEP",
-      "title": "Revisions to Occupational Radiation Protection Regulations to Support Reform of Nuclear Reactor Testing",
-      "received_date": "2026-08-04",
-      "rrid": "1452363",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1452363"
-    },
-    {
       "rin": "1105-AB70",
       "agency_code": "1105",
       "agency": "DOJ/LA",
@@ -1470,15 +1488,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1475164"
     },
     {
-      "rin": "1018-BI75",
-      "agency_code": "1018",
-      "agency": "DOI/FWS",
-      "title": "Endangered and Threatened Wildlife and Plants; Interagency Cooperation",
-      "received_date": "2026-07-22",
-      "rrid": "1475162",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1475162"
-    },
-    {
       "rin": "0648-BN79",
       "agency_code": "0648",
       "agency": "DOC/NOAA",
@@ -1486,6 +1495,15 @@
       "received_date": "2026-07-22",
       "rrid": "1475166",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1475166"
+    },
+    {
+      "rin": "1018-BI75",
+      "agency_code": "1018",
+      "agency": "DOI/FWS",
+      "title": "Endangered and Threatened Wildlife and Plants; Interagency Cooperation",
+      "received_date": "2026-07-22",
+      "rrid": "1475162",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1475162"
     },
     {
       "rin": "2120-AL82",
