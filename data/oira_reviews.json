@@ -1,7 +1,97 @@
 {
-  "generated_at": "2026-12-08T02:24:29Z",
-  "count": 187,
+  "generated_at": "2026-12-08T23:40:27Z",
+  "count": 192,
   "reviews": [
+    {
+      "rin": "2140-AB72",
+      "agency_code": "2140",
+      "agency": "STB",
+      "title": "Changes to Appeal Standards, EP 792",
+      "received_date": "2026-12-07",
+      "rrid": "1620917",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1620917"
+    },
+    {
+      "rin": "1615-ZB98",
+      "agency_code": "1615",
+      "agency": "DHS/USCIS",
+      "title": "Central American Minors Parole Process",
+      "received_date": "2026-12-07",
+      "rrid": "1618062",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1618062"
+    },
+    {
+      "rin": "2137-AF31",
+      "agency_code": "2137",
+      "agency": "DOT/PHMSA",
+      "title": "Pipeline Safety: Coastal Ecological Unusually Sensitive Areas",
+      "received_date": "2026-12-07",
+      "rrid": "1618415",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1618415"
+    },
+    {
+      "rin": "0648-BO77",
+      "agency_code": "0648",
+      "agency": "DOC/NOAA",
+      "title": "Fisheries of the United States; Magnuson-Stevens Fishery Conservation and Management Act; National Standard Guidelines",
+      "received_date": "2026-12-07",
+      "rrid": "1618416",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1618416"
+    },
+    {
+      "rin": "0910-ZE15",
+      "agency_code": "0910",
+      "agency": "HHS/FDA",
+      "title": "Evaluating Test Methods in Over-the-Counter (OTC) Monographs for OTC Monograph Drugs; Request for Information",
+      "received_date": "2026-12-07",
+      "rrid": "1620916",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1620916"
+    },
+    {
+      "rin": "0910-ZE14",
+      "agency_code": "0910",
+      "agency": "HHS/FDA",
+      "title": "Use of Sugar Content Claims in the Labeling of Allulose and D-tagatose; Draft Guidance for Industry",
+      "received_date": "2026-12-07",
+      "rrid": "1618064",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1618064"
+    },
+    {
+      "rin": "1505-AC90",
+      "agency_code": "1505",
+      "agency": "TREAS/DO",
+      "title": "GENIUS Act Implementation",
+      "received_date": "2026-12-07",
+      "rrid": "1620913",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1620913"
+    },
+    {
+      "rin": "1205-AC25",
+      "agency_code": "1205",
+      "agency": "DOL/ETA",
+      "title": "Rescission of Final Rule: Improving Protections for Workers in Temporary Agricultural Employment in the United States",
+      "received_date": "2026-12-07",
+      "rrid": "1618417",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1618417"
+    },
+    {
+      "rin": "0970-AD48",
+      "agency_code": "0970",
+      "agency": "HHS/ACF",
+      "title": "Reducing Bureaucracy and Burden for the Repatriation of Mentally Ill Nationals",
+      "received_date": "2026-12-07",
+      "rrid": "1620914",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1620914"
+    },
+    {
+      "rin": "0970-AD50",
+      "agency_code": "0970",
+      "agency": "HHS/ACF",
+      "title": "Further Reducing Bureaucracy and Burden from the Administration for Native Americans",
+      "received_date": "2026-12-07",
+      "rrid": "1620915",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1620915"
+    },
     {
       "rin": "3133-AG10",
       "agency_code": "3133",
@@ -462,15 +552,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1607263"
     },
     {
-      "rin": "1140-ZA02",
-      "agency_code": "1140",
-      "agency": "DOJ/ATF",
-      "title": "Taser T10 under the Gun Control Act",
-      "received_date": "2026-11-20",
-      "rrid": "1607667",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1607667"
-    },
-    {
       "rin": "1205-AC33",
       "agency_code": "1205",
       "agency": "DOL/ETA",
@@ -685,15 +766,6 @@
       "received_date": "2026-11-16",
       "rrid": "1602265",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1602265"
-    },
-    {
-      "rin": "0970-AD07",
-      "agency_code": "0970",
-      "agency": "HHS/ACF",
-      "title": "Temporary Assistance for Needy Families Work Participation Rate Calculation Changes",
-      "received_date": "2026-11-16",
-      "rrid": "1602268",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1602268"
     },
     {
       "rin": "0910-ZE08",
@@ -1011,15 +1083,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1581017"
     },
     {
-      "rin": "3206-AO91",
-      "agency_code": "3206",
-      "agency": "OPM",
-      "title": "Promoting Employee Accountability",
-      "received_date": "2026-10-26",
-      "rrid": "1583565",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1583565"
-    },
-    {
       "rin": "3060-AM53",
       "agency_code": "3060",
       "agency": "FCC",
@@ -1281,15 +1344,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1527866"
     },
     {
-      "rin": "0648-BL51",
-      "agency_code": "0648",
-      "agency": "DOC/NOAA",
-      "title": "Taking Marine Mammals Incidental to the Port Everglades Harbor Deepening and Widening Project, Florida",
-      "received_date": "2026-09-11",
-      "rrid": "1506165",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1506165"
-    },
-    {
       "rin": "3150-AL57",
       "agency_code": "3150",
       "agency": "NRC",
@@ -1432,15 +1486,6 @@
       "received_date": "2026-08-06",
       "rrid": "1496363",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1496363"
-    },
-    {
-      "rin": "0970-AD47",
-      "agency_code": "0970",
-      "agency": "HHS/ACF",
-      "title": "Ensuring Program Integrity for Head Start Programs",
-      "received_date": "2026-08-05",
-      "rrid": "1496015",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1496015"
     },
     {
       "rin": "3170-AB39",
