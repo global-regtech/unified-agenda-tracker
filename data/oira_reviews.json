@@ -1,7 +1,88 @@
 {
-  "generated_at": "2026-12-08T23:40:27Z",
-  "count": 192,
+  "generated_at": "2026-12-10T03:25:02Z",
+  "count": 197,
   "reviews": [
+    {
+      "rin": "2130-AD73",
+      "agency_code": "2130",
+      "agency": "DOT/FRA",
+      "title": "Brake System Safety Standards: Repealing Provisions Relating to Collective Bargaining Agreements",
+      "received_date": "2026-12-08",
+      "rrid": "1623419",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1623419"
+    },
+    {
+      "rin": "2070-AL45",
+      "agency_code": "2070",
+      "agency": "EPA/OCSPP",
+      "title": "Trichloroethylene (TCE); Regulation under the Toxic Substances Control Act (TSCA); Additional Compliance Date Extensions",
+      "received_date": "2026-12-08",
+      "rrid": "1623418",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1623418"
+    },
+    {
+      "rin": "1545-BR92",
+      "agency_code": "1545",
+      "agency": "TREAS/IRS",
+      "title": "Revision of the Business Interest Limitation Regulations under IRC 163(j)",
+      "received_date": "2026-12-08",
+      "rrid": "1623416",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1623416"
+    },
+    {
+      "rin": "1545-BS30",
+      "agency_code": "1545",
+      "agency": "TREAS/IRS",
+      "title": "Limitation on Deduction for Business Interest Expense",
+      "received_date": "2026-12-08",
+      "rrid": "1623415",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1623415"
+    },
+    {
+      "rin": "1010-AE26",
+      "agency_code": "1010",
+      "agency": "DOI/BOEM (MMA)",
+      "title": "Risk Management and Financial Assurance for Outer Continental Shelf Lease and Grant Obligations",
+      "received_date": "2026-12-08",
+      "rrid": "1620919",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1620919"
+    },
+    {
+      "rin": "1004-ZB09",
+      "agency_code": "1004",
+      "agency": "DOI/BLM",
+      "title": "Draft Resource Management Plan Amendment and Environmental Assessment for the Rock Springs Field Office, Wyoming",
+      "received_date": "2026-12-08",
+      "rrid": "1618413",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1618413"
+    },
+    {
+      "rin": "0925-ZA32",
+      "agency_code": "0925",
+      "agency": "HHS/NIH",
+      "title": "Users Are Not Permitted to Connect to eRA Systems from Designated Countries of Concern",
+      "received_date": "2026-12-08",
+      "rrid": "1623413",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1623413"
+    },
+    {
+      "rin": "0925-ZA33",
+      "agency_code": "0925",
+      "agency": "HHS/NIH",
+      "title": "RFI: Draft NIH Policy on Sharing Research Results Using Preprints",
+      "received_date": "2026-12-08",
+      "rrid": "1623414",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1623414"
+    },
+    {
+      "rin": "0925-ZA31",
+      "agency_code": "0925",
+      "agency": "HHS/NIH",
+      "title": "Continuation of Modifications to Peer Review Practices",
+      "received_date": "2026-12-08",
+      "rrid": "1623412",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1623412"
+    },
     {
       "rin": "2140-AB72",
       "agency_code": "2140",
@@ -327,15 +408,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1615213"
     },
     {
-      "rin": "3060-AM58",
-      "agency_code": "3060",
-      "agency": "FCC",
-      "title": "Implementation of the Mystic Alerts Act, PS Docket No. 26-XXX",
-      "received_date": "2026-11-30",
-      "rrid": "1612812",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1612812"
-    },
-    {
       "rin": "3060-AM59",
       "agency_code": "3060",
       "agency": "FCC",
@@ -343,6 +415,15 @@
       "received_date": "2026-11-30",
       "rrid": "1612813",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1612813"
+    },
+    {
+      "rin": "3060-AM58",
+      "agency_code": "3060",
+      "agency": "FCC",
+      "title": "Implementation of the Mystic Alerts Act, PS Docket No. 26-XXX",
+      "received_date": "2026-11-30",
+      "rrid": "1612812",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1612812"
     },
     {
       "rin": "3150-AL53",
@@ -696,15 +777,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1596563"
     },
     {
-      "rin": "3064-AG19",
-      "agency_code": "3064",
-      "agency": "FDIC",
-      "title": "GENIUS Act Requirements for FDIC-Supervised Permitted Payment Stablecoin Issuers",
-      "received_date": "2026-11-18",
-      "rrid": "1599618",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1599618"
-    },
-    {
       "rin": "4030-ZA02",
       "agency_code": "4030",
       "agency": "FSOC",
@@ -921,15 +993,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1594164"
     },
     {
-      "rin": "1205-AC30",
-      "agency_code": "1205",
-      "agency": "DOL/ETA",
-      "title": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nations in the United States",
-      "received_date": "2026-11-06",
-      "rrid": "1596562",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1596562"
-    },
-    {
       "rin": "1117-ZA15",
       "agency_code": "1117",
       "agency": "DOJ/DEA",
@@ -937,15 +1000,6 @@
       "received_date": "2026-11-06",
       "rrid": "1591562",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1591562"
-    },
-    {
-      "rin": "1210-AC38",
-      "agency_code": "1210",
-      "agency": "DOL/EBSA",
-      "title": "Fiduciary Duties In Selecting Designated Investment Alternatives",
-      "received_date": "2026-11-05",
-      "rrid": "1591871",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1591871"
     },
     {
       "rin": "0584-AF21",
@@ -1216,15 +1270,6 @@
       "received_date": "2026-10-07",
       "rrid": "1545970",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1545970"
-    },
-    {
-      "rin": "1290-AA54",
-      "agency_code": "1290",
-      "agency": "DOL/OS",
-      "title": "Amendment of Regulations for Protection of Individual Privacy and Access to Records Under the Privacy Act of 1974",
-      "received_date": "2026-10-06",
-      "rrid": "1558467",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1558467"
     },
     {
       "rin": "0925-ZA28",
@@ -1533,15 +1578,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1475164"
     },
     {
-      "rin": "0648-BN79",
-      "agency_code": "0648",
-      "agency": "DOC/NOAA",
-      "title": "Endangered and Threatened Wildlife and Plants; Interagency Cooperation Regulations",
-      "received_date": "2026-07-22",
-      "rrid": "1475166",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1475166"
-    },
-    {
       "rin": "1018-BI75",
       "agency_code": "1018",
       "agency": "DOI/FWS",
@@ -1549,6 +1585,15 @@
       "received_date": "2026-07-22",
       "rrid": "1475162",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1475162"
+    },
+    {
+      "rin": "0648-BN79",
+      "agency_code": "0648",
+      "agency": "DOC/NOAA",
+      "title": "Endangered and Threatened Wildlife and Plants; Interagency Cooperation Regulations",
+      "received_date": "2026-07-22",
+      "rrid": "1475166",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1475166"
     },
     {
       "rin": "2120-AL82",
