@@ -1,7 +1,43 @@
 {
-  "generated_at": "2026-12-10T03:25:02Z",
-  "count": 197,
+  "generated_at": "2026-12-11T06:01:03Z",
+  "count": 200,
   "reviews": [
+    {
+      "rin": "1545-BS06",
+      "agency_code": "1545",
+      "agency": "TREAS/IRS",
+      "title": "Application of the Personal Responsibility and Work Opportunity Reconciliation Act of 1996 (PRWORA) to the Refunded Portion of Certain Federal Refundable Tax Credits",
+      "received_date": "2026-12-09",
+      "rrid": "1625916",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1625916"
+    },
+    {
+      "rin": "0910-ZE28",
+      "agency_code": "0910",
+      "agency": "HHS/FDA",
+      "title": "Necessity of the Use of Food Product Categories in Food Facility Registrations and Updates to Food Product Categories (2026 Edition): Guidance for Industry",
+      "received_date": "2026-12-09",
+      "rrid": "1625915",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1625915"
+    },
+    {
+      "rin": "0991-ZA64",
+      "agency_code": "0991",
+      "agency": "HHS/OS",
+      "title": "FISCAL YEARS 2027 - 2029, ADVANCED RESEARCH PROJECTS AGENCY FOR HEALTH STRATEGIC PLAN",
+      "received_date": "2026-12-09",
+      "rrid": "1625914",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1625914"
+    },
+    {
+      "rin": "0906-ZA26",
+      "agency_code": "0906",
+      "agency": "HHS/HRSA",
+      "title": "340B Drug Pricing Program: Interpretation of Section 340B(a)(4)(K) of the Public Health Service Act Regarding Certain Sexually Transmitted Disease and Tuberculosis Clinics; Request for Comments",
+      "received_date": "2026-12-09",
+      "rrid": "1625912",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1625912"
+    },
     {
       "rin": "2130-AD73",
       "agency_code": "2130",
@@ -640,15 +676,6 @@
       "received_date": "2026-11-20",
       "rrid": "1607669",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1607669"
-    },
-    {
-      "rin": "3084-ZA04",
-      "agency_code": "3084",
-      "agency": "FTC",
-      "title": "Joint Policy Statement of the Federal Trade Commission and the Department of Justice on the Reportability of Reverse Acquihire Transactions",
-      "received_date": "2026-11-20",
-      "rrid": "1607666",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1607666"
     },
     {
       "rin": "3060-AL12",
