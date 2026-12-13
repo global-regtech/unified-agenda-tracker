@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-12T05:59:29Z",
-  "count": 199,
+  "generated_at": "2026-12-13T04:45:39Z",
+  "count": 188,
   "reviews": [
+    {
+      "rin": "1557-AF63",
+      "agency_code": "1557",
+      "agency": "TREAS/OCC",
+      "title": "Increase to National Bank Public Welfare Investment Limit",
+      "received_date": "2026-12-11",
+      "rrid": "1630913",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1630913"
+    },
+    {
+      "rin": "1545-BP17",
+      "agency_code": "1545",
+      "agency": "TREAS/IRS",
+      "title": "CHOICE Arrangements and the Affordable Care Act",
+      "received_date": "2026-12-11",
+      "rrid": "1630912",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1630912"
+    },
     {
       "rin": "0938-AW27",
       "agency_code": "0938",
@@ -307,15 +325,6 @@
       "received_date": "2026-12-03",
       "rrid": "1618066",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1618066"
-    },
-    {
-      "rin": "1545-BS00",
-      "agency_code": "1545",
-      "agency": "TREAS/IRS",
-      "title": "Election for Trump accounts contribution pilot program",
-      "received_date": "2026-12-03",
-      "rrid": "1617620",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1617620"
     },
     {
       "rin": "1545-BR85",
@@ -750,15 +759,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1607268"
     },
     {
-      "rin": "1845-ZA00",
-      "agency_code": "1845",
-      "agency": "ED/FSA",
-      "title": "RFI on Transparency in Student Lending and Disclosures",
-      "received_date": "2026-11-19",
-      "rrid": "1607267",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1607267"
-    },
-    {
       "rin": "2060-AW83",
       "agency_code": "2060",
       "agency": "EPA/OAR",
@@ -766,15 +766,6 @@
       "received_date": "2026-11-19",
       "rrid": "1604764",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1604764"
-    },
-    {
-      "rin": "3235-AN73",
-      "agency_code": "3235",
-      "agency": "SEC",
-      "title": "Amendments to Rule 10c-1a",
-      "received_date": "2026-11-19",
-      "rrid": "1586362",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1586362"
     },
     {
       "rin": "3150-ZA35",
@@ -831,15 +822,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1596563"
     },
     {
-      "rin": "4030-ZA02",
-      "agency_code": "4030",
-      "agency": "FSOC",
-      "title": "Authority to Require Supervision and Regulation of Certain Nonbank Financial Companies",
-      "received_date": "2026-11-18",
-      "rrid": "1602666",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1602666"
-    },
-    {
       "rin": "1506-AB73",
       "agency_code": "1506",
       "agency": "TREAS/FINCEN",
@@ -883,15 +865,6 @@
       "received_date": "2026-11-17",
       "rrid": "1599769",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1599769"
-    },
-    {
-      "rin": "1810-AB71",
-      "agency_code": "1810",
-      "agency": "ED/OESE",
-      "title": "Charter School Programs",
-      "received_date": "2026-11-16",
-      "rrid": "1602265",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1602265"
     },
     {
       "rin": "0910-ZE08",
@@ -1002,15 +975,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1599163"
     },
     {
-      "rin": "2130-AD65",
-      "agency_code": "2130",
-      "agency": "DOT/FRA",
-      "title": "Qualification and Certification of Locomotive Engineers and Conductors; English Language Proficiency",
-      "received_date": "2026-11-06",
-      "rrid": "1596567",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1596567"
-    },
-    {
       "rin": "2700-AE79",
       "agency_code": "2700",
       "agency": "NASA",
@@ -1054,24 +1018,6 @@
       "received_date": "2026-11-04",
       "rrid": "1591867",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1591867"
-    },
-    {
-      "rin": "0648-BO68",
-      "agency_code": "0648",
-      "agency": "DOC/NOAA",
-      "title": "Fisheries of the Northeastern United States; Framework Adjustment 20 to the Summer Flounder, Scup, and Black Sea Bass Fishery Management Plan",
-      "received_date": "2026-11-03",
-      "rrid": "1589014",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1589014"
-    },
-    {
-      "rin": "1120-AB71",
-      "agency_code": "1120",
-      "agency": "DOJ/BOP",
-      "title": "Inmate Discipline Program: Disciplinary Segregation and Prohibited Act Code Changes",
-      "received_date": "2026-11-02",
-      "rrid": "1589013",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1589013"
     },
     {
       "rin": "1190-ZA13",
@@ -1227,15 +1173,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1573563"
     },
     {
-      "rin": "3060-AM52",
-      "agency_code": "3060",
-      "agency": "FCC",
-      "title": "7 GHz Band (7125-7400 MHz), GN Docket No. 26-XXX",
-      "received_date": "2026-10-19",
-      "rrid": "1573562",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1573562"
-    },
-    {
       "rin": "0648-BN90",
       "agency_code": "0648",
       "agency": "DOC/NOAA",
@@ -1344,15 +1281,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1550967"
     },
     {
-      "rin": "3090-AL18",
-      "agency_code": "3090",
-      "agency": "GSA",
-      "title": "Federal Management Regulations (FMR), FMR Case 2026-02, Disposition of Federal Surplus Firearms",
-      "received_date": "2026-10-01",
-      "rrid": "1550965",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1550965"
-    },
-    {
       "rin": "1105-AB80",
       "agency_code": "1105",
       "agency": "DOJ/LA",
@@ -1362,15 +1290,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1545967"
     },
     {
-      "rin": "1210-ZA38",
-      "agency_code": "1210",
-      "agency": "DOL/EBSA",
-      "title": "Relationship Banking and Brokerage Class Exemption",
-      "received_date": "2026-09-28",
-      "rrid": "1543562",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1543562"
-    },
-    {
       "rin": "1004-AF55",
       "agency_code": "1004",
       "agency": "DOI/BLM",
@@ -1378,15 +1297,6 @@
       "received_date": "2026-09-22",
       "rrid": "1540966",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1540966"
-    },
-    {
-      "rin": "0581-AE47",
-      "agency_code": "0581",
-      "agency": "USDA/AMS",
-      "title": "Dairy Program - Mandatory Manufacturing Cost Survey",
-      "received_date": "2026-09-21",
-      "rrid": "1538567",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1538567"
     },
     {
       "rin": "1210-AC21",
@@ -1515,15 +1425,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1497866"
     },
     {
-      "rin": "1210-AC43",
-      "agency_code": "1210",
-      "agency": "DOL/EBSA",
-      "title": "Definition of an \"Employer\" Under Section 3(5) of ERISA -- Association Health Plans",
-      "received_date": "2026-08-11",
-      "rrid": "1500362",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1500362"
-    },
-    {
       "rin": "0970-AD43",
       "agency_code": "0970",
       "agency": "HHS/ACF",
@@ -1596,15 +1497,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1475164"
     },
     {
-      "rin": "1018-BI75",
-      "agency_code": "1018",
-      "agency": "DOI/FWS",
-      "title": "Endangered and Threatened Wildlife and Plants; Interagency Cooperation",
-      "received_date": "2026-07-22",
-      "rrid": "1475162",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1475162"
-    },
-    {
       "rin": "0648-BN79",
       "agency_code": "0648",
       "agency": "DOC/NOAA",
@@ -1612,6 +1504,15 @@
       "received_date": "2026-07-22",
       "rrid": "1475166",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1475166"
+    },
+    {
+      "rin": "1018-BI75",
+      "agency_code": "1018",
+      "agency": "DOI/FWS",
+      "title": "Endangered and Threatened Wildlife and Plants; Interagency Cooperation",
+      "received_date": "2026-07-22",
+      "rrid": "1475162",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1475162"
     },
     {
       "rin": "2120-AL82",
