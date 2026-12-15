@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-14T03:53:41Z",
-  "count": 188,
+  "generated_at": "2026-12-15T10:12:14Z",
+  "count": 187,
   "reviews": [
+    {
+      "rin": "2040-AG41",
+      "agency_code": "2040",
+      "agency": "EPA/OW",
+      "title": "Steam Electric Effluent Limitations Guideline Reconsideration Rule",
+      "received_date": "2026-12-14",
+      "rrid": "1618068",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1618068"
+    },
+    {
+      "rin": "0910-ZE29",
+      "agency_code": "0910",
+      "agency": "HHS/FDA",
+      "title": "Real-World Evidence: Considerations Regarding Non-Interventional Studies for Drug and Biological Products; Guidance for Industry; Availability",
+      "received_date": "2026-12-14",
+      "rrid": "1633462",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1633462"
+    },
+    {
+      "rin": "1105-AB86",
+      "agency_code": "1105",
+      "agency": "DOJ/LA",
+      "title": "Rules Governing Petitions for Executive Clemency: Capital Cases",
+      "received_date": "2026-12-14",
+      "rrid": "1625917",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1625917"
+    },
     {
       "rin": "1557-AF63",
       "agency_code": "1557",
@@ -579,15 +606,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1607673"
     },
     {
-      "rin": "3064-ZA55",
-      "agency_code": "3064",
-      "agency": "FDIC",
-      "title": "Uniform Financial Institutions Rating System",
-      "received_date": "2026-11-25",
-      "rrid": "1599765",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1599765"
-    },
-    {
       "rin": "0910-ZE11",
       "agency_code": "0910",
       "agency": "HHS/FDA",
@@ -705,15 +723,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1607668"
     },
     {
-      "rin": "2060-AW63",
-      "agency_code": "2060",
-      "agency": "EPA/OAR",
-      "title": "Interstate Transport Plan Review for the 2015 Ozone NAAQS - Phase 1",
-      "received_date": "2026-11-23",
-      "rrid": "1607263",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1607263"
-    },
-    {
       "rin": "1205-AC33",
       "agency_code": "1205",
       "agency": "DOL/ETA",
@@ -775,15 +784,6 @@
       "received_date": "2026-11-19",
       "rrid": "1607265",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1607265"
-    },
-    {
-      "rin": "1117-ZA16",
-      "agency_code": "1117",
-      "agency": "DOJ/DEA",
-      "title": "Guidance Regarding Applications to Conduct Research Under the Provisions of the Halt All Lethal Trafficking of Fentanyl Act",
-      "received_date": "2026-11-19",
-      "rrid": "1602269",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1602269"
     },
     {
       "rin": "2050-AH52",
@@ -1434,15 +1434,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1497863"
     },
     {
-      "rin": "2040-AG55",
-      "agency_code": "2040",
-      "agency": "EPA/OW",
-      "title": "Rescinding the 2024 Rule Regarding Tribal Reserved Rights under the Clean Water Act",
-      "received_date": "2026-08-07",
-      "rrid": "1485163",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1485163"
-    },
-    {
       "rin": "0910-AI83",
       "agency_code": "0910",
       "agency": "HHS/FDA",
@@ -1497,15 +1488,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1475164"
     },
     {
-      "rin": "0648-BN79",
-      "agency_code": "0648",
-      "agency": "DOC/NOAA",
-      "title": "Endangered and Threatened Wildlife and Plants; Interagency Cooperation Regulations",
-      "received_date": "2026-07-22",
-      "rrid": "1475166",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1475166"
-    },
-    {
       "rin": "1018-BI75",
       "agency_code": "1018",
       "agency": "DOI/FWS",
@@ -1513,6 +1495,15 @@
       "received_date": "2026-07-22",
       "rrid": "1475162",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1475162"
+    },
+    {
+      "rin": "0648-BN79",
+      "agency_code": "0648",
+      "agency": "DOC/NOAA",
+      "title": "Endangered and Threatened Wildlife and Plants; Interagency Cooperation Regulations",
+      "received_date": "2026-07-22",
+      "rrid": "1475166",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1475166"
     },
     {
       "rin": "2120-AL82",
