@@ -1,7 +1,70 @@
 {
-  "generated_at": "2026-12-16T06:01:23Z",
-  "count": 187,
+  "generated_at": "2026-12-16T21:17:11Z",
+  "count": 189,
   "reviews": [
+    {
+      "rin": "0925-ZA34",
+      "agency_code": "0925",
+      "agency": "HHS/NIH",
+      "title": "NIH-Wide Strategic Plan for FY27-31",
+      "received_date": "2026-12-15",
+      "rrid": "1633814",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1633814"
+    },
+    {
+      "rin": "1506-AB74",
+      "agency_code": "1506",
+      "agency": "TREAS/FINCEN",
+      "title": "Permitted Payment Stablecoin Issuer Customer Identification Program",
+      "received_date": "2026-12-15",
+      "rrid": "1633812",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1633812"
+    },
+    {
+      "rin": "1125-AB42",
+      "agency_code": "1125",
+      "agency": "DOJ/EOIR",
+      "title": "Rules of Professional Conduct for Practitioners Before the Executive Office for Immigration Review",
+      "received_date": "2026-12-15",
+      "rrid": "1633466",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1633466"
+    },
+    {
+      "rin": "2506-AC73",
+      "agency_code": "2506",
+      "agency": "HUD/CPD",
+      "title": "Community Development Block Grant Disaster Recovery (CDBG-DR) Program",
+      "received_date": "2026-12-15",
+      "rrid": "1630914",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1630914"
+    },
+    {
+      "rin": "3060-AL06",
+      "agency_code": "3060",
+      "agency": "FCC",
+      "title": "Unlicensed Use of the 6 GHz Band, ET Docket No. 18-295 and GN Docket No. 17-183",
+      "received_date": "2026-12-15",
+      "rrid": "1617612",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1617612"
+    },
+    {
+      "rin": "2120-AM28",
+      "agency_code": "2120",
+      "agency": "DOT/FAA",
+      "title": "Noise Certification and En Route Standards for Supersonic Airplanes",
+      "received_date": "2026-12-15",
+      "rrid": "1628417",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1628417"
+    },
+    {
+      "rin": "1400-AG40",
+      "agency_code": "1400",
+      "agency": "STATE",
+      "title": "Schedule of Fees for Consular Services-Immigrant Visas, K, E, J Waiver, and Diversity Visa Fee Adjustments",
+      "received_date": "2026-12-15",
+      "rrid": "1628414",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1628414"
+    },
     {
       "rin": "2040-AG41",
       "agency_code": "2040",
@@ -136,15 +199,6 @@
       "received_date": "2026-12-08",
       "rrid": "1623419",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1623419"
-    },
-    {
-      "rin": "2070-AL45",
-      "agency_code": "2070",
-      "agency": "EPA/OCSPP",
-      "title": "Trichloroethylene (TCE); Regulation under the Toxic Substances Control Act (TSCA); Additional Compliance Date Extensions",
-      "received_date": "2026-12-08",
-      "rrid": "1623418",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1623418"
     },
     {
       "rin": "1545-BR92",
@@ -354,15 +408,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1618066"
     },
     {
-      "rin": "1545-BR85",
-      "agency_code": "1545",
-      "agency": "TREAS/IRS",
-      "title": "Guidance Related to Foreign Derived Deduction Eligible Income and Net CFC Tested Income Under Section 250",
-      "received_date": "2026-12-03",
-      "rrid": "1615513",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1615513"
-    },
-    {
       "rin": "0607-AA76",
       "agency_code": "0607",
       "agency": "DOC/CENSUS",
@@ -424,15 +469,6 @@
       "received_date": "2026-12-02",
       "rrid": "1617613",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1617613"
-    },
-    {
-      "rin": "1004-AE82",
-      "agency_code": "1004",
-      "agency": "DOI/BLM",
-      "title": "Grazing Administration-Exclusive of Alaska",
-      "received_date": "2026-12-02",
-      "rrid": "1615517",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1615517"
     },
     {
       "rin": "0970-AD10",
@@ -768,15 +804,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1607268"
     },
     {
-      "rin": "2060-AW83",
-      "agency_code": "2060",
-      "agency": "EPA/OAR",
-      "title": "Amendments to the Model Year 2027 and Later Heavy-Duty Highway Engine Criteria Pollutant Program",
-      "received_date": "2026-11-19",
-      "rrid": "1604764",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1604764"
-    },
-    {
       "rin": "3150-ZA35",
       "agency_code": "3150",
       "agency": "NRC",
@@ -1036,15 +1063,6 @@
       "received_date": "2026-11-02",
       "rrid": "1583562",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1583562"
-    },
-    {
-      "rin": "0572-AC72",
-      "agency_code": "0572",
-      "agency": "USDA/RUS",
-      "title": "Rescission of 7 CFR 1901-E, Civil Rights Compliance Requirements",
-      "received_date": "2026-10-30",
-      "rrid": "1501164",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1501164"
     },
     {
       "rin": "0790-AL85",
