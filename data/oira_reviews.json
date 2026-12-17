@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-16T21:17:11Z",
-  "count": 189,
+  "generated_at": "2026-12-17T17:58:52Z",
+  "count": 178,
   "reviews": [
+    {
+      "rin": "0694-AK63",
+      "agency_code": "0694",
+      "agency": "DOC/BIS",
+      "title": "Restricting Foreign Country of Concern Access to U.S. Data Centers",
+      "received_date": "2026-12-16",
+      "rrid": "1635914",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1635914"
+    },
+    {
+      "rin": "3041-AE08",
+      "agency_code": "3041",
+      "agency": "CPSC",
+      "title": "Safety Standard for Electric Bicycles",
+      "received_date": "2026-12-16",
+      "rrid": "1635912",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1635912"
+    },
     {
       "rin": "0925-ZA34",
       "agency_code": "0925",
@@ -183,15 +201,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1625914"
     },
     {
-      "rin": "0906-ZA26",
-      "agency_code": "0906",
-      "agency": "HHS/HRSA",
-      "title": "340B Drug Pricing Program: Interpretation of Section 340B(a)(4)(K) of the Public Health Service Act Regarding Certain Sexually Transmitted Disease and Tuberculosis Clinics; Request for Comments",
-      "received_date": "2026-12-09",
-      "rrid": "1625912",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1625912"
-    },
-    {
       "rin": "2130-AD73",
       "agency_code": "2130",
       "agency": "DOT/FRA",
@@ -235,15 +244,6 @@
       "received_date": "2026-12-08",
       "rrid": "1618413",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1618413"
-    },
-    {
-      "rin": "0925-ZA32",
-      "agency_code": "0925",
-      "agency": "HHS/NIH",
-      "title": "Users Are Not Permitted to Connect to eRA Systems from Designated Countries of Concern",
-      "received_date": "2026-12-08",
-      "rrid": "1623413",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1623413"
     },
     {
       "rin": "0925-ZA33",
@@ -543,24 +543,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1615218"
     },
     {
-      "rin": "0910-ZE12",
-      "agency_code": "0910",
-      "agency": "HHS/FDA",
-      "title": "Recommendations To Reduce the Risk of Transmission of Disease Agents Associated with Sepsis by Human Cells, Tissues, and Cellular and Tissue-Based Products (HCT/Ps)",
-      "received_date": "2026-11-30",
-      "rrid": "1615212",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1615212"
-    },
-    {
-      "rin": "0910-ZE13",
-      "agency_code": "0910",
-      "agency": "HHS/FDA",
-      "title": "Recommendations To Reduce the Risk of Transmission of Mycobacterium tuberculosis (Mtb) by Human Cells, Tissues, and Cellular and Tissue-Based Products (HCT/Ps)",
-      "received_date": "2026-11-30",
-      "rrid": "1615213",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1615213"
-    },
-    {
       "rin": "3060-AM59",
       "agency_code": "3060",
       "agency": "FCC",
@@ -595,15 +577,6 @@
       "received_date": "2026-11-25",
       "rrid": "1612815",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1612815"
-    },
-    {
-      "rin": "1545-BS21",
-      "agency_code": "1545",
-      "agency": "TREAS/IRS",
-      "title": "Form 990 Fiscal Sponsorship Reporting",
-      "received_date": "2026-11-25",
-      "rrid": "1612814",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1612814"
     },
     {
       "rin": "1901-AB79",
@@ -658,15 +631,6 @@
       "received_date": "2026-11-24",
       "rrid": "1602664",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1602664"
-    },
-    {
-      "rin": "0581-ZA35",
-      "agency_code": "0581",
-      "agency": "USDA/AMS",
-      "title": "National Bioengineered Food Disclosure Standard; Annual Review of the List of Bioengineered Foods",
-      "received_date": "2026-11-24",
-      "rrid": "1612613",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1612613"
     },
     {
       "rin": "0584-AF31",
@@ -777,15 +741,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1607262"
     },
     {
-      "rin": "0938-ZC09",
-      "agency_code": "0938",
-      "agency": "HHS/CMS",
-      "title": "Independent Dispute Resolution Public Use File Disclosures (CMS-9871)",
-      "received_date": "2026-11-20",
-      "rrid": "1607664",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1607664"
-    },
-    {
       "rin": "3060-AM36",
       "agency_code": "3060",
       "agency": "FCC",
@@ -849,15 +804,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1596563"
     },
     {
-      "rin": "1506-AB73",
-      "agency_code": "1506",
-      "agency": "TREAS/FINCEN",
-      "title": "Permitted Payment Stablecoin Issuer Anti-Money Laundering/Countering the Financing of Terrorism Program and Sanctions Compliance Program Requirements",
-      "received_date": "2026-11-18",
-      "rrid": "1602665",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1602665"
-    },
-    {
       "rin": "1506-AB72",
       "agency_code": "1506",
       "agency": "TREAS/FINCEN",
@@ -910,15 +856,6 @@
       "received_date": "2026-11-13",
       "rrid": "1599768",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1599768"
-    },
-    {
-      "rin": "1235-AA48",
-      "agency_code": "1235",
-      "agency": "DOL/WHD",
-      "title": "Joint Employer Status Under the Fair Labor Standards Act, Family and Medical Leave Act, and Migrant and Seasonal Agricultural Worker Protection Act",
-      "received_date": "2026-11-13",
-      "rrid": "1599766",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1599766"
     },
     {
       "rin": "3206-AO87",
@@ -1083,15 +1020,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1586365"
     },
     {
-      "rin": "0938-ZC11",
-      "agency_code": "0938",
-      "agency": "HHS/CMS",
-      "title": "Medicare Drug Price Negotiation Program: Final Guidance, Manufacturer Effectuation of the Maximum Fair Price in 2028",
-      "received_date": "2026-10-29",
-      "rrid": "1583915",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1583915"
-    },
-    {
       "rin": "1006-ZA03",
       "agency_code": "1006",
       "agency": "DOI/RB",
@@ -1236,15 +1164,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1558462"
     },
     {
-      "rin": "0648-BO41",
-      "agency_code": "0648",
-      "agency": "DOC/NOAA",
-      "title": "NEFMC Essential Fish Habitat 2025 Designations Framework Adjustment",
-      "received_date": "2026-10-13",
-      "rrid": "1541662",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1541662"
-    },
-    {
       "rin": "0625-AB33",
       "agency_code": "0625",
       "agency": "DOC/ITA",
@@ -1306,24 +1225,6 @@
       "received_date": "2026-09-28",
       "rrid": "1545967",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1545967"
-    },
-    {
-      "rin": "1004-AF55",
-      "agency_code": "1004",
-      "agency": "DOI/BLM",
-      "title": "Off-Road Vehicles",
-      "received_date": "2026-09-22",
-      "rrid": "1540966",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1540966"
-    },
-    {
-      "rin": "1210-AC21",
-      "agency_code": "1210",
-      "agency": "DOL/EBSA",
-      "title": "Exemption for Certain Automatic Portability Transactions",
-      "received_date": "2026-09-14",
-      "rrid": "1532865",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1532865"
     },
     {
       "rin": "2060-AW72",
@@ -1506,15 +1407,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1475164"
     },
     {
-      "rin": "1018-BI75",
-      "agency_code": "1018",
-      "agency": "DOI/FWS",
-      "title": "Endangered and Threatened Wildlife and Plants; Interagency Cooperation",
-      "received_date": "2026-07-22",
-      "rrid": "1475162",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1475162"
-    },
-    {
       "rin": "0648-BN79",
       "agency_code": "0648",
       "agency": "DOC/NOAA",
@@ -1522,6 +1414,15 @@
       "received_date": "2026-07-22",
       "rrid": "1475166",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1475166"
+    },
+    {
+      "rin": "1018-BI75",
+      "agency_code": "1018",
+      "agency": "DOI/FWS",
+      "title": "Endangered and Threatened Wildlife and Plants; Interagency Cooperation",
+      "received_date": "2026-07-22",
+      "rrid": "1475162",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1475162"
     },
     {
       "rin": "2120-AL82",
