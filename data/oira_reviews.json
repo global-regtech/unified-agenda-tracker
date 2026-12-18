@@ -1,7 +1,43 @@
 {
-  "generated_at": "2026-12-17T17:58:52Z",
-  "count": 178,
+  "generated_at": "2026-12-18T17:46:47Z",
+  "count": 175,
   "reviews": [
+    {
+      "rin": "0648-BO49",
+      "agency_code": "0648",
+      "agency": "DOC/NOAA",
+      "title": "Florida Keys National Marine Sanctuary Regulations",
+      "received_date": "2026-12-17",
+      "rrid": "1635915",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1635915"
+    },
+    {
+      "rin": "3235-AN50",
+      "agency_code": "3235",
+      "agency": "SEC",
+      "title": "Amendments to the Trade-Through Rule",
+      "received_date": "2026-12-17",
+      "rrid": "1623417",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1623417"
+    },
+    {
+      "rin": "0960-AJ10",
+      "agency_code": "0960",
+      "agency": "SSA",
+      "title": "Removal of Needs-Based Refugee Act Assistance from the List of Public Income-Maintenance Payments in the Definition of a Public Assistance household",
+      "received_date": "2026-12-17",
+      "rrid": "1635916",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1635916"
+    },
+    {
+      "rin": "0917-AA27",
+      "agency_code": "0917",
+      "agency": "HHS/IHS",
+      "title": "Calendar Year 2027 Reimbursement Rates Notice",
+      "received_date": "2026-12-17",
+      "rrid": "1638412",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1638412"
+    },
     {
       "rin": "0694-AK63",
       "agency_code": "0694",
@@ -66,15 +102,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1617612"
     },
     {
-      "rin": "2120-AM28",
-      "agency_code": "2120",
-      "agency": "DOT/FAA",
-      "title": "Noise Certification and En Route Standards for Supersonic Airplanes",
-      "received_date": "2026-12-15",
-      "rrid": "1628417",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1628417"
-    },
-    {
       "rin": "1400-AG40",
       "agency_code": "1400",
       "agency": "STATE",
@@ -82,6 +109,15 @@
       "received_date": "2026-12-15",
       "rrid": "1628414",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1628414"
+    },
+    {
+      "rin": "2120-AM28",
+      "agency_code": "2120",
+      "agency": "DOT/FAA",
+      "title": "Noise Certification and En Route Standards for Supersonic Airplanes",
+      "received_date": "2026-12-15",
+      "rrid": "1628417",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1628417"
     },
     {
       "rin": "2040-AG41",
@@ -298,15 +334,6 @@
       "received_date": "2026-12-07",
       "rrid": "1618416",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1618416"
-    },
-    {
-      "rin": "0910-ZE15",
-      "agency_code": "0910",
-      "agency": "HHS/FDA",
-      "title": "Evaluating Test Methods in Over-the-Counter (OTC) Monographs for OTC Monograph Drugs; Request for Information",
-      "received_date": "2026-12-07",
-      "rrid": "1620916",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1620916"
     },
     {
       "rin": "0910-ZE14",
@@ -570,15 +597,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1602667"
     },
     {
-      "rin": "0910-AJ13",
-      "agency_code": "0910",
-      "agency": "HHS/FDA",
-      "title": "Responsibilities of Sponsors and Investigators for Clinical Investigations of Human Drugs and Biological Products",
-      "received_date": "2026-11-25",
-      "rrid": "1612815",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1612815"
-    },
-    {
       "rin": "1901-AB79",
       "agency_code": "1901",
       "agency": "DOE/ENDEP",
@@ -777,15 +795,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1571312"
     },
     {
-      "rin": "0910-ZE10",
-      "agency_code": "0910",
-      "agency": "HHS/FDA",
-      "title": "Informative Bayesian Methods in Pediatric Clinical Trials; Draft Guidance for Industry; Availability",
-      "received_date": "2026-11-18",
-      "rrid": "1604763",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1604763"
-    },
-    {
       "rin": "2060-AW91",
       "agency_code": "2060",
       "agency": "EPA/OAR",
@@ -793,24 +802,6 @@
       "received_date": "2026-11-18",
       "rrid": "1594165",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1594165"
-    },
-    {
-      "rin": "0648-BN38",
-      "agency_code": "0648",
-      "agency": "DOC/NOAA",
-      "title": "Taking Marine Mammals Incidental to Ice Road and Ice Trail Construction, Operation, and Maintenance Activities on Alaska's North Slope",
-      "received_date": "2026-11-18",
-      "rrid": "1596563",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1596563"
-    },
-    {
-      "rin": "1506-AB72",
-      "agency_code": "1506",
-      "agency": "TREAS/FINCEN",
-      "title": "Anti-Money Laundering and Countering the Financing of Terrorism Programs",
-      "received_date": "2026-11-18",
-      "rrid": "1602663",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1602663"
     },
     {
       "rin": "0906-AB34",
@@ -865,15 +856,6 @@
       "received_date": "2026-11-13",
       "rrid": "1599767",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1599767"
-    },
-    {
-      "rin": "1010-ZA04",
-      "agency_code": "1010",
-      "agency": "DOI/BOEM (MMA)",
-      "title": "Request for Information Regarding the Department of Interior's Federal Outer Continental Shelf Reef-in-Place Program",
-      "received_date": "2026-11-13",
-      "rrid": "1599612",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1599612"
     },
     {
       "rin": "1014-AA44",
@@ -1245,15 +1227,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1510513"
     },
     {
-      "rin": "0925-ZA21",
-      "agency_code": "0925",
-      "agency": "HHS/NIH",
-      "title": "2026 NIH Research Plan on Rehabilitation",
-      "received_date": "2026-09-11",
-      "rrid": "1530363",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1530363"
-    },
-    {
       "rin": "0720-AB94",
       "agency_code": "0720",
       "agency": "DOW/DODOASHA",
@@ -1407,15 +1380,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1475164"
     },
     {
-      "rin": "0648-BN79",
-      "agency_code": "0648",
-      "agency": "DOC/NOAA",
-      "title": "Endangered and Threatened Wildlife and Plants; Interagency Cooperation Regulations",
-      "received_date": "2026-07-22",
-      "rrid": "1475166",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1475166"
-    },
-    {
       "rin": "1018-BI75",
       "agency_code": "1018",
       "agency": "DOI/FWS",
@@ -1423,6 +1387,15 @@
       "received_date": "2026-07-22",
       "rrid": "1475162",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1475162"
+    },
+    {
+      "rin": "0648-BN79",
+      "agency_code": "0648",
+      "agency": "DOC/NOAA",
+      "title": "Endangered and Threatened Wildlife and Plants; Interagency Cooperation Regulations",
+      "received_date": "2026-07-22",
+      "rrid": "1475166",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1475166"
     },
     {
       "rin": "2120-AL82",
