@@ -1,7 +1,61 @@
 {
-  "generated_at": "2026-12-18T17:46:47Z",
-  "count": 175,
+  "generated_at": "2026-12-19T17:13:22Z",
+  "count": 173,
   "reviews": [
+    {
+      "rin": "3150-AL36",
+      "agency_code": "3150",
+      "agency": "NRC",
+      "title": "Licensing Requirements for Microreactors and Other Reactors with Comparable Risk Profiles [NRC-2025-0379]",
+      "received_date": "2026-12-18",
+      "rrid": "1633465",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1633465"
+    },
+    {
+      "rin": "0925-ZA35",
+      "agency_code": "0925",
+      "agency": "HHS/NIH",
+      "title": "Notice of Change to NIH's Policy on Special Council Review of Research Applications",
+      "received_date": "2026-12-18",
+      "rrid": "1638666",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1638666"
+    },
+    {
+      "rin": "0910-ZE32",
+      "agency_code": "0910",
+      "agency": "HHS/FDA",
+      "title": "Enforcement Priorities for Certain New Tobacco Products Marketed Without Premarket Authorization; Guidance for Industry (Revised); Availability",
+      "received_date": "2026-12-18",
+      "rrid": "1638665",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1638665"
+    },
+    {
+      "rin": "2137-AF67",
+      "agency_code": "2137",
+      "agency": "DOT/PHMSA",
+      "title": "Hazardous Materials: Improving the Safety of Transporting Damaged, Defective, or Recalled Lithium Cells or Batteries",
+      "received_date": "2026-12-18",
+      "rrid": "1638662",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1638662"
+    },
+    {
+      "rin": "2137-ZA13",
+      "agency_code": "2137",
+      "agency": "DOT/PHMSA",
+      "title": "STATEMENT OF ENFORCEMENT POLICY  ON PIPELINE SAFETY MANAGEMENT SYSTEMS",
+      "received_date": "2026-12-18",
+      "rrid": "1638664",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1638664"
+    },
+    {
+      "rin": "1210-AC39",
+      "agency_code": "1210",
+      "agency": "DOL/EBSA",
+      "title": "Requirements Related to the Mental Health Parity and Addiction Equity Act",
+      "received_date": "2026-12-18",
+      "rrid": "1638663",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1638663"
+    },
     {
       "rin": "0648-BO49",
       "agency_code": "0648",
@@ -10,24 +64,6 @@
       "received_date": "2026-12-17",
       "rrid": "1635915",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1635915"
-    },
-    {
-      "rin": "3235-AN50",
-      "agency_code": "3235",
-      "agency": "SEC",
-      "title": "Amendments to the Trade-Through Rule",
-      "received_date": "2026-12-17",
-      "rrid": "1623417",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1623417"
-    },
-    {
-      "rin": "0960-AJ10",
-      "agency_code": "0960",
-      "agency": "SSA",
-      "title": "Removal of Needs-Based Refugee Act Assistance from the List of Public Income-Maintenance Payments in the Definition of a Public Assistance household",
-      "received_date": "2026-12-17",
-      "rrid": "1635916",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1635916"
     },
     {
       "rin": "0917-AA27",
@@ -102,15 +138,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1617612"
     },
     {
-      "rin": "1400-AG40",
-      "agency_code": "1400",
-      "agency": "STATE",
-      "title": "Schedule of Fees for Consular Services-Immigrant Visas, K, E, J Waiver, and Diversity Visa Fee Adjustments",
-      "received_date": "2026-12-15",
-      "rrid": "1628414",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1628414"
-    },
-    {
       "rin": "2120-AM28",
       "agency_code": "2120",
       "agency": "DOT/FAA",
@@ -118,6 +145,15 @@
       "received_date": "2026-12-15",
       "rrid": "1628417",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1628417"
+    },
+    {
+      "rin": "1400-AG40",
+      "agency_code": "1400",
+      "agency": "STATE",
+      "title": "Schedule of Fees for Consular Services-Immigrant Visas, K, E, J Waiver, and Diversity Visa Fee Adjustments",
+      "received_date": "2026-12-15",
+      "rrid": "1628414",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1628414"
     },
     {
       "rin": "2040-AG41",
@@ -210,15 +246,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1599164"
     },
     {
-      "rin": "1545-BS06",
-      "agency_code": "1545",
-      "agency": "TREAS/IRS",
-      "title": "Application of the Personal Responsibility and Work Opportunity Reconciliation Act of 1996 (PRWORA) to the Refunded Portion of Certain Federal Refundable Tax Credits",
-      "received_date": "2026-12-09",
-      "rrid": "1625916",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1625916"
-    },
-    {
       "rin": "0910-ZE28",
       "agency_code": "0910",
       "agency": "HHS/FDA",
@@ -264,15 +291,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1623415"
     },
     {
-      "rin": "1010-AE26",
-      "agency_code": "1010",
-      "agency": "DOI/BOEM (MMA)",
-      "title": "Risk Management and Financial Assurance for Outer Continental Shelf Lease and Grant Obligations",
-      "received_date": "2026-12-08",
-      "rrid": "1620919",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1620919"
-    },
-    {
       "rin": "1004-ZB09",
       "agency_code": "1004",
       "agency": "DOI/BLM",
@@ -289,15 +307,6 @@
       "received_date": "2026-12-08",
       "rrid": "1623414",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1623414"
-    },
-    {
-      "rin": "0925-ZA31",
-      "agency_code": "0925",
-      "agency": "HHS/NIH",
-      "title": "Continuation of Modifications to Peer Review Practices",
-      "received_date": "2026-12-08",
-      "rrid": "1623412",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1623412"
     },
     {
       "rin": "2140-AB72",
@@ -361,24 +370,6 @@
       "received_date": "2026-12-07",
       "rrid": "1618417",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1618417"
-    },
-    {
-      "rin": "0970-AD48",
-      "agency_code": "0970",
-      "agency": "HHS/ACF",
-      "title": "Reducing Bureaucracy and Burden for the Repatriation of Mentally Ill Nationals",
-      "received_date": "2026-12-07",
-      "rrid": "1620914",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1620914"
-    },
-    {
-      "rin": "0970-AD50",
-      "agency_code": "0970",
-      "agency": "HHS/ACF",
-      "title": "Further Reducing Bureaucracy and Burden from the Administration for Native Americans",
-      "received_date": "2026-12-07",
-      "rrid": "1620915",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1620915"
     },
     {
       "rin": "3133-AG10",
@@ -921,15 +912,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1599163"
     },
     {
-      "rin": "2700-AE79",
-      "agency_code": "2700",
-      "agency": "NASA",
-      "title": "Implementation of the Administrative False Claims Act",
-      "received_date": "2026-11-06",
-      "rrid": "1596568",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1596568"
-    },
-    {
       "rin": "0910-ZE05",
       "agency_code": "0910",
       "agency": "HHS/FDA",
@@ -1380,15 +1362,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1475164"
     },
     {
-      "rin": "1018-BI75",
-      "agency_code": "1018",
-      "agency": "DOI/FWS",
-      "title": "Endangered and Threatened Wildlife and Plants; Interagency Cooperation",
-      "received_date": "2026-07-22",
-      "rrid": "1475162",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1475162"
-    },
-    {
       "rin": "0648-BN79",
       "agency_code": "0648",
       "agency": "DOC/NOAA",
@@ -1396,6 +1369,15 @@
       "received_date": "2026-07-22",
       "rrid": "1475166",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1475166"
+    },
+    {
+      "rin": "1018-BI75",
+      "agency_code": "1018",
+      "agency": "DOI/FWS",
+      "title": "Endangered and Threatened Wildlife and Plants; Interagency Cooperation",
+      "received_date": "2026-07-22",
+      "rrid": "1475162",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1475162"
     },
     {
       "rin": "2120-AL82",
