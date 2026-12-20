@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-19T17:13:22Z",
-  "count": 173,
+  "generated_at": "2026-12-20T17:26:06Z",
+  "count": 174,
   "reviews": [
+    {
+      "rin": "2120-AM52",
+      "agency_code": "2120",
+      "agency": "DOT/FAA",
+      "title": "Extension of the Prohibition Against Certain Flights in the Territory and Airspace of Somalia",
+      "received_date": "2026-12-18",
+      "rrid": "1638413",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1638413"
+    },
+    {
+      "rin": "1904-AF72",
+      "agency_code": "1904",
+      "agency": "DOE/EE",
+      "title": "Procedures, Interpretations, and Policies for Consideration in New or Revised Energy Conservation Standards and Test Procedures for Consumer Products and Commercial/Industrial Equipment",
+      "received_date": "2026-12-18",
+      "rrid": "1638669",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1638669"
+    },
     {
       "rin": "3150-AL36",
       "agency_code": "3150",
@@ -138,15 +156,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1617612"
     },
     {
-      "rin": "2120-AM28",
-      "agency_code": "2120",
-      "agency": "DOT/FAA",
-      "title": "Noise Certification and En Route Standards for Supersonic Airplanes",
-      "received_date": "2026-12-15",
-      "rrid": "1628417",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1628417"
-    },
-    {
       "rin": "1400-AG40",
       "agency_code": "1400",
       "agency": "STATE",
@@ -154,6 +163,15 @@
       "received_date": "2026-12-15",
       "rrid": "1628414",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1628414"
+    },
+    {
+      "rin": "2120-AM28",
+      "agency_code": "2120",
+      "agency": "DOT/FAA",
+      "title": "Noise Certification and En Route Standards for Supersonic Airplanes",
+      "received_date": "2026-12-15",
+      "rrid": "1628417",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1628417"
     },
     {
       "rin": "2040-AG41",
@@ -919,15 +937,6 @@
       "received_date": "2026-11-06",
       "rrid": "1594164",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1594164"
-    },
-    {
-      "rin": "1117-ZA15",
-      "agency_code": "1117",
-      "agency": "DOJ/DEA",
-      "title": "Designation of 4-Hydroxypiperidine and 1-Phenethyl-4-hydroxypiperidine, Precursor Chemicals Used in the Illicit Manufacture of Fentanyl, as List I Chemicals",
-      "received_date": "2026-11-06",
-      "rrid": "1591562",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1591562"
     },
     {
       "rin": "0584-AF21",
