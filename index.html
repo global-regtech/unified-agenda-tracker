@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The Fall 2025 Unified Agenda is 130 days overdue</title>
-  <meta name="description" content="The federal government is legally required to publish the Unified Agenda of regulatory actions twice a year. The Fall 2025 edition is overdue.">
+  <title>The 2026 Unified Agenda was published July 3, 2026</title>
+  <meta name="description" content="The federal government is legally required to publish the Unified Agenda of regulatory actions twice a year. Track how late each edition arrives.">
 <style>
     /* Reset and base */
     * {
@@ -449,7 +449,7 @@
   color: #166534;
 }
 
-.signal-pill.lobbying {
+.signal-pill.advocacy {
   background: #ede9fe;
   color: #6d28d9;
 }
@@ -466,12 +466,12 @@
 
     <p class="eyebrow">Regulatory Transparency Tracker</p>
 
-<h1>The <span class="edition-name">Fall 2025</span> Unified Agenda is <span class="count">130</span> days overdue.</h1>
+<h1 id="headline">The <span class="edition-name">2026</span> Unified Agenda was published July 3, 2026.</h1>
 
-<p class="lede">
+<p class="lede" id="lede">
   The federal government is legally required to publish the Unified Agenda
-  of regulatory actions twice a year. The <span class="edition-name">Fall 2025</span> edition was due by
-  <span class="deadline-date">December 31, 2025</span>. It has not been published.
+  of regulatory actions twice a year. The previous edition came out in
+  September 2025, and the Fall 2025 edition was never published.
 </p>
     <section>
       <h2>Why this matters</h2>
@@ -488,7 +488,9 @@
       <p>
         The pattern is broader than one missing edition. The Spring 2025
         edition was itself published on September 4, 2025 — three to five
-        months past its historical window. Late publication has become routine.
+        months past its historical window. The Fall 2025 edition never
+        appeared, and the 2026 edition followed on July 3, 2026. Late
+        publication has become routine.
       </p>
     </section>
 
@@ -496,9 +498,10 @@
   <h2 style="font-size: 1.5rem; margin-bottom: 0.5rem;">Publication cadence, 2010–today</h2>
   <p style="color: #555; line-height: 1.5; margin-bottom: 1.5rem;">
     Each bar shows how many days passed between consecutive Unified Agenda editions.
-    The legally implied cadence is twice a year (roughly 180 days). The final red bar
-    is the time elapsed since the most recent edition (Spring 2025, published
-    September 22, 2025), and it's still growing.
+    The legally implied cadence is twice a year (roughly 180 days). The final bar
+    is the time elapsed since the most recent edition, and it turns red once it
+    passes 180 days. Dates are when each edition went live on reginfo.gov where
+    known, otherwise its Federal Register publication date.
   </p>
   <canvas id="cadence-chart"></canvas>
 </section>
@@ -578,7 +581,7 @@
   <button class="filter-btn" data-filter="has-ria">Has analysis</button>
   <button class="filter-btn" data-filter="no-ria">No analysis posted</button>
   <button class="filter-btn" data-filter="high-comments">High comment volume</button>
-  <button class="filter-btn" data-filter="lobbying">Lobbying activity</button>
+  <button class="filter-btn" data-filter="advocacy">Advocacy activity</button>
  
 </div>
   <input type="text" id="rules-search" placeholder="e.g. heat rule, EPA, 2030-AV38…" autocomplete="off">
@@ -604,10 +607,11 @@ passes through) with each rule's clock now visible and searchable.
 </p>
 
 <p>
-    More signals are planned: rules OIRA has quietly withdrawn or returned
-    during review, the EO 12866 meeting log (regulatory-side lobbying made
-    visible), and a per-rule view that ties together the Unified Agenda,
-    OIRA review, and Federal Register publication.
+  The pre-publication pipeline is now visible end-to-end: the Unified
+    Agenda, OIRA review (with days-at-OIRA and EO 12866 advocacy meetings),
+    the comment period, and Federal Register publication — tied together
+    on a per-rule timeline. Still on the roadmap: rules OIRA has quietly
+    withdrawn or returned during review.
 </p>
 
 <p>
@@ -654,7 +658,7 @@ passes through) with each rule's clock now visible and searchable.
       const curr = new Date(valid[i].publication_date);
       const days = Math.round((curr - prev) / (1000 * 60 * 60 * 24));
       bars.push({
-        label: editionName(valid[i].publication_date),
+        label: valid[i].edition || editionName(valid[i].publication_date),
         days,
         pending: false,
       });
@@ -664,7 +668,7 @@ passes through) with each rule's clock now visible and searchable.
     const last = new Date(valid[valid.length - 1].publication_date);
     const today = new Date();
     const pendingDays = Math.round((today - last) / (1000 * 60 * 60 * 24));
-    bars.push({ label: 'Fall 2025 (pending)', days: pendingDays, pending: true });
+    bars.push({ label: 'Next edition (pending)', days: pendingDays, pending: true });
 
     const ctx = document.getElementById('cadence-chart').getContext('2d');
     new Chart(ctx, {
@@ -676,7 +680,7 @@ passes through) with each rule's clock now visible and searchable.
             type: 'bar',
             label: 'Days since previous edition',
             data: bars.map(b => b.days),
-            backgroundColor: bars.map(b => b.pending ? '#dc2626' : '#3b82f6'),
+            backgroundColor: bars.map(b => b.pending ? (b.days > 180 ? '#dc2626' : '#f59e0b') : '#3b82f6'),
             order: 2,
           },
           {
@@ -764,7 +768,7 @@ document.querySelectorAll('.filter-btn[data-filter]').forEach(btn => {
   if (f === 'has-ria')  count = allRules.filter(r => (r.economic_analysis || {}).state === 'available').length;
   if (f === 'no-ria')   count = allRules.filter(r => (r.economic_analysis || {}).state === 'expected_missing').length;
   if (f === 'high-comments') count = allRules.filter(r => (r.comment_count || 0) >= 100).length;
-  if (f === 'lobbying') count = allRules.filter(r => ((r.meetings || {}).count || 0) > 0).length;
+  if (f === 'advocacy') count = allRules.filter(r => ((r.meetings || {}).count || 0) > 0).length;
   btn.textContent = `${btn.textContent} (${count.toLocaleString()})`;
 });
 
@@ -816,9 +820,9 @@ const SIGNAL_WEIGHTS = {
   // Anomaly / gap
   missingRia: 1,             // expected_missing state
 
-  // Lobbying activity (EO 12866 meetings)
+  // Advocacy activity (EO 12866 meetings)
   hasMeetings: 1,         // any meetings logged → importance signal
-  heavyLobbying: 2,       // 5+ unique outside orgs → additive on hasMeetings
+  heavyAdvocacy: 2,       // 5+ unique outside orgs → additive on hasMeetings
   recentMeeting: 2,       // meeting in last 14 days → imminence signal
 
   // Suppression
@@ -860,10 +864,10 @@ function scoreCurationImportance(rule) {
   // At OIRA — only push a pill for the anomaly (stalled), not the base state
   if (rule.at_oira) {
     score += SIGNAL_WEIGHTS.atOiraBase;
-    const days = rule.oira_days ?? daysBetween(rule.oira_received);
+    const days = daysBetween(rule.oira_received);
     if (days != null && days > 180) {
-      score += SIGNAL_WEIGHTS.oiraAnomaly180;
-      reasons.push(`Stalled at OIRA · ${days}d`);
+  score += SIGNAL_WEIGHTS.oiraAnomaly180;
+  reasons.push(`Stalled at OIRA`);
     } else if (days != null && days > 90) {
       score += SIGNAL_WEIGHTS.oiraAnomaly90;
       // No pill — base At OIRA is already a card badge
@@ -903,16 +907,16 @@ function scoreCurationImportance(rule) {
     score += SIGNAL_WEIGHTS.missingRia;
   }
 
-  // Lobbying — not on card, all pills kept
+  // Advocacy — not on card, all pills kept
   const meetings = rule.meetings;
   if (meetings && meetings.count > 0) {
     score += SIGNAL_WEIGHTS.hasMeetings;
     const orgCount = meetings.outside_org_count || 0;
     if (orgCount >= 5) {
-      score += SIGNAL_WEIGHTS.heavyLobbying;
-      reasons.push(`Lobbied by ${orgCount} orgs`);
+      score += SIGNAL_WEIGHTS.heavyAdvocacy;
+      reasons.push(`${orgCount} advocacy orgs`);
     } else if (orgCount > 0) {
-      reasons.push(`Lobbied by ${orgCount} org${orgCount === 1 ? '' : 's'}`);
+      reasons.push(`${orgCount} advocacy org${orgCount === 1 ? '' : 's'}`);
     }
     if ((meetings.recent_count || 0) > 0) {
       score += SIGNAL_WEIGHTS.recentMeeting;
@@ -1036,8 +1040,8 @@ function signalPill(reason) {
   if (reason.startsWith('Comments close in')) cls += ' urgent';
   else if (reason.includes('stalled')) cls += ' stalled';
   else if (reason.includes('comments') && !reason.includes('No analysis')) cls += ' attention';
-  else if (reason.includes('Lobbied') || reason.includes('Meeting in') || reason.includes('meetings'))
-    cls += ' lobbying';
+  else if (reason.includes('advocacy') || reason.includes('Meeting in') || reason.includes('meetings'))
+    cls += ' advocacy';
   return `<span class="${cls}">${escapeHtml(reason)}</span>`;
 }
 
@@ -1055,7 +1059,8 @@ function getPool() {
     return allRules
       .filter(r => (r.comment_count || 0) >= 100)
       .sort((a, b) => (b.comment_count || 0) - (a.comment_count || 0));
-  if (activeFilter === 'lobbying') {
+  }
+  if (activeFilter === 'advocacy') {
     return allRules
       .filter(r => ((r.meetings || {}).count || 0) > 0)
       .sort((a, b) => {
@@ -1066,7 +1071,6 @@ function getPool() {
         if (recentDiff !== 0) return recentDiff;
         return (bm.outside_org_count || 0) - (am.outside_org_count || 0);
       });
-}
   }
   return allRules;
 }
@@ -1369,12 +1373,9 @@ loadOiraData();
       return `Fall ${year}`;
     }
 
-    // Given an edition name like "Spring 2025", return the next one due.
-    function nextEditionAfter(name) {
-      const [season, yearStr] = name.split(' ');
-      const year = parseInt(yearStr, 10);
-      return season === 'Spring' ? `Fall ${year}` : `Spring ${year + 1}`;
-    }
+    const fmt = d => d.toLocaleDateString('en-US', {
+      year: 'numeric', month: 'long', day: 'numeric'
+    });
 
     const response = await fetch('/data/agenda_history.json');
     const editions = await response.json();
@@ -1390,15 +1391,36 @@ loadOiraData();
     const msPerDay = 1000 * 60 * 60 * 24;
     const daysOverdue = Math.floor((today - deadline) / msPerDay);
 
-    const lastName = editionName(lastEdition.publication_date);
-    const nextName = nextEditionAfter(lastName);
+    const lastName = lastEdition.edition || editionName(lastEdition.publication_date);
+    const prevEdition = valid[valid.length - 2];
+    const prevDate = prevEdition ? new Date(prevEdition.publication_date) : null;
+    const gapDays = prevDate ? Math.round((lastDate - prevDate) / msPerDay) : null;
+    const daysLeft = Math.ceil((deadline - today) / msPerDay);
 
-    // Update the headline number.
-    const countElement = document.querySelector('.count');
-    if (countElement) countElement.textContent = daysOverdue;
+    const headline = document.getElementById('headline');
+    const lede = document.getElementById('lede');
 
-    // Update the page title.
-    document.title = `The ${nextName} Unified Agenda is ${daysOverdue} days overdue`;
+    if (daysOverdue > 0) {
+      // Past the 180-day mark with no new edition: the original "overdue" framing.
+      if (headline) headline.innerHTML =
+        `The next Unified Agenda is <span class="count">${daysOverdue}</span> days overdue.`;
+      if (lede) lede.textContent =
+        `The federal government is legally required to publish the Unified Agenda ` +
+        `of regulatory actions twice a year. The last edition (${lastName}) was published ` +
+        `${fmt(lastDate)}, so the next was expected by ${fmt(deadline)}. It has not been published.`;
+      document.title = `The next Unified Agenda is ${daysOverdue} days overdue`;
+    } else {
+      if (headline) headline.innerHTML =
+        `The <span class="edition-name">${lastName}</span> Unified Agenda was published ` +
+        `${fmt(lastDate)}.`;
+      if (lede) lede.textContent =
+        `The federal government is legally required to publish the Unified Agenda of ` +
+        `regulatory actions twice a year. ` +
+        (gapDays !== null ? `This edition arrived ${gapDays} days after the previous one. ` : '') +
+        `On a 180-day cadence the next edition is expected by ${fmt(deadline)}` +
+        (daysLeft > 0 ? ` (${daysLeft} days from now).` : '.');
+      document.title = `The ${lastName} Unified Agenda was published ${fmt(lastDate)}`;
+    }
 
     // Update the "Last updated" footer line.
     const todayFormatted = today.toLocaleDateString('en-US', {

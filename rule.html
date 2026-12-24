@@ -117,26 +117,26 @@
   .analysis-missing strong { color: var(--active); font-size: 14px; }
   .analysis-missing p { margin: 4px 0 0; font-size: 13px; color: var(--ink-soft); line-height: 1.5; }
   .analysis-info { font-size: 14px; color: var(--ink-soft); line-height: 1.5; }
-  /* Tier 4: Lobbying activity card — same chrome as analysis-card */
-.lobbying-card {
+  /* Tier 4: advocacy activity card — same chrome as analysis-card */
+.advocacy-card {
   background: var(--surface); border: 1px solid var(--line); border-radius: 6px;
   padding: 14px 16px; margin-bottom: 26px;
 }
-.lobbying-card h2 {
+.advocacy-card h2 {
   font-size: 11px; letter-spacing: .08em; text-transform: uppercase;
   color: var(--ink-faint); margin: 0 0 12px; font-weight: 600;
 }
 
-.lobbying-summary {
+.advocacy-summary {
   font-size: 14px; color: var(--ink-soft);
   padding-bottom: 12px; margin-bottom: 14px;
   border-bottom: 1px solid var(--line);
 }
-.lobbying-summary strong { color: var(--ink); font-weight: 600; }
+.advocacy-summary strong { color: var(--ink); font-weight: 600; }
 
-.lobbying-section { margin-top: 16px; }
-.lobbying-section:first-of-type { margin-top: 0; }
-.lobbying-section h3 {
+.advocacy-section { margin-top: 16px; }
+.advocacy-section:first-of-type { margin-top: 0; }
+.advocacy-section h3 {
   font-size: 11px; letter-spacing: .08em; text-transform: uppercase;
   color: var(--ink-faint); margin: 0 0 8px; font-weight: 600;
 }
@@ -184,10 +184,10 @@
 }
 .org-group-label { font-weight: 600; color: var(--ink-soft); }
 .org-group.industry .org-group-label { color: #8a6d22; }
-.org-group.advocacy .org-group-label { color: var(--done); }
+.org-group.public-interest .org-group-label { color: var(--done); }
 .org-group-list { color: var(--ink); }
 
-.lobbying-empty-note {
+.advocacy-empty-note {
   font-size: 13px; color: var(--ink-faint); font-style: italic;
 }
 
@@ -297,9 +297,9 @@
       <h2>Economic Analysis</h2>
       <div id="analysis-content"></div>
     </section>
-    <section class="lobbying-card" id="lobbying" hidden>
-    <h2>Lobbying Activity</h2>
-    <div id="lobbying-content"></div>
+    <section class="advocacy-card" id="advocacy" hidden>
+    <h2>advocacy Activity</h2>
+    <div id="advocacy-content"></div>
     </section>
   </header>
 
@@ -318,8 +318,8 @@
    to read live data (see the commented loadFromIndex() function).
    Field names match build-rules-index.py exactly.
    ════════════════════════════════════════════════════════════════ */
-const AGENDA_EDITION = "Spring 2025";
-const AGENDA_EDITION_DATE = "2025-09-22";   // edition publication date
+const AGENDA_EDITION = "2026";
+const AGENDA_EDITION_DATE = "2026-07-03";   // edition publication date
 
 const EXAMPLES = [
   // A — finalized significant rule. Not at OIRA now, so oira_received is null
@@ -714,18 +714,18 @@ function render(r) {
   }
 
   renderEconomicAnalysis(r);
-  renderLobbying(r);
+  renderadvocacy(r);
 
-  /* Tier 4: Lobbying activity — EO 12866 meeting log per rule.
+  /* Tier 4: advocacy activity — EO 12866 meeting log per rule.
    Pulls per-meeting detail from data/oira_meetings.json (richer than the
    aggregate in rules_index.json — has dates, requestor orgs, meeting IDs).
    Falls back gracefully to aggregate-only if oira_meetings.json is missing. */
 
 const MEETING_PREVIEW_COUNT = 5;
-let LOBBYING_STATE = { expanded: false, meetings: [], rule: null };
+let ADVOCACY_STATE = { expanded: false, meetings: [], rule: null };
 
-async function renderLobbying(r) {
-  const section = document.getElementById("lobbying");
+async function renderadvocacy(r) {
+  const section = document.getElementById("advocacy");
   const m = r.meetings;
   if (!m || !m.count || m.count === 0) {
     section.hidden = true;
@@ -743,13 +743,13 @@ async function renderLobbying(r) {
     console.warn("Could not load oira_meetings.json:", e);
   }
 
-  LOBBYING_STATE = { expanded: false, meetings: detailedMeetings, rule: r };
+  ADVOCACY_STATE = { expanded: false, meetings: detailedMeetings, rule: r };
   section.hidden = false;
-  paintLobbying();
+  paintadvocacy();
 }
 
-function paintLobbying() {
-  const r = LOBBYING_STATE.rule;
+function paintadvocacy() {
+  const r = ADVOCACY_STATE.rule;
   if (!r) return;
   const m = r.meetings;
 
@@ -767,17 +767,17 @@ function paintLobbying() {
   if (m.has_more_unscraped) {
     summaryParts.push(`<span style="color:var(--ink-faint)">showing 10 of ${m.count}</span>`);
   }
-  let html = `<div class="lobbying-summary">${summaryParts.join(" · ")}</div>`;
+  let html = `<div class="advocacy-summary">${summaryParts.join(" · ")}</div>`;
 
   // --- Recent meetings list (requires oira_meetings.json) ---
-  if (LOBBYING_STATE.meetings.length > 0) {
-    const sorted = [...LOBBYING_STATE.meetings].sort((a, b) =>
+  if (ADVOCACY_STATE.meetings.length > 0) {
+    const sorted = [...ADVOCACY_STATE.meetings].sort((a, b) =>
       (b.date || "").localeCompare(a.date || ""));
-    const visible = LOBBYING_STATE.expanded
+    const visible = ADVOCACY_STATE.expanded
       ? sorted
       : sorted.slice(0, MEETING_PREVIEW_COUNT);
 
-    html += `<div class="lobbying-section"><h3>Recent meetings</h3><ul class="meetings-list">`;
+    html += `<div class="advocacy-section"><h3>Recent meetings</h3><ul class="meetings-list">`;
     for (const meeting of visible) {
       const dateStr  = formatMeetingDate(meeting.date);
       const orgName  = meeting.requestor_org || "Unspecified requestor";
@@ -795,8 +795,8 @@ function paintLobbying() {
     html += `</ul>`;
 
     if (sorted.length > MEETING_PREVIEW_COUNT) {
-      html += `<button class="show-all-meetings" onclick="toggleLobbyingMeetings()">
-        ${LOBBYING_STATE.expanded
+      html += `<button class="show-all-meetings" onclick="toggleadvocacyMeetings()">
+        ${ADVOCACY_STATE.expanded
           ? "↑ Show fewer"
           : `↓ Show all ${sorted.length} meetings`}
       </button>`;
@@ -804,25 +804,25 @@ function paintLobbying() {
     html += `</div>`;
   } else if (m.count > 0) {
     // Aggregate says there are meetings, but oira_meetings.json wasn't loadable
-    html += `<div class="lobbying-section">
-      <p class="lobbying-empty-note">Per-meeting detail not available in this view.</p>
+    html += `<div class="advocacy-section">
+      <p class="advocacy-empty-note">Per-meeting detail not available in this view.</p>
     </div>`;
   }
 
-  // --- Who's lobbying (always available from rules_index.json) ---
+  // --- Who's engaging (always available from rules_index.json) ---
   const groups = [];
   if (m.industry_orgs && m.industry_orgs.length) {
     groups.push({ label: "Industry", orgs: m.industry_orgs, cls: "industry" });
   }
-  if (m.advocacy_orgs && m.advocacy_orgs.length) {
-    groups.push({ label: "Advocacy", orgs: m.advocacy_orgs, cls: "advocacy" });
+  if (m.public_interest_orgs && m.public_interest_orgs.length) {
+    groups.push({ label: "Public Interest", orgs: m.public_interest_orgs, cls: "public-interest" });
   }
   if (m.other_orgs && m.other_orgs.length) {
     groups.push({ label: "Other",    orgs: m.other_orgs,    cls: "other"    });
   }
 
   if (groups.length > 0) {
-    html += `<div class="lobbying-section"><h3>Who's lobbying</h3>`;
+    html += `<div class="advocacy-section"><h3>Who's advocacy</h3>`;
     for (const g of groups) {
       html += `<div class="org-group ${g.cls}">
         <span class="org-group-label">${g.label} (${g.orgs.length})</span>
@@ -832,12 +832,12 @@ function paintLobbying() {
     html += `</div>`;
   }
 
-  document.getElementById("lobbying-content").innerHTML = html;
+  document.getElementById("advocacy-content").innerHTML = html;
 }
 
-window.toggleLobbyingMeetings = function() {
-  LOBBYING_STATE.expanded = !LOBBYING_STATE.expanded;
-  paintLobbying();
+window.toggleadvocacyMeetings = function() {
+  ADVOCACY_STATE.expanded = !ADVOCACY_STATE.expanded;
+  paintadvocacy();
 }
 
 function formatMeetingDate(isoDate) {

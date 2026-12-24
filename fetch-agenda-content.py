@@ -1,6 +1,6 @@
 """
 fetch_agenda_content.py
-Downloads the Spring 2025 Unified Agenda XML from reginfo.gov.
+Downloads the latest Unified Agenda XML from reginfo.gov (currently the 2026 edition).
 Saves raw XML to data/agenda_content_raw.xml (gitignored).
 
 Run:  python fetch_agenda_content.py
@@ -9,9 +9,11 @@ import requests
 import sys
 from pathlib import Path
 
-# Spring 2025 = pubId 202504 (year + 2-digit month of publication)
-# Update this when a new edition is published.
-PUB_ID = "202504"
+# pubId is reginfo.gov's internal edition ID, NOT the publication month:
+#   Spring 2025 = 202504, 2026 edition (released 2026-07-03) = 202510.
+# Find the next one in the StaticContent/<pubId>/ paths on reginfo.gov's
+# eAgendaMain page. Update this when a new edition is published.
+PUB_ID = "202510"
 URL = f"https://www.reginfo.gov/public/do/XMLViewFileAction?f=REGINFO_RIN_DATA_{PUB_ID}.xml"
 OUT = Path("data/agenda_content_raw.xml")
 

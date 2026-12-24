@@ -147,7 +147,7 @@ def attach_sources(record, rin):
         record.update(fr_proposed_url=None, fr_proposed_date=None,
                       fr_final_url=None, fr_final_date=None)
 
-# Industry vs advocacy classification — narrow v1 heuristics. False positives
+# Industry vs public-interest classification — narrow v1 heuristics. False positives
 # fall to "Other" rather than getting force-classified. Refine after seeing
 # real-world distribution.
 INDUSTRY_PATTERNS = __import__("re").compile(
@@ -176,7 +176,7 @@ INDUSTRY_PATTERNS = __import__("re").compile(
     __import__("re").IGNORECASE,
 )
 
-ADVOCACY_PATTERNS = __import__("re").compile(
+PUBLIC_INTEREST_PATTERNS = __import__("re").compile(
     # Whole-word advocacy markers
     r"\b(?:"
     r"Coalition|ACLU|League|Justice|Rights|Action|"
@@ -221,7 +221,7 @@ def aggregate_meetings(rin):
         return {
             "count": 0, "recent_count": 0, "last_date": None,
             "outside_orgs": [], "outside_org_count": 0,
-            "industry_orgs": [], "advocacy_orgs": [], "other_orgs": [],
+            "industry_orgs": [], "public_interest_orgs": [], "other_orgs": [],
             "has_more_unscraped": False,
         }
 
@@ -245,25 +245,25 @@ def aggregate_meetings(rin):
         seen_keys.add(key)
         outside_orgs.append(org)
 
-    industry, advocacy, other = [], [], []
+    industry, public_interest, other = [], [], []
     for org in outside_orgs:
-        if ADVOCACY_PATTERNS.search(org):
-            advocacy.append(org)
+        if PUBLIC_INTEREST_PATTERNS.search(org):
+            public_interest.append(org)
         elif INDUSTRY_PATTERNS.search(org):
             industry.append(org)
         else:
             other.append(org)
 
     return {
-        "count":               meeting_count,
-        "recent_count":        recent_count,
-        "last_date":           record.get("last_meeting_date"),
-        "outside_orgs":        outside_orgs,
-        "outside_org_count":   len(outside_orgs),
-        "industry_orgs":       industry,
-        "advocacy_orgs":       advocacy,
-        "other_orgs":          other,
-        "has_more_unscraped":  record.get("has_more", False),
+        "count":                 meeting_count,
+        "recent_count":          recent_count,
+        "last_date":             record.get("last_meeting_date"),
+        "outside_orgs":          outside_orgs,
+        "outside_org_count":     len(outside_orgs),
+        "industry_orgs":         industry,
+        "public_interest_orgs":  public_interest,
+        "other_orgs":            other,
+        "has_more_unscraped":    record.get("has_more", False),
     }
 
 
