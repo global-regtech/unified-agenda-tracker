@@ -1,7 +1,43 @@
 {
-  "generated_at": "2026-12-23T19:12:12Z",
+  "generated_at": "2026-12-24T10:35:55Z",
   "count": 172,
   "reviews": [
+    {
+      "rin": "2070-AL29",
+      "agency_code": "2070",
+      "agency": "EPA/OCSPP",
+      "title": "Perfluoroalkyl and Polyfluoroalkyl Substances (PFAS) Data Reporting and Recordkeeping under the Toxic Substances Control Act (TSCA); Revision to Regulation",
+      "received_date": "2026-12-23",
+      "rrid": "1641226",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1641226"
+    },
+    {
+      "rin": "0945-ZA14",
+      "agency_code": "0945",
+      "agency": "HHS/OCR",
+      "title": "Effective Communication for Individuals with Disabilities",
+      "received_date": "2026-12-23",
+      "rrid": "1641963",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1641963"
+    },
+    {
+      "rin": "1205-AC24",
+      "agency_code": "1205",
+      "agency": "DOL/ETA",
+      "title": "Adverse Effect Wage Rate Methodology for the Temporary Employment of H-2A Nonimmigrants in Non-Range Occupations in the United States",
+      "received_date": "2026-12-23",
+      "rrid": "1638414",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1638414"
+    },
+    {
+      "rin": "1400-AE37",
+      "agency_code": "1400",
+      "agency": "STATE",
+      "title": "Passports: Procedures for Passport Couriers",
+      "received_date": "2026-12-23",
+      "rrid": "1638416",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1638416"
+    },
     {
       "rin": "3064-AG29",
       "agency_code": "3064",
@@ -210,15 +246,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1617612"
     },
     {
-      "rin": "2120-AM28",
-      "agency_code": "2120",
-      "agency": "DOT/FAA",
-      "title": "Noise Certification and En Route Standards for Supersonic Airplanes",
-      "received_date": "2026-12-15",
-      "rrid": "1628417",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1628417"
-    },
-    {
       "rin": "1400-AG40",
       "agency_code": "1400",
       "agency": "STATE",
@@ -226,6 +253,15 @@
       "received_date": "2026-12-15",
       "rrid": "1628414",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1628414"
+    },
+    {
+      "rin": "2120-AM28",
+      "agency_code": "2120",
+      "agency": "DOT/FAA",
+      "title": "Noise Certification and En Route Standards for Supersonic Airplanes",
+      "received_date": "2026-12-15",
+      "rrid": "1628417",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1628417"
     },
     {
       "rin": "2040-AG41",
@@ -343,24 +379,6 @@
       "received_date": "2026-12-08",
       "rrid": "1623419",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1623419"
-    },
-    {
-      "rin": "1545-BR92",
-      "agency_code": "1545",
-      "agency": "TREAS/IRS",
-      "title": "Revision of the Business Interest Limitation Regulations under IRC 163(j)",
-      "received_date": "2026-12-08",
-      "rrid": "1623416",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1623416"
-    },
-    {
-      "rin": "1545-BS30",
-      "agency_code": "1545",
-      "agency": "TREAS/IRS",
-      "title": "Limitation on Deduction for Business Interest Expense",
-      "received_date": "2026-12-08",
-      "rrid": "1623415",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1623415"
     },
     {
       "rin": "1004-ZB09",
@@ -1387,24 +1405,6 @@
       "received_date": "2026-07-06",
       "rrid": "1454912",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1454912"
-    },
-    {
-      "rin": "1018-BI73",
-      "agency_code": "1018",
-      "agency": "DOI/FWS",
-      "title": "Regulations for Listing Endangered and Threatened Species and Designating Critical Habitat",
-      "received_date": "2026-06-23",
-      "rrid": "1437167",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1437167"
-    },
-    {
-      "rin": "0648-BN70",
-      "agency_code": "0648",
-      "agency": "DOC/NOAA",
-      "title": "Endangered and Threatened Wildlife and Plants; Regulations for Listing Species and Designating Critical Habitat",
-      "received_date": "2026-06-23",
-      "rrid": "1437168",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1437168"
     },
     {
       "rin": "0575-AC86",
