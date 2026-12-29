@@ -5678,7 +5678,7 @@
         "documentId": "FNA-2026-0628-0002"
       }
     ],
-    "comment_count": 578,
+    "comment_count": 590,
     "comment_start_date": "2026-11-10",
     "comment_end_date": "2026-12-11",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/11/10/2026-22944/modification-to-work-requirements-for-able-bodied-adults",
@@ -30645,11 +30645,11 @@
     "parent_agency_acronym": "DOE",
     "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?pubId=202510&RIN=1904-AF71",
     "in_agenda": true,
-    "at_oira": false,
-    "oira_received": null,
-    "oira_days": null,
-    "oira_rrid": null,
-    "oira_url": null,
+    "at_oira": true,
+    "oira_received": "2026-12-28",
+    "oira_days": 1,
+    "oira_rrid": "1641962",
+    "oira_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1641962",
     "docket_id": null,
     "docket_url": null,
     "documents": [],
@@ -30667,7 +30667,17 @@
       "ria_url": null,
       "needs_llm": false
     },
-    "meetings": null
+    "meetings": {
+      "count": 0,
+      "recent_count": 0,
+      "last_date": null,
+      "outside_orgs": [],
+      "outside_org_count": 0,
+      "industry_orgs": [],
+      "public_interest_orgs": [],
+      "other_orgs": [],
+      "has_more_unscraped": false
+    }
   },
   {
     "rin": "1904-AE98",
@@ -43326,11 +43336,11 @@
     "parent_agency_acronym": "HHS",
     "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?pubId=202510&RIN=0938-AV44",
     "in_agenda": true,
-    "at_oira": false,
-    "oira_received": null,
-    "oira_days": null,
-    "oira_rrid": null,
-    "oira_url": null,
+    "at_oira": true,
+    "oira_received": "2026-12-28",
+    "oira_days": 1,
+    "oira_rrid": "1642212",
+    "oira_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1642212",
     "docket_id": "CMS-2026-1255",
     "docket_url": "https://www.regulations.gov/docket/CMS-2026-1255",
     "documents": [],
@@ -43348,7 +43358,24 @@
       "ria_url": null,
       "needs_llm": false
     },
-    "meetings": null
+    "meetings": {
+      "count": 2,
+      "recent_count": 0,
+      "last_date": "2026-02-26",
+      "outside_orgs": [
+        "AHIP",
+        "Pharmaceutical Care Management Association"
+      ],
+      "outside_org_count": 2,
+      "industry_orgs": [
+        "Pharmaceutical Care Management Association"
+      ],
+      "public_interest_orgs": [],
+      "other_orgs": [
+        "AHIP"
+      ],
+      "has_more_unscraped": false
+    }
   },
   {
     "rin": "0938-AV62",
@@ -44551,7 +44578,7 @@
     "docket_id": "CMS-2026-3631",
     "docket_url": "https://www.regulations.gov/docket/CMS-2026-3631",
     "documents": [],
-    "comment_count": 23392,
+    "comment_count": 24008,
     "comment_start_date": "2026-11-10",
     "comment_end_date": "2027-01-12",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/11/10/2026-22812/medicare-and-medicaid-programs-cutting-administrative-requirements-for-excellence-in-patient-care",
@@ -58954,7 +58981,7 @@
         "documentId": "BLM-2026-0298-0002"
       }
     ],
-    "comment_count": 66820,
+    "comment_count": 70549,
     "comment_start_date": "2026-11-10",
     "comment_end_date": "2027-01-12",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/11/10/2026-22860/revision-of-regulations-for-planning-programming-budgeting",
@@ -86883,8 +86910,8 @@
     "comment_end_date": null,
     "fr_proposed_url": null,
     "fr_proposed_date": null,
-    "fr_final_url": "https://www.federalregister.gov/documents/2012/06/07/2012-13762/firearms-disabilities-for-certain-nonimmigrant-aliens-2001r-332p",
-    "fr_final_date": "2012-06-07",
+    "fr_final_url": null,
+    "fr_final_date": null,
     "economic_analysis": {
       "state": "unknown",
       "label": null,
@@ -87220,7 +87247,7 @@
         "documentId": "ETA-2026-0133-0003"
       }
     ],
-    "comment_count": 1246,
+    "comment_count": 1307,
     "comment_start_date": "2026-11-17",
     "comment_end_date": "2027-01-20",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/11/17/2026-23370/modernizing-the-labor-market-test-and-improving-protections-for-us-workers-in-the-perm-immigrant",
@@ -88250,7 +88277,7 @@
         "documentId": "EBSA-2026-0463-0005"
       }
     ],
-    "comment_count": 94,
+    "comment_count": 104,
     "comment_start_date": "2026-11-24",
     "comment_end_date": "2027-01-26",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/11/24/2026-23936/loyalty-and-the-exclusive-purpose-rule-in-selecting-plan-investments-and-exercising-shareholder",
@@ -89500,11 +89527,11 @@
     "parent_agency_acronym": "DOL",
     "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?pubId=202510&RIN=1218-AD00",
     "in_agenda": true,
-    "at_oira": false,
-    "oira_received": null,
-    "oira_days": null,
-    "oira_rrid": null,
-    "oira_url": null,
+    "at_oira": true,
+    "oira_received": "2026-12-28",
+    "oira_days": 1,
+    "oira_rrid": "1641966",
+    "oira_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1641966",
     "docket_id": "OSHA-2016-0013",
     "docket_url": "https://www.regulations.gov/docket/OSHA-2016-0013",
     "documents": [
@@ -89588,7 +89615,17 @@
       "ria_url": null,
       "needs_llm": false
     },
-    "meetings": null
+    "meetings": {
+      "count": 0,
+      "recent_count": 0,
+      "last_date": null,
+      "outside_orgs": [],
+      "outside_org_count": 0,
+      "industry_orgs": [],
+      "public_interest_orgs": [],
+      "other_orgs": [],
+      "has_more_unscraped": false
+    }
   },
   {
     "rin": "1218-AD04",
@@ -89608,11 +89645,11 @@
     "parent_agency_acronym": "DOL",
     "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?pubId=202510&RIN=1218-AD04",
     "in_agenda": true,
-    "at_oira": false,
-    "oira_received": null,
-    "oira_days": null,
-    "oira_rrid": null,
-    "oira_url": null,
+    "at_oira": true,
+    "oira_received": "2026-12-28",
+    "oira_days": 1,
+    "oira_rrid": "1641216",
+    "oira_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1641216",
     "docket_id": "OSHA-2008-0012",
     "docket_url": "https://www.regulations.gov/docket/OSHA-2008-0012",
     "documents": [
@@ -89796,7 +89833,17 @@
       "ria_url": "https://www.regulations.gov/document/OSHA-2008-0012-0091",
       "needs_llm": false
     },
-    "meetings": null
+    "meetings": {
+      "count": 0,
+      "recent_count": 0,
+      "last_date": null,
+      "outside_orgs": [],
+      "outside_org_count": 0,
+      "industry_orgs": [],
+      "public_interest_orgs": [],
+      "other_orgs": [],
+      "has_more_unscraped": false
+    }
   },
   {
     "rin": "1218-AD23",
@@ -97023,11 +97070,11 @@
     "parent_agency_acronym": "DOL",
     "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?pubId=202510&RIN=1235-AA51",
     "in_agenda": true,
-    "at_oira": true,
-    "oira_received": "2026-11-19",
-    "oira_days": 40,
-    "oira_rrid": "1607268",
-    "oira_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1607268",
+    "at_oira": false,
+    "oira_received": null,
+    "oira_days": null,
+    "oira_rrid": null,
+    "oira_url": null,
     "docket_id": "WHD-2025-0001",
     "docket_url": "https://www.regulations.gov/docket/WHD-2025-0001",
     "documents": [
@@ -97051,17 +97098,7 @@
       "ria_url": null,
       "needs_llm": false
     },
-    "meetings": {
-      "count": 0,
-      "recent_count": 0,
-      "last_date": null,
-      "outside_orgs": [],
-      "outside_org_count": 0,
-      "industry_orgs": [],
-      "public_interest_orgs": [],
-      "other_orgs": [],
-      "has_more_unscraped": false
-    }
+    "meetings": null
   },
   {
     "rin": "1235-AA52",
@@ -103864,7 +103901,7 @@
         "documentId": "FAA-2026-3538-0002"
       }
     ],
-    "comment_count": 10,
+    "comment_count": 12,
     "comment_start_date": "2026-11-17",
     "comment_end_date": "2027-01-05",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/11/17/2026-23397/modernizing-to-electronic-payments",
@@ -113501,7 +113538,7 @@
         "documentId": "NHTSA-2026-2476-0001"
       }
     ],
-    "comment_count": 37,
+    "comment_count": 39,
     "comment_start_date": "2026-11-27",
     "comment_end_date": "2027-01-27",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/11/27/2026-24140/federal-motor-vehicle-safety-standards-automatic-emergency-braking-systems-for-light-vehicles",
@@ -119697,7 +119734,7 @@
         "documentId": "PHMSA-2025-0048-0007"
       }
     ],
-    "comment_count": 30,
+    "comment_count": 37,
     "comment_start_date": "2026-10-27",
     "comment_end_date": "2026-12-29",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/10/27/2026-21922/hazardous-materials-harmonization-with-international-standards",
@@ -137502,7 +137539,7 @@
     "docket_id": "VA-2026-VBA-0463",
     "docket_url": "https://www.regulations.gov/docket/VA-2026-VBA-0463",
     "documents": [],
-    "comment_count": 18,
+    "comment_count": 19,
     "comment_start_date": "2026-11-19",
     "comment_end_date": "2027-01-20",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/11/19/2026-23571/veteran-readiness-and-employment-program-update-to-reduced-work-tolerance-and-basic-eligibility",
@@ -220771,7 +220808,7 @@
     "docket_id": "NOAA-NOS-2026-1718",
     "docket_url": "https://www.regulations.gov/docket/NOAA-NOS-2026-1718",
     "documents": [],
-    "comment_count": 5916,
+    "comment_count": 5994,
     "comment_start_date": "2026-12-01",
     "comment_end_date": "2027-01-01",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/12/28/2026-26312/coastal-zone-management-act-regulations-governing-the-review-of-state-coastal-zone-management",
@@ -232181,7 +232218,7 @@
     "docket_id": "DOI-2026-0364",
     "docket_url": "https://www.regulations.gov/docket/DOI-2026-0364",
     "documents": [],
-    "comment_count": 5,
+    "comment_count": 7,
     "comment_start_date": "2026-12-04",
     "comment_end_date": "2027-02-03",
     "fr_proposed_url": null,
@@ -238061,7 +238098,7 @@
     "docket_id": "FINCEN-2026-0298",
     "docket_url": "https://www.regulations.gov/docket/FINCEN-2026-0298",
     "documents": [],
-    "comment_count": 43,
+    "comment_count": 48,
     "comment_start_date": "2026-11-19",
     "comment_end_date": "2027-01-20",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/11/19/2026-23614/customer-due-diligence-requirements-for-covered-financial-institutions",
@@ -242546,7 +242583,7 @@
         "documentId": "IRS-2026-1420-0058"
       }
     ],
-    "comment_count": 59,
+    "comment_count": 61,
     "comment_start_date": "2026-12-23",
     "comment_end_date": "2027-01-23",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26176/premium-tax-credit-correction",
@@ -242822,6 +242859,50 @@
     }
   },
   {
+    "rin": "1557-AF65",
+    "title": "Rating System for Permitted Payment Stablecoin Issuers and Foreign Payment Stablecoin Issuers",
+    "abstract": null,
+    "parent_agency_name": "Department of the Treasury",
+    "agency_name": "Comptroller of the Currency",
+    "stage": "Pending OIRA Review",
+    "priority": "Significant",
+    "reginfo_url": null,
+    "in_agenda": false,
+    "at_oira": true,
+    "oira_received": "2026-12-28",
+    "oira_days": 1,
+    "oira_rrid": "1641965",
+    "oira_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1641965",
+    "docket_id": null,
+    "docket_url": null,
+    "documents": null,
+    "comment_count": null,
+    "comment_start_date": null,
+    "comment_end_date": null,
+    "fr_proposed_url": null,
+    "fr_proposed_date": null,
+    "fr_final_url": null,
+    "fr_final_date": null,
+    "economic_analysis": {
+      "state": "unknown",
+      "label": null,
+      "ria_title": null,
+      "ria_url": null,
+      "needs_llm": false
+    },
+    "meetings": {
+      "count": 0,
+      "recent_count": 0,
+      "last_date": null,
+      "outside_orgs": [],
+      "outside_org_count": 0,
+      "industry_orgs": [],
+      "public_interest_orgs": [],
+      "other_orgs": [],
+      "has_more_unscraped": false
+    }
+  },
+  {
     "rin": "1557-ZA19",
     "title": "Rule 1557-ZA19 (at OIRA, not in current agenda)",
     "abstract": null,
@@ -242907,7 +242988,7 @@
     "docket_id": "DHS-2024-0010",
     "docket_url": "https://www.regulations.gov/docket/DHS-2024-0010",
     "documents": [],
-    "comment_count": 14,
+    "comment_count": 17,
     "comment_start_date": "2026-11-19",
     "comment_end_date": "2027-01-20",
     "fr_proposed_url": null,
@@ -245209,7 +245290,7 @@
     "docket_id": "USCBP-2026-1058",
     "docket_url": "https://www.regulations.gov/docket/USCBP-2026-1058",
     "documents": [],
-    "comment_count": 189,
+    "comment_count": 191,
     "comment_start_date": "2026-09-01",
     "comment_end_date": "2027-01-16",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/11/27/2026-24149/heightened-import-disclosures-for-supply-chain-visibility-extension-of-comment-period",
@@ -245243,7 +245324,7 @@
     "docket_id": "USCBP-2026-1387",
     "docket_url": "https://www.regulations.gov/docket/USCBP-2026-1387",
     "documents": [],
-    "comment_count": 143,
+    "comment_count": 147,
     "comment_start_date": "2026-11-05",
     "comment_end_date": "2027-01-06",
     "fr_proposed_url": null,
