@@ -28902,8 +28902,8 @@
     "comment_count": null,
     "comment_start_date": null,
     "comment_end_date": null,
-    "fr_proposed_url": null,
-    "fr_proposed_date": null,
+    "fr_proposed_url": "https://www.federalregister.gov/documents/2026/12/29/2026-26490/assistance-to-states-for-the-education-of-children-with-disabilities",
+    "fr_proposed_date": "2026-12-29",
     "fr_final_url": null,
     "fr_final_date": null,
     "economic_analysis": {
@@ -44578,7 +44578,7 @@
     "docket_id": "CMS-2026-3631",
     "docket_url": "https://www.regulations.gov/docket/CMS-2026-3631",
     "documents": [],
-    "comment_count": 24008,
+    "comment_count": 24135,
     "comment_start_date": "2026-11-10",
     "comment_end_date": "2027-01-12",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/11/10/2026-22812/medicare-and-medicaid-programs-cutting-administrative-requirements-for-excellence-in-patient-care",
@@ -52876,8 +52876,8 @@
     "comment_end_date": null,
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/12/16/2026-25564/safety-zone-red-bull-wings-cup-world-final-miami-beach-miami-fl",
     "fr_proposed_date": "2026-12-16",
-    "fr_final_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26193/safety-zone-brandon-road-lock-and-dam-to-lake-michigan-including-des-plaines-river-chicago-sanitary",
-    "fr_final_date": "2026-12-23",
+    "fr_final_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26640/safety-zone-acushnet-river-new-bedford-ma",
+    "fr_final_date": "2026-12-31",
     "economic_analysis": {
       "state": "none",
       "label": null,
@@ -58981,7 +58981,7 @@
         "documentId": "BLM-2026-0298-0002"
       }
     ],
-    "comment_count": 70549,
+    "comment_count": 72411,
     "comment_start_date": "2026-11-10",
     "comment_end_date": "2027-01-12",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/11/10/2026-22860/revision-of-regulations-for-planning-programming-budgeting",
@@ -63801,7 +63801,7 @@
         "documentId": "FWS-R3-ES-2026-4390-0002"
       }
     ],
-    "comment_count": 75,
+    "comment_count": 79,
     "comment_start_date": "2026-11-30",
     "comment_end_date": "2027-01-30",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24221/endangered-and-threatened-wildlife-and-plants-threatened-species-status-with-a-section-4d-rule-for",
@@ -64203,7 +64203,7 @@
         "documentId": "FWS-R2-ES-2026-1651-0004"
       }
     ],
-    "comment_count": 11,
+    "comment_count": 12,
     "comment_start_date": "2026-11-20",
     "comment_end_date": "2027-01-20",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/11/20/2026-23711/endangered-and-threatened-wildlife-and-plants-threatened-species-status-with-section-4d-rule-for",
@@ -66155,7 +66155,7 @@
         "documentId": "FWS-R8-ES-2026-2938-0004"
       }
     ],
-    "comment_count": 3091,
+    "comment_count": 3139,
     "comment_start_date": "2026-11-20",
     "comment_end_date": "2027-01-20",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/11/20/2026-23706/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-mazama-newt",
@@ -86910,8 +86910,8 @@
     "comment_end_date": null,
     "fr_proposed_url": null,
     "fr_proposed_date": null,
-    "fr_final_url": null,
-    "fr_final_date": null,
+    "fr_final_url": "https://www.federalregister.gov/documents/2012/06/07/2012-13762/firearms-disabilities-for-certain-nonimmigrant-aliens-2001r-332p",
+    "fr_final_date": "2012-06-07",
     "economic_analysis": {
       "state": "unknown",
       "label": null,
@@ -87337,7 +87337,7 @@
     "docket_id": "ETA-2026-0100",
     "docket_url": "https://www.regulations.gov/docket/ETA-2026-0100",
     "documents": [],
-    "comment_count": 75,
+    "comment_count": 98,
     "comment_start_date": "2026-11-10",
     "comment_end_date": "2027-01-12",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/11/10/2026-22903/unemployment-insurance-program-national-minimum-weekly-work-search-requirements",
@@ -88277,7 +88277,7 @@
         "documentId": "EBSA-2026-0463-0005"
       }
     ],
-    "comment_count": 104,
+    "comment_count": 1107,
     "comment_start_date": "2026-11-24",
     "comment_end_date": "2027-01-26",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/11/24/2026-23936/loyalty-and-the-exclusive-purpose-rule-in-selecting-plan-investments-and-exercising-shareholder",
@@ -95362,6 +95362,26 @@
     "documents": [
       {
         "documentType": "Supporting & Related Material",
+        "title": "Silica Hearing Testimony_MSHA Safety Services",
+        "documentId": "MSHA-2026-0200-0113"
+      },
+      {
+        "documentType": "Supporting & Related Material",
+        "title": "ARTBA-MSHA Silica Hearing Slides FINAL (121426)",
+        "documentId": "MSHA-2026-0200-0112"
+      },
+      {
+        "documentType": "Supporting & Related Material",
+        "title": "SMI Slides for 2026 Public Hearing Testimony",
+        "documentId": "MSHA-2026-0200-0110"
+      },
+      {
+        "documentType": "Supporting & Related Material",
+        "title": "BreatheSafe MSHA Presentation",
+        "documentId": "MSHA-2026-0200-0111"
+      },
+      {
+        "documentType": "Supporting & Related Material",
         "title": "FINAL_MSHA_SILICA_VIRTUAL_PUBLIC_HEARING_TRANSCRIPT",
         "documentId": "MSHA-2026-0200-0097"
       },
@@ -95591,7 +95611,7 @@
         "documentId": "MSHA-2026-0200-0046"
       }
     ],
-    "comment_count": 61,
+    "comment_count": 62,
     "comment_start_date": "2026-11-12",
     "comment_end_date": "2027-01-12",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/11/17/2026-23390/respirable-crystalline-silica-and-respiratory-protection",
@@ -96873,8 +96893,8 @@
     "comment_end_date": "2026-06-23",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/04/23/2026-07959/joint-employer-status-under-the-fair-labor-standards-act-family-and-medical-leave-act-and-migrant",
     "fr_proposed_date": "2026-04-23",
-    "fr_final_url": null,
-    "fr_final_date": null,
+    "fr_final_url": "https://www.federalregister.gov/documents/2026/12/29/2026-26468/joint-employer-status-under-the-fair-labor-standards-act-family-and-medical-leave-act-and-migrant",
+    "fr_final_date": "2026-12-29",
     "economic_analysis": {
       "state": "expected_elsewhere",
       "label": "Analysis not in regulations.gov (check rule preamble)",
@@ -103901,7 +103921,7 @@
         "documentId": "FAA-2026-3538-0002"
       }
     ],
-    "comment_count": 12,
+    "comment_count": 13,
     "comment_start_date": "2026-11-17",
     "comment_end_date": "2027-01-05",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/11/17/2026-23397/modernizing-to-electronic-payments",
@@ -104485,10 +104505,10 @@
     "comment_count": 0,
     "comment_start_date": "2012-12-11",
     "comment_end_date": "2013-02-12",
-    "fr_proposed_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26029/airworthiness-directives-safran-electronics-and-defense-beacons-sas-emergency-locator-transmitters",
-    "fr_proposed_date": "2026-12-22",
-    "fr_final_url": "https://www.federalregister.gov/documents/2026/12/28/2026-26287/airworthiness-directives-the-boeing-company-airplanes",
-    "fr_final_date": "2026-12-28",
+    "fr_proposed_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26571/airworthiness-directives-general-electric-company-ge-aerospace-engines",
+    "fr_proposed_date": "2026-12-30",
+    "fr_final_url": "https://www.federalregister.gov/documents/2026/12/29/2026-26449/airworthiness-directives-bell-textron-canada-limited-helicopters",
+    "fr_final_date": "2026-12-29",
     "economic_analysis": {
       "state": "none",
       "label": null,
@@ -107736,8 +107756,8 @@
     "comment_count": 6973,
     "comment_start_date": "2024-11-20",
     "comment_end_date": "2025-03-21",
-    "fr_proposed_url": "https://www.federalregister.gov/documents/2026/12/10/2026-25048/transparency-in-property-broker-transactions",
-    "fr_proposed_date": "2026-12-10",
+    "fr_proposed_url": "https://www.federalregister.gov/documents/2026/12/29/2026-26467/transparency-in-property-broker-transactions-correction",
+    "fr_proposed_date": "2026-12-29",
     "fr_final_url": null,
     "fr_final_date": null,
     "economic_analysis": {
@@ -116292,12 +116312,12 @@
     "oira_days": null,
     "oira_rrid": null,
     "oira_url": null,
-    "docket_id": null,
-    "docket_url": null,
+    "docket_id": "FRA-2026-3235",
+    "docket_url": "https://www.regulations.gov/docket/FRA-2026-3235",
     "documents": [],
-    "comment_count": null,
-    "comment_start_date": null,
-    "comment_end_date": null,
+    "comment_count": 5,
+    "comment_start_date": "2026-12-11",
+    "comment_end_date": "2027-01-12",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25228/litigation-protections-for-system-safety-program-ssp-and-risk-reduction-program-rrp-information",
     "fr_proposed_date": "2026-12-11",
     "fr_final_url": null,
@@ -118691,7 +118711,7 @@
     "docket_id": "MARAD-2026-0728",
     "docket_url": "https://www.regulations.gov/docket/MARAD-2026-0728",
     "documents": [],
-    "comment_count": 66,
+    "comment_count": 68,
     "comment_start_date": "2026-11-05",
     "comment_end_date": "2027-01-05",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/11/05/2026-22617/deepwater-port-application-processing-and-licensing",
@@ -122687,8 +122707,8 @@
     "comment_end_date": "2026-06-03",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/04/03/2026-06489/genius-act-broad-based-principles-for-determining-whether-a-state-level-regulatory-regime-is",
     "fr_proposed_date": "2026-04-03",
-    "fr_final_url": null,
-    "fr_final_date": null,
+    "fr_final_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26548/genius-act-broad-based-principles-for-determining-whether-a-state-level-regulatory-regime-is",
+    "fr_final_date": "2026-12-30",
     "economic_analysis": {
       "state": "none",
       "label": null,
@@ -128138,8 +128158,8 @@
     "comment_end_date": "2026-09-18",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/08/31/2026-17764/section-898c-transition-rule-for-allocating-foreign-taxes-and-section-960d4-foreign-tax-credit",
     "fr_proposed_date": "2026-08-31",
-    "fr_final_url": null,
-    "fr_final_date": null,
+    "fr_final_url": "https://www.federalregister.gov/documents/2026/12/29/2026-26495/section-898c-transition-rule-for-allocating-foreign-taxes-and-section-960d4-foreign-tax-credit",
+    "fr_final_date": "2026-12-29",
     "economic_analysis": {
       "state": "unknown",
       "label": null,
@@ -128180,8 +128200,8 @@
     "comment_end_date": "2026-10-27",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/08/26/2026-17365/pro-rata-share-of-subpart-f-income-tested-income-or-tested-loss",
     "fr_proposed_date": "2026-08-26",
-    "fr_final_url": null,
-    "fr_final_date": null,
+    "fr_final_url": "https://www.federalregister.gov/documents/2026/12/29/2026-26494/transition-rule-for-applying-section-951a2b",
+    "fr_final_date": "2026-12-29",
     "economic_analysis": {
       "state": "unknown",
       "label": null,
@@ -128432,8 +128452,8 @@
     "comment_end_date": "2026-10-06",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/08/20/2026-17019/application-of-section-250b3aivii-to-sales-or-other-dispositions-of-property",
     "fr_proposed_date": "2026-08-20",
-    "fr_final_url": null,
-    "fr_final_date": null,
+    "fr_final_url": "https://www.federalregister.gov/documents/2026/12/29/2026-26389/application-of-section-250b3aivii-to-sales-or-other-dispositions-of-property",
+    "fr_final_date": "2026-12-29",
     "economic_analysis": {
       "state": "unknown",
       "label": null,
@@ -128556,8 +128576,8 @@
     "comment_count": null,
     "comment_start_date": null,
     "comment_end_date": null,
-    "fr_proposed_url": null,
-    "fr_proposed_date": null,
+    "fr_proposed_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26556/source-of-gross-income-from-sales-of-certain-inventory-property-for-purposes-of-the-foreign-tax",
+    "fr_proposed_date": "2026-12-30",
     "fr_final_url": null,
     "fr_final_date": null,
     "economic_analysis": {
@@ -128730,8 +128750,8 @@
     "comment_count": null,
     "comment_start_date": null,
     "comment_end_date": null,
-    "fr_proposed_url": null,
-    "fr_proposed_date": null,
+    "fr_proposed_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26614/limitation-on-deduction-for-business-interest-expense",
+    "fr_proposed_date": "2026-12-31",
     "fr_final_url": null,
     "fr_final_date": null,
     "economic_analysis": {
@@ -129413,8 +129433,8 @@
     "comment_count": null,
     "comment_start_date": null,
     "comment_end_date": null,
-    "fr_proposed_url": null,
-    "fr_proposed_date": null,
+    "fr_proposed_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26568/form-990-fiscal-sponsorship-reporting",
+    "fr_proposed_date": "2026-12-30",
     "fr_final_url": null,
     "fr_final_date": null,
     "economic_analysis": {
@@ -131438,8 +131458,8 @@
     "comment_end_date": "2026-04-09",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/03/09/2026-04534/trump-accounts-contribution-pilot-program",
     "fr_proposed_date": "2026-03-09",
-    "fr_final_url": null,
-    "fr_final_date": null,
+    "fr_final_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26575/trump-accounts-contribution-pilot-program",
+    "fr_final_date": "2026-12-30",
     "economic_analysis": {
       "state": "expected_elsewhere",
       "label": "Analysis not in regulations.gov (check rule preamble)",
@@ -135628,11 +135648,11 @@
     "parent_agency_acronym": "TREAS",
     "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?pubId=202510&RIN=1557-AF14",
     "in_agenda": true,
-    "at_oira": true,
-    "oira_received": "2026-11-25",
-    "oira_days": 36,
-    "oira_rrid": "1610113",
-    "oira_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1610113",
+    "at_oira": false,
+    "oira_received": null,
+    "oira_days": null,
+    "oira_rrid": null,
+    "oira_url": null,
     "docket_id": "OCC-2024-0005",
     "docket_url": "https://www.regulations.gov/docket/OCC-2024-0005",
     "documents": [
@@ -135661,17 +135681,7 @@
       "ria_url": "https://www.regulations.gov/document/OCC-2024-0005-0003",
       "needs_llm": false
     },
-    "meetings": {
-      "count": 0,
-      "recent_count": 0,
-      "last_date": null,
-      "outside_orgs": [],
-      "outside_org_count": 0,
-      "industry_orgs": [],
-      "public_interest_orgs": [],
-      "other_orgs": [],
-      "has_more_unscraped": false
-    }
+    "meetings": null
   },
   {
     "rin": "1557-AF22",
@@ -136283,8 +136293,8 @@
     "comment_end_date": "2026-04-21",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/02/17/2026-03086/bank-appeals-process",
     "fr_proposed_date": "2026-02-17",
-    "fr_final_url": null,
-    "fr_final_date": null,
+    "fr_final_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26516/bank-appeals-process",
+    "fr_final_date": "2026-12-30",
     "economic_analysis": {
       "state": "unknown",
       "label": null,
@@ -137539,7 +137549,7 @@
     "docket_id": "VA-2026-VBA-0463",
     "docket_url": "https://www.regulations.gov/docket/VA-2026-VBA-0463",
     "documents": [],
-    "comment_count": 19,
+    "comment_count": 20,
     "comment_start_date": "2026-11-19",
     "comment_end_date": "2027-01-20",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/11/19/2026-23571/veteran-readiness-and-employment-program-update-to-reduced-work-tolerance-and-basic-eligibility",
@@ -137881,7 +137891,7 @@
     "docket_id": "VA-2026-VHA-0496",
     "docket_url": "https://www.regulations.gov/docket/VA-2026-VHA-0496",
     "documents": [],
-    "comment_count": 5,
+    "comment_count": 6,
     "comment_start_date": "2026-11-24",
     "comment_end_date": "2027-01-26",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/11/24/2026-23886/streamlining-the-application-process-for-grants-for-adaptive-sports-programs-for-disabled-veterans",
@@ -150631,7 +150641,7 @@
         "documentId": "EPA-HQ-OW-2024-0592-0312"
       }
     ],
-    "comment_count": 109,
+    "comment_count": 110,
     "comment_start_date": null,
     "comment_end_date": null,
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/01/06/2026-00021/national-primary-drinking-water-regulation-for-perchlorate",
@@ -152786,7 +152796,7 @@
         "documentId": "EPA-HQ-OLEM-2024-0124-0012"
       }
     ],
-    "comment_count": 24,
+    "comment_count": 51,
     "comment_start_date": "2026-11-27",
     "comment_end_date": "2026-12-29",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/11/27/2026-24084/technical-updates-to-the-rcra-hazardous-waste-permitting-regulations-permitting-technical-updates",
@@ -152915,11 +152925,11 @@
     "parent_agency_acronym": "EPA",
     "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?pubId=202510&RIN=2050-AH39",
     "in_agenda": true,
-    "at_oira": false,
-    "oira_received": null,
-    "oira_days": null,
-    "oira_rrid": null,
-    "oira_url": null,
+    "at_oira": true,
+    "oira_received": "2026-12-29",
+    "oira_days": 2,
+    "oira_rrid": "1641967",
+    "oira_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1641967",
     "docket_id": null,
     "docket_url": null,
     "documents": [],
@@ -152937,7 +152947,34 @@
       "ria_url": null,
       "needs_llm": false
     },
-    "meetings": null
+    "meetings": {
+      "count": 7,
+      "recent_count": 0,
+      "last_date": "2026-03-31",
+      "outside_orgs": [
+        "American Cement Association",
+        "Vistra Corp",
+        "NRECA",
+        "Venable LLP",
+        "PPL Corporation",
+        "John Ward Inc",
+        "Talen Energy"
+      ],
+      "outside_org_count": 7,
+      "industry_orgs": [
+        "American Cement Association",
+        "Vistra Corp",
+        "Venable LLP",
+        "PPL Corporation",
+        "John Ward Inc",
+        "Talen Energy"
+      ],
+      "public_interest_orgs": [],
+      "other_orgs": [
+        "NRECA"
+      ],
+      "has_more_unscraped": false
+    }
   },
   {
     "rin": "2050-AH44",
@@ -160259,8 +160296,8 @@
     "comment_end_date": "2026-08-30",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/07/14/2026-14112/amendments-and-nonconformance-penalties-for-model-year-2027-and-later-heavy-duty-highway-engines-and",
     "fr_proposed_date": "2026-07-14",
-    "fr_final_url": null,
-    "fr_final_date": null,
+    "fr_final_url": "https://www.federalregister.gov/documents/2026/12/29/2026-26458/amendments-and-nonconformance-penalties-for-model-year-2027-and-later-heavy-duty-highway-engines-and",
+    "fr_final_date": "2026-12-29",
     "economic_analysis": {
       "state": "available",
       "label": "Economic analysis available",
@@ -167456,7 +167493,7 @@
         "documentId": "EPA-HQ-OPPT-2023-0360-0002"
       }
     ],
-    "comment_count": 62,
+    "comment_count": 67,
     "comment_start_date": "2026-12-07",
     "comment_end_date": "2027-01-07",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/03/30/2026-06066/reporting-deadline-extension-for-the-health-and-safety-data-reporting-rule-under-toxic-substance",
@@ -173214,8 +173251,8 @@
     "comment_end_date": "2026-06-23",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/05/28/2026-10585/revising-central-nonprofit-agencies-requirements-to-charge-fees-and-clarifying-the-permissibility-of",
     "fr_proposed_date": "2026-05-28",
-    "fr_final_url": null,
-    "fr_final_date": null,
+    "fr_final_url": "https://www.federalregister.gov/documents/2026/12/29/2026-26472/revising-central-nonprofit-agencies-requirements-to-charge-fees-and-clarifying-the-permissibility-of",
+    "fr_final_date": "2026-12-29",
     "economic_analysis": {
       "state": "unknown",
       "label": null,
@@ -184791,11 +184828,11 @@
     "parent_agency_acronym": "",
     "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?pubId=202510&RIN=3064-AF34",
     "in_agenda": true,
-    "at_oira": true,
-    "oira_received": "2026-11-25",
-    "oira_days": 36,
-    "oira_rrid": "1607673",
-    "oira_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1607673",
+    "at_oira": false,
+    "oira_received": null,
+    "oira_days": null,
+    "oira_rrid": null,
+    "oira_url": null,
     "docket_id": null,
     "docket_url": null,
     "documents": [],
@@ -184813,17 +184850,7 @@
       "ria_url": null,
       "needs_llm": false
     },
-    "meetings": {
-      "count": 0,
-      "recent_count": 0,
-      "last_date": null,
-      "outside_orgs": [],
-      "outside_org_count": 0,
-      "industry_orgs": [],
-      "public_interest_orgs": [],
-      "other_orgs": [],
-      "has_more_unscraped": false
-    }
+    "meetings": null
   },
   {
     "rin": "3064-AG12",
@@ -195061,11 +195088,11 @@
     "parent_agency_acronym": "",
     "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?pubId=202510&RIN=3133-AG08",
     "in_agenda": true,
-    "at_oira": true,
-    "oira_received": "2026-11-25",
-    "oira_days": 36,
-    "oira_rrid": "1612614",
-    "oira_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1612614",
+    "at_oira": false,
+    "oira_received": null,
+    "oira_days": null,
+    "oira_rrid": null,
+    "oira_url": null,
     "docket_id": null,
     "docket_url": null,
     "documents": [],
@@ -195083,17 +195110,7 @@
       "ria_url": null,
       "needs_llm": false
     },
-    "meetings": {
-      "count": 0,
-      "recent_count": 0,
-      "last_date": null,
-      "outside_orgs": [],
-      "outside_org_count": 0,
-      "industry_orgs": [],
-      "public_interest_orgs": [],
-      "other_orgs": [],
-      "has_more_unscraped": false
-    }
+    "meetings": null
   },
   {
     "rin": "3133-AF70",
@@ -197950,11 +197967,11 @@
     "parent_agency_acronym": "",
     "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?pubId=202510&RIN=3150-AL53",
     "in_agenda": true,
-    "at_oira": true,
-    "oira_received": "2026-11-25",
-    "oira_days": 36,
-    "oira_rrid": "1602667",
-    "oira_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1602667",
+    "at_oira": false,
+    "oira_received": null,
+    "oira_days": null,
+    "oira_rrid": null,
+    "oira_url": null,
     "docket_id": "NRC-2025-1303",
     "docket_url": "https://www.regulations.gov/docket/NRC-2025-1303",
     "documents": [
@@ -198098,17 +198115,7 @@
       "ria_url": "https://www.regulations.gov/document/NRC-2025-1303-0002",
       "needs_llm": false
     },
-    "meetings": {
-      "count": 0,
-      "recent_count": 0,
-      "last_date": null,
-      "outside_orgs": [],
-      "outside_org_count": 0,
-      "industry_orgs": [],
-      "public_interest_orgs": [],
-      "other_orgs": [],
-      "has_more_unscraped": false
-    }
+    "meetings": null
   },
   {
     "rin": "3150-AL56",
@@ -216498,12 +216505,12 @@
     "oira_days": null,
     "oira_rrid": null,
     "oira_url": null,
-    "docket_id": null,
-    "docket_url": null,
+    "docket_id": "USDA-2026-0232",
+    "docket_url": "https://www.regulations.gov/docket/USDA-2026-0232",
     "documents": [],
-    "comment_count": null,
-    "comment_start_date": null,
-    "comment_end_date": null,
+    "comment_count": 0,
+    "comment_start_date": "2026-12-18",
+    "comment_end_date": "2027-01-20",
     "fr_proposed_url": null,
     "fr_proposed_date": null,
     "fr_final_url": "https://www.federalregister.gov/documents/2026/12/18/2026-25780/national-institute-of-food-and-agriculture-student-trainee-grants",
@@ -220808,7 +220815,7 @@
     "docket_id": "NOAA-NOS-2026-1718",
     "docket_url": "https://www.regulations.gov/docket/NOAA-NOS-2026-1718",
     "documents": [],
-    "comment_count": 5994,
+    "comment_count": 6320,
     "comment_start_date": "2026-12-01",
     "comment_end_date": "2027-01-01",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/12/28/2026-26312/coastal-zone-management-act-regulations-governing-the-review-of-state-coastal-zone-management",
@@ -226421,6 +226428,50 @@
       "needs_llm": false
     },
     "meetings": null
+  },
+  {
+    "rin": "0910-ZE34",
+    "title": "Submission of Patent Information for Listing in the Orange Book--Questions and Answers; Draft Guidance for Industry; Availability",
+    "abstract": null,
+    "parent_agency_name": "Department of Health and Human Services",
+    "agency_name": "Food and Drug Administration",
+    "stage": "Pending OIRA Review",
+    "priority": "Significant",
+    "reginfo_url": null,
+    "in_agenda": false,
+    "at_oira": true,
+    "oira_received": "2026-12-29",
+    "oira_days": 2,
+    "oira_rrid": "1642214",
+    "oira_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1642214",
+    "docket_id": null,
+    "docket_url": null,
+    "documents": null,
+    "comment_count": null,
+    "comment_start_date": null,
+    "comment_end_date": null,
+    "fr_proposed_url": null,
+    "fr_proposed_date": null,
+    "fr_final_url": null,
+    "fr_final_date": null,
+    "economic_analysis": {
+      "state": "unknown",
+      "label": null,
+      "ria_title": null,
+      "ria_url": null,
+      "needs_llm": false
+    },
+    "meetings": {
+      "count": 0,
+      "recent_count": 0,
+      "last_date": null,
+      "outside_orgs": [],
+      "outside_org_count": 0,
+      "industry_orgs": [],
+      "public_interest_orgs": [],
+      "other_orgs": [],
+      "has_more_unscraped": false
+    }
   },
   {
     "rin": "0917-AA25",
@@ -232201,6 +232252,50 @@
     }
   },
   {
+    "rin": "1090-ZA04",
+    "title": "Federal Register Notice: Completion of Final Mississippi Restoration Plan 5 and Environmental Assessment",
+    "abstract": null,
+    "parent_agency_name": "Department of the Interior",
+    "agency_name": "Assistant Secretary for Policy, Management and Budget",
+    "stage": "Pending OIRA Review",
+    "priority": "Significant",
+    "reginfo_url": null,
+    "in_agenda": false,
+    "at_oira": true,
+    "oira_received": "2026-12-29",
+    "oira_days": 2,
+    "oira_rrid": "1642213",
+    "oira_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1642213",
+    "docket_id": null,
+    "docket_url": null,
+    "documents": null,
+    "comment_count": null,
+    "comment_start_date": null,
+    "comment_end_date": null,
+    "fr_proposed_url": null,
+    "fr_proposed_date": null,
+    "fr_final_url": null,
+    "fr_final_date": null,
+    "economic_analysis": {
+      "state": "unknown",
+      "label": null,
+      "ria_title": null,
+      "ria_url": null,
+      "needs_llm": false
+    },
+    "meetings": {
+      "count": 0,
+      "recent_count": 0,
+      "last_date": null,
+      "outside_orgs": [],
+      "outside_org_count": 0,
+      "industry_orgs": [],
+      "public_interest_orgs": [],
+      "other_orgs": [],
+      "has_more_unscraped": false
+    }
+  },
+  {
     "rin": "1093-AA31",
     "title": "Rule 1093-AA31 (at OIRA, not in current agenda)",
     "abstract": null,
@@ -235664,12 +235759,12 @@
     "oira_days": null,
     "oira_rrid": null,
     "oira_url": null,
-    "docket_id": null,
-    "docket_url": null,
+    "docket_id": "EBSA-2026-0562",
+    "docket_url": "https://www.regulations.gov/docket/EBSA-2026-0562",
     "documents": [],
-    "comment_count": null,
-    "comment_start_date": null,
-    "comment_end_date": null,
+    "comment_count": 2,
+    "comment_start_date": "2026-12-23",
+    "comment_end_date": "2027-02-23",
     "fr_proposed_url": null,
     "fr_proposed_date": null,
     "fr_final_url": null,
@@ -237604,8 +237699,8 @@
     "comment_end_date": "2026-10-20",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/08/18/2026-16796/genius-act-regulations-on-payment-stablecoin-issuance-offer-and-sale",
     "fr_proposed_date": "2026-08-18",
-    "fr_final_url": null,
-    "fr_final_date": null,
+    "fr_final_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26548/genius-act-broad-based-principles-for-determining-whether-a-state-level-regulatory-regime-is",
+    "fr_final_date": "2026-12-30",
     "economic_analysis": {
       "state": "available",
       "label": "Economic analysis available",
@@ -238098,7 +238193,7 @@
     "docket_id": "FINCEN-2026-0298",
     "docket_url": "https://www.regulations.gov/docket/FINCEN-2026-0298",
     "documents": [],
-    "comment_count": 48,
+    "comment_count": 50,
     "comment_start_date": "2026-11-19",
     "comment_end_date": "2027-01-20",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/11/19/2026-23614/customer-due-diligence-requirements-for-covered-financial-institutions",
@@ -242656,8 +242751,8 @@
     "comment_end_date": null,
     "fr_proposed_url": null,
     "fr_proposed_date": null,
-    "fr_final_url": null,
-    "fr_final_date": null,
+    "fr_final_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26615/limitation-on-deduction-for-business-interest-expense",
+    "fr_final_date": "2026-12-31",
     "economic_analysis": {
       "state": "unknown",
       "label": null,
@@ -242875,7 +242970,7 @@
     "oira_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1641965",
     "docket_id": null,
     "docket_url": null,
-    "documents": null,
+    "documents": [],
     "comment_count": null,
     "comment_start_date": null,
     "comment_end_date": null,
@@ -242988,7 +243083,7 @@
     "docket_id": "DHS-2024-0010",
     "docket_url": "https://www.regulations.gov/docket/DHS-2024-0010",
     "documents": [],
-    "comment_count": 17,
+    "comment_count": 106,
     "comment_start_date": "2026-11-19",
     "comment_end_date": "2027-01-20",
     "fr_proposed_url": null,
@@ -245290,7 +245385,7 @@
     "docket_id": "USCBP-2026-1058",
     "docket_url": "https://www.regulations.gov/docket/USCBP-2026-1058",
     "documents": [],
-    "comment_count": 191,
+    "comment_count": 194,
     "comment_start_date": "2026-09-01",
     "comment_end_date": "2027-01-16",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/11/27/2026-24149/heightened-import-disclosures-for-supply-chain-visibility-extension-of-comment-period",
@@ -245324,7 +245419,7 @@
     "docket_id": "USCBP-2026-1387",
     "docket_url": "https://www.regulations.gov/docket/USCBP-2026-1387",
     "documents": [],
-    "comment_count": 147,
+    "comment_count": 153,
     "comment_start_date": "2026-11-05",
     "comment_end_date": "2027-01-06",
     "fr_proposed_url": null,
@@ -245677,8 +245772,8 @@
     "comment_count": null,
     "comment_start_date": null,
     "comment_end_date": null,
-    "fr_proposed_url": null,
-    "fr_proposed_date": null,
+    "fr_proposed_url": "https://www.federalregister.gov/documents/2026/12/29/2026-26453/securing-the-united-states-bulk-power-system",
+    "fr_proposed_date": "2026-12-29",
     "fr_final_url": null,
     "fr_final_date": null,
     "economic_analysis": {
@@ -251377,7 +251472,7 @@
         "documentId": "EPA-HQ-OLEM-2026-2773-0003"
       }
     ],
-    "comment_count": 7,
+    "comment_count": 8,
     "comment_start_date": "2026-11-27",
     "comment_end_date": "2027-01-27",
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/11/27/2026-24080/reducing-complexity-in-management-of-leather-waste",
@@ -261851,7 +261946,7 @@
   },
   {
     "rin": "2120-AM52",
-    "title": "Extension of the Prohibition Against Certain Flights in the Territory and Airspace of Somalia",
+    "title": "Rule 2120-AM52 (at OIRA, not in current agenda)",
     "abstract": null,
     "parent_agency_name": "Department of Transportation",
     "agency_name": "Federal Aviation Administration",
@@ -261859,11 +261954,11 @@
     "priority": "Significant",
     "reginfo_url": null,
     "in_agenda": false,
-    "at_oira": true,
-    "oira_received": "2026-12-18",
-    "oira_days": 13,
-    "oira_rrid": "1638413",
-    "oira_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1638413",
+    "at_oira": false,
+    "oira_received": null,
+    "oira_days": null,
+    "oira_rrid": null,
+    "oira_url": null,
     "docket_id": null,
     "docket_url": null,
     "documents": [],
@@ -261881,17 +261976,7 @@
       "ria_url": null,
       "needs_llm": false
     },
-    "meetings": {
-      "count": 0,
-      "recent_count": 0,
-      "last_date": null,
-      "outside_orgs": [],
-      "outside_org_count": 0,
-      "industry_orgs": [],
-      "public_interest_orgs": [],
-      "other_orgs": [],
-      "has_more_unscraped": false
-    }
+    "meetings": null
   },
   {
     "rin": "2125-AF87",
@@ -265664,8 +265749,8 @@
     "comment_end_date": null,
     "fr_proposed_url": "https://www.federalregister.gov/documents/2026/04/24/2026-08081/pipeline-safety-adjust-annual-report-deadlines",
     "fr_proposed_date": "2026-04-24",
-    "fr_final_url": "https://www.federalregister.gov/documents/2025/10/02/2025-19321/pipeline-safety-adjust-annual-report-filing-timelines",
-    "fr_final_date": "2025-10-02",
+    "fr_final_url": "https://www.federalregister.gov/documents/2026/12/29/2026-26384/pipeline-safety-adjust-annual-report-deadlines",
+    "fr_final_date": "2026-12-29",
     "economic_analysis": {
       "state": "unknown",
       "label": null,
@@ -271486,8 +271571,8 @@
     "comment_count": null,
     "comment_start_date": null,
     "comment_end_date": null,
-    "fr_proposed_url": "https://www.federalregister.gov/documents/2025/03/14/2025-04088/unsafe-and-unsound-banking-practices-brokered-deposits-restrictions-guidelines-establishing",
-    "fr_proposed_date": "2025-03-14",
+    "fr_proposed_url": null,
+    "fr_proposed_date": null,
     "fr_final_url": null,
     "fr_final_date": null,
     "economic_analysis": {
@@ -271520,8 +271605,8 @@
     "comment_count": null,
     "comment_start_date": null,
     "comment_end_date": null,
-    "fr_proposed_url": "https://www.federalregister.gov/documents/2025/03/14/2025-04088/unsafe-and-unsound-banking-practices-brokered-deposits-restrictions-guidelines-establishing",
-    "fr_proposed_date": "2025-03-14",
+    "fr_proposed_url": null,
+    "fr_proposed_date": null,
     "fr_final_url": null,
     "fr_final_date": null,
     "economic_analysis": {
@@ -271554,8 +271639,8 @@
     "comment_count": null,
     "comment_start_date": null,
     "comment_end_date": null,
-    "fr_proposed_url": "https://www.federalregister.gov/documents/2025/03/14/2025-04088/unsafe-and-unsound-banking-practices-brokered-deposits-restrictions-guidelines-establishing",
-    "fr_proposed_date": "2025-03-14",
+    "fr_proposed_url": null,
+    "fr_proposed_date": null,
     "fr_final_url": null,
     "fr_final_date": null,
     "economic_analysis": {
@@ -271588,8 +271673,8 @@
     "comment_count": null,
     "comment_start_date": null,
     "comment_end_date": null,
-    "fr_proposed_url": "https://www.federalregister.gov/documents/2026/09/22/2026-19308/merger-transactions",
-    "fr_proposed_date": "2026-09-22",
+    "fr_proposed_url": null,
+    "fr_proposed_date": null,
     "fr_final_url": null,
     "fr_final_date": null,
     "economic_analysis": {
@@ -274939,7 +275024,7 @@
   },
   {
     "rin": "3150-ZA35",
-    "title": "Civilian Maritime Nuclear Licensing Considerations",
+    "title": "Rule 3150-ZA35 (at OIRA, not in current agenda)",
     "abstract": null,
     "parent_agency_name": "",
     "agency_name": "Nuclear Regulatory Commission",
@@ -274947,11 +275032,11 @@
     "priority": "Significant",
     "reginfo_url": null,
     "in_agenda": false,
-    "at_oira": true,
-    "oira_received": "2026-11-19",
-    "oira_days": 42,
-    "oira_rrid": "1607265",
-    "oira_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1607265",
+    "at_oira": false,
+    "oira_received": null,
+    "oira_days": null,
+    "oira_rrid": null,
+    "oira_url": null,
     "docket_id": null,
     "docket_url": null,
     "documents": [],
@@ -274969,17 +275054,7 @@
       "ria_url": null,
       "needs_llm": false
     },
-    "meetings": {
-      "count": 0,
-      "recent_count": 0,
-      "last_date": null,
-      "outside_orgs": [],
-      "outside_org_count": 0,
-      "industry_orgs": [],
-      "public_interest_orgs": [],
-      "other_orgs": [],
-      "has_more_unscraped": false
-    }
+    "meetings": null
   },
   {
     "rin": "3150-ZA36",

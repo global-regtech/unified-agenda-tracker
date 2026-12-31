@@ -6,7 +6,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:20:53.608034+00:00"
+      "scraped_at": "2026-12-31T20:07:35.561488+00:00"
     },
     "0938-AV92": {
       "rin": "0938-AV92",
@@ -82,7 +82,7 @@
         }
       ],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:20:55.469112+00:00"
+      "scraped_at": "2026-12-31T20:07:37.409879+00:00"
     },
     "1875-AA18": {
       "rin": "1875-AA18",
@@ -90,15 +90,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:17:39.590636+00:00"
-    },
-    "3150-AL53": {
-      "rin": "3150-AL53",
-      "meeting_count": 0,
-      "last_meeting_date": null,
-      "meetings": [],
-      "has_more": false,
-      "scraped_at": "2026-12-29T20:18:12.852437+00:00"
+      "scraped_at": "2026-12-31T20:04:30.645015+00:00"
     },
     "0938-AV70": {
       "rin": "0938-AV70",
@@ -229,7 +221,7 @@
         }
       ],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:20:57.315043+00:00"
+      "scraped_at": "2026-12-31T20:07:39.259481+00:00"
     },
     "2900-AR75": {
       "rin": "2900-AR75",
@@ -389,7 +381,7 @@
         }
       ],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:20:59.161479+00:00"
+      "scraped_at": "2026-12-31T20:07:41.107354+00:00"
     },
     "1651-AB63": {
       "rin": "1651-AB63",
@@ -397,7 +389,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:21:01.006513+00:00"
+      "scraped_at": "2026-12-31T20:07:42.954420+00:00"
     },
     "0910-ZC82": {
       "rin": "0910-ZC82",
@@ -1016,7 +1008,7 @@
         }
       ],
       "has_more": true,
-      "scraped_at": "2026-12-29T20:21:02.858219+00:00"
+      "scraped_at": "2026-12-31T20:07:44.807104+00:00"
     },
     "2125-ZA33": {
       "rin": "2125-ZA33",
@@ -1203,7 +1195,7 @@
         }
       ],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:21:04.706427+00:00"
+      "scraped_at": "2026-12-31T20:07:46.659563+00:00"
     },
     "3060-AM01": {
       "rin": "3060-AM01",
@@ -1418,7 +1410,7 @@
         }
       ],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:21:06.553265+00:00"
+      "scraped_at": "2026-12-31T20:07:48.507131+00:00"
     },
     "3245-AI66": {
       "rin": "3245-AI66",
@@ -1836,7 +1828,7 @@
         }
       ],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:21:08.399693+00:00"
+      "scraped_at": "2026-12-31T20:07:50.356726+00:00"
     },
     "0970-AD34": {
       "rin": "0970-AD34",
@@ -2248,7 +2240,7 @@
         }
       ],
       "has_more": true,
-      "scraped_at": "2026-12-29T20:21:10.252083+00:00"
+      "scraped_at": "2026-12-31T20:07:52.211676+00:00"
     },
     "1904-AF72": {
       "rin": "1904-AF72",
@@ -2470,7 +2462,7 @@
         }
       ],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:16:23.836461+00:00"
+      "scraped_at": "2026-12-31T20:03:14.818985+00:00"
     },
     "2070-AL33": {
       "rin": "2070-AL33",
@@ -2478,7 +2470,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:21:12.097542+00:00"
+      "scraped_at": "2026-12-31T20:07:54.061170+00:00"
     },
     "1545-BQ82": {
       "rin": "1545-BQ82",
@@ -2486,7 +2478,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:21:13.963838+00:00"
+      "scraped_at": "2026-12-31T20:07:55.907501+00:00"
     },
     "0960-AI94": {
       "rin": "0960-AI94",
@@ -2494,7 +2486,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:21:15.810175+00:00"
+      "scraped_at": "2026-12-31T20:07:57.754358+00:00"
     },
     "2070-AL29": {
       "rin": "2070-AL29",
@@ -3036,7 +3028,7 @@
         }
       ],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:16:01.675013+00:00"
+      "scraped_at": "2026-12-31T20:02:54.481854+00:00"
     },
     "0945-ZA14": {
       "rin": "0945-ZA14",
@@ -3044,7 +3036,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:16:03.520336+00:00"
+      "scraped_at": "2026-12-31T20:02:56.327785+00:00"
     },
     "1205-AC24": {
       "rin": "1205-AC24",
@@ -3538,7 +3530,7 @@
         }
       ],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:16:07.216286+00:00"
+      "scraped_at": "2026-12-31T20:02:58.177254+00:00"
     },
     "1400-AE37": {
       "rin": "1400-AE37",
@@ -3546,7 +3538,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:16:05.366604+00:00"
+      "scraped_at": "2026-12-31T20:03:00.037137+00:00"
     },
     "3064-AG29": {
       "rin": "3064-AG29",
@@ -3554,7 +3546,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:16:09.061679+00:00"
+      "scraped_at": "2026-12-31T20:03:01.884476+00:00"
     },
     "3245-AI67": {
       "rin": "3245-AI67",
@@ -3562,7 +3554,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:16:10.906692+00:00"
+      "scraped_at": "2026-12-31T20:03:03.731305+00:00"
     },
     "0581-AE51": {
       "rin": "0581-AE51",
@@ -3570,7 +3562,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:16:12.752485+00:00"
+      "scraped_at": "2026-12-31T20:03:05.579786+00:00"
     },
     "0581-AE49": {
       "rin": "0581-AE49",
@@ -3578,7 +3570,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:16:14.600801+00:00"
+      "scraped_at": "2026-12-31T20:03:07.426561+00:00"
     },
     "1545-BR52": {
       "rin": "1545-BR52",
@@ -3586,7 +3578,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:16:16.448641+00:00"
+      "scraped_at": "2026-12-31T20:03:09.275334+00:00"
     },
     "3170-AB60": {
       "rin": "3170-AB60",
@@ -3594,7 +3586,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:16:18.294713+00:00"
+      "scraped_at": "2026-12-31T20:03:11.122326+00:00"
     },
     "3245-ZA17": {
       "rin": "3245-ZA17",
@@ -3602,15 +3594,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:16:20.141940+00:00"
-    },
-    "2120-AM52": {
-      "rin": "2120-AM52",
-      "meeting_count": 0,
-      "last_meeting_date": null,
-      "meetings": [],
-      "has_more": false,
-      "scraped_at": "2026-12-29T20:16:21.988574+00:00"
+      "scraped_at": "2026-12-31T20:03:12.968880+00:00"
     },
     "3150-AL36": {
       "rin": "3150-AL36",
@@ -3716,7 +3700,7 @@
         }
       ],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:16:25.691775+00:00"
+      "scraped_at": "2026-12-31T20:03:16.669732+00:00"
     },
     "0925-ZA35": {
       "rin": "0925-ZA35",
@@ -3724,7 +3708,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:16:27.537027+00:00"
+      "scraped_at": "2026-12-31T20:03:18.515883+00:00"
     },
     "2137-AF67": {
       "rin": "2137-AF67",
@@ -3732,7 +3716,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:16:29.383239+00:00"
+      "scraped_at": "2026-12-31T20:03:20.362605+00:00"
     },
     "2137-ZA13": {
       "rin": "2137-ZA13",
@@ -3740,7 +3724,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:16:31.227553+00:00"
+      "scraped_at": "2026-12-31T20:03:22.209617+00:00"
     },
     "1210-AC39": {
       "rin": "1210-AC39",
@@ -3748,7 +3732,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:16:33.074493+00:00"
+      "scraped_at": "2026-12-31T20:03:24.088129+00:00"
     },
     "0648-BO49": {
       "rin": "0648-BO49",
@@ -3756,7 +3740,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:16:34.919492+00:00"
+      "scraped_at": "2026-12-31T20:03:25.935765+00:00"
     },
     "0917-AA27": {
       "rin": "0917-AA27",
@@ -3764,7 +3748,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:16:36.783930+00:00"
+      "scraped_at": "2026-12-31T20:03:27.784017+00:00"
     },
     "0694-AK63": {
       "rin": "0694-AK63",
@@ -3772,7 +3756,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:16:38.629946+00:00"
+      "scraped_at": "2026-12-31T20:03:29.630744+00:00"
     },
     "3041-AE08": {
       "rin": "3041-AE08",
@@ -3780,7 +3764,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:16:40.474713+00:00"
+      "scraped_at": "2026-12-31T20:03:31.476256+00:00"
     },
     "0925-ZA34": {
       "rin": "0925-ZA34",
@@ -3788,7 +3772,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:16:42.321920+00:00"
+      "scraped_at": "2026-12-31T20:03:33.324781+00:00"
     },
     "1506-AB74": {
       "rin": "1506-AB74",
@@ -3796,7 +3780,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:16:44.171296+00:00"
+      "scraped_at": "2026-12-31T20:03:35.185636+00:00"
     },
     "1125-AB42": {
       "rin": "1125-AB42",
@@ -3804,7 +3788,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:16:46.016383+00:00"
+      "scraped_at": "2026-12-31T20:03:37.032313+00:00"
     },
     "2506-AC73": {
       "rin": "2506-AC73",
@@ -3812,7 +3796,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:16:47.861321+00:00"
+      "scraped_at": "2026-12-31T20:03:38.878960+00:00"
     },
     "3060-AL06": {
       "rin": "3060-AL06",
@@ -3820,7 +3804,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:16:49.711233+00:00"
+      "scraped_at": "2026-12-31T20:03:40.727048+00:00"
     },
     "1400-AG40": {
       "rin": "1400-AG40",
@@ -3828,7 +3812,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:16:51.556143+00:00"
+      "scraped_at": "2026-12-31T20:03:42.573908+00:00"
     },
     "2120-AM28": {
       "rin": "2120-AM28",
@@ -3836,7 +3820,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:16:53.402156+00:00"
+      "scraped_at": "2026-12-31T20:03:44.421249+00:00"
     },
     "2040-AG41": {
       "rin": "2040-AG41",
@@ -4191,7 +4175,7 @@
         }
       ],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:16:55.249474+00:00"
+      "scraped_at": "2026-12-31T20:03:46.270303+00:00"
     },
     "0910-ZE29": {
       "rin": "0910-ZE29",
@@ -4199,7 +4183,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:16:57.095917+00:00"
+      "scraped_at": "2026-12-31T20:03:48.116733+00:00"
     },
     "1105-AB86": {
       "rin": "1105-AB86",
@@ -4207,7 +4191,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:16:58.942143+00:00"
+      "scraped_at": "2026-12-31T20:03:49.966200+00:00"
     },
     "1557-AF63": {
       "rin": "1557-AF63",
@@ -4215,7 +4199,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:17:00.787773+00:00"
+      "scraped_at": "2026-12-31T20:03:51.812262+00:00"
     },
     "1545-BP17": {
       "rin": "1545-BP17",
@@ -4223,7 +4207,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:17:02.634193+00:00"
+      "scraped_at": "2026-12-31T20:03:53.658870+00:00"
     },
     "0938-AW27": {
       "rin": "0938-AW27",
@@ -4231,7 +4215,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:17:04.480196+00:00"
+      "scraped_at": "2026-12-31T20:03:55.505816+00:00"
     },
     "0970-AD32": {
       "rin": "0970-AD32",
@@ -4239,7 +4223,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:17:06.327791+00:00"
+      "scraped_at": "2026-12-31T20:03:57.353193+00:00"
     },
     "0970-AD31": {
       "rin": "0970-AD31",
@@ -4247,7 +4231,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:17:08.174403+00:00"
+      "scraped_at": "2026-12-31T20:03:59.199693+00:00"
     },
     "2120-AM14": {
       "rin": "2120-AM14",
@@ -4255,7 +4239,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:17:10.020077+00:00"
+      "scraped_at": "2026-12-31T20:04:01.046011+00:00"
     },
     "1090-ZA02": {
       "rin": "1090-ZA02",
@@ -4263,7 +4247,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:17:11.866995+00:00"
+      "scraped_at": "2026-12-31T20:04:02.893835+00:00"
     },
     "0910-ZE28": {
       "rin": "0910-ZE28",
@@ -4271,7 +4255,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:17:13.713785+00:00"
+      "scraped_at": "2026-12-31T20:04:04.740505+00:00"
     },
     "0991-ZA64": {
       "rin": "0991-ZA64",
@@ -4279,7 +4263,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:17:15.560019+00:00"
+      "scraped_at": "2026-12-31T20:04:06.591573+00:00"
     },
     "2130-AD73": {
       "rin": "2130-AD73",
@@ -4287,7 +4271,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:17:17.405541+00:00"
+      "scraped_at": "2026-12-31T20:04:08.438716+00:00"
     },
     "1004-ZB09": {
       "rin": "1004-ZB09",
@@ -4295,7 +4279,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:17:19.249764+00:00"
+      "scraped_at": "2026-12-31T20:04:10.314819+00:00"
     },
     "0925-ZA33": {
       "rin": "0925-ZA33",
@@ -4303,7 +4287,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:17:21.097927+00:00"
+      "scraped_at": "2026-12-31T20:04:12.161204+00:00"
     },
     "2140-AB72": {
       "rin": "2140-AB72",
@@ -4311,7 +4295,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:17:22.965752+00:00"
+      "scraped_at": "2026-12-31T20:04:14.008894+00:00"
     },
     "1615-ZB98": {
       "rin": "1615-ZB98",
@@ -4319,7 +4303,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:17:24.815405+00:00"
+      "scraped_at": "2026-12-31T20:04:15.854422+00:00"
     },
     "2137-AF31": {
       "rin": "2137-AF31",
@@ -4327,7 +4311,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:17:26.661537+00:00"
+      "scraped_at": "2026-12-31T20:04:17.700770+00:00"
     },
     "0910-ZE14": {
       "rin": "0910-ZE14",
@@ -4517,7 +4501,7 @@
         }
       ],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:17:28.507921+00:00"
+      "scraped_at": "2026-12-31T20:04:19.548556+00:00"
     },
     "1205-AC25": {
       "rin": "1205-AC25",
@@ -4525,7 +4509,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:17:30.354164+00:00"
+      "scraped_at": "2026-12-31T20:04:21.395624+00:00"
     },
     "3133-AG10": {
       "rin": "3133-AG10",
@@ -4533,7 +4517,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:17:32.200213+00:00"
+      "scraped_at": "2026-12-31T20:04:23.245821+00:00"
     },
     "0938-ZC10": {
       "rin": "0938-ZC10",
@@ -4541,7 +4525,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:17:34.046536+00:00"
+      "scraped_at": "2026-12-31T20:04:25.092498+00:00"
     },
     "2060-AW76": {
       "rin": "2060-AW76",
@@ -5206,7 +5190,7 @@
         }
       ],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:17:35.895265+00:00"
+      "scraped_at": "2026-12-31T20:04:26.943657+00:00"
     },
     "0596-AD76": {
       "rin": "0596-AD76",
@@ -5214,7 +5198,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:17:37.742771+00:00"
+      "scraped_at": "2026-12-31T20:04:28.790530+00:00"
     },
     "3150-ZA36": {
       "rin": "3150-ZA36",
@@ -5222,7 +5206,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:17:41.436561+00:00"
+      "scraped_at": "2026-12-31T20:04:32.502475+00:00"
     },
     "0607-AA76": {
       "rin": "0607-AA76",
@@ -5230,7 +5214,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:17:43.282424+00:00"
+      "scraped_at": "2026-12-31T20:04:34.347935+00:00"
     },
     "0607-AA75": {
       "rin": "0607-AA75",
@@ -5238,7 +5222,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:17:45.128131+00:00"
+      "scraped_at": "2026-12-31T20:04:36.194274+00:00"
     },
     "1125-AB28": {
       "rin": "1125-AB28",
@@ -5246,7 +5230,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:17:46.975366+00:00"
+      "scraped_at": "2026-12-31T20:04:38.040695+00:00"
     },
     "0970-AD33": {
       "rin": "0970-AD33",
@@ -5254,7 +5238,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:17:48.821545+00:00"
+      "scraped_at": "2026-12-31T20:04:39.888447+00:00"
     },
     "0648-BO31": {
       "rin": "0648-BO31",
@@ -5262,7 +5246,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:17:50.666909+00:00"
+      "scraped_at": "2026-12-31T20:04:41.734095+00:00"
     },
     "1004-ZB11": {
       "rin": "1004-ZB11",
@@ -5270,7 +5254,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:17:52.513019+00:00"
+      "scraped_at": "2026-12-31T20:04:43.579860+00:00"
     },
     "0925-ZA30": {
       "rin": "0925-ZA30",
@@ -5278,7 +5262,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:17:54.358405+00:00"
+      "scraped_at": "2026-12-31T20:04:45.426705+00:00"
     },
     "0970-AD10": {
       "rin": "0970-AD10",
@@ -5286,7 +5270,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:17:56.216458+00:00"
+      "scraped_at": "2026-12-31T20:04:47.273574+00:00"
     },
     "2040-AG10": {
       "rin": "2040-AG10",
@@ -5676,7 +5660,7 @@
         }
       ],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:17:58.063322+00:00"
+      "scraped_at": "2026-12-31T20:04:49.123144+00:00"
     },
     "1105-AB85": {
       "rin": "1105-AB85",
@@ -5684,7 +5668,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:17:59.909078+00:00"
+      "scraped_at": "2026-12-31T20:04:50.968971+00:00"
     },
     "0955-AA10": {
       "rin": "0955-AA10",
@@ -5692,7 +5676,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:18:01.755758+00:00"
+      "scraped_at": "2026-12-31T20:04:52.815205+00:00"
     },
     "0938-AW15": {
       "rin": "0938-AW15",
@@ -5700,7 +5684,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:18:03.601251+00:00"
+      "scraped_at": "2026-12-31T20:04:54.661053+00:00"
     },
     "2105-AF35": {
       "rin": "2105-AF35",
@@ -5806,7 +5790,7 @@
         }
       ],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:18:05.447702+00:00"
+      "scraped_at": "2026-12-31T20:04:56.538869+00:00"
     },
     "2590-AB23": {
       "rin": "2590-AB23",
@@ -5814,7 +5798,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:18:07.292805+00:00"
+      "scraped_at": "2026-12-31T20:04:58.385992+00:00"
     },
     "3060-AM59": {
       "rin": "3060-AM59",
@@ -5822,7 +5806,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:18:09.158860+00:00"
+      "scraped_at": "2026-12-31T20:05:00.232635+00:00"
     },
     "3060-AM58": {
       "rin": "3060-AM58",
@@ -5830,31 +5814,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:18:11.004865+00:00"
-    },
-    "1557-AF14": {
-      "rin": "1557-AF14",
-      "meeting_count": 0,
-      "last_meeting_date": null,
-      "meetings": [],
-      "has_more": false,
-      "scraped_at": "2026-12-29T20:18:14.697527+00:00"
-    },
-    "3133-AG08": {
-      "rin": "3133-AG08",
-      "meeting_count": 0,
-      "last_meeting_date": null,
-      "meetings": [],
-      "has_more": false,
-      "scraped_at": "2026-12-29T20:18:16.543672+00:00"
-    },
-    "3064-AF34": {
-      "rin": "3064-AF34",
-      "meeting_count": 0,
-      "last_meeting_date": null,
-      "meetings": [],
-      "has_more": false,
-      "scraped_at": "2026-12-29T20:18:18.390090+00:00"
+      "scraped_at": "2026-12-31T20:05:02.090275+00:00"
     },
     "0910-ZE11": {
       "rin": "0910-ZE11",
@@ -5862,7 +5822,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:18:20.237526+00:00"
+      "scraped_at": "2026-12-31T20:05:03.937816+00:00"
     },
     "0910-ZE09": {
       "rin": "0910-ZE09",
@@ -5870,7 +5830,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:18:22.082452+00:00"
+      "scraped_at": "2026-12-31T20:05:05.784227+00:00"
     },
     "0584-AF31": {
       "rin": "0584-AF31",
@@ -5878,7 +5838,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:18:23.928876+00:00"
+      "scraped_at": "2026-12-31T20:05:07.629664+00:00"
     },
     "2050-ZA20": {
       "rin": "2050-ZA20",
@@ -5886,7 +5846,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:18:25.774937+00:00"
+      "scraped_at": "2026-12-31T20:05:09.478734+00:00"
     },
     "1090-ZA03": {
       "rin": "1090-ZA03",
@@ -5894,7 +5854,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:18:27.620311+00:00"
+      "scraped_at": "2026-12-31T20:05:11.324200+00:00"
     },
     "9000-AO82": {
       "rin": "9000-AO82",
@@ -5902,7 +5862,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:18:29.467756+00:00"
+      "scraped_at": "2026-12-31T20:05:13.173101+00:00"
     },
     "9000-AO81": {
       "rin": "9000-AO81",
@@ -5910,7 +5870,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:18:31.314162+00:00"
+      "scraped_at": "2026-12-31T20:05:15.019688+00:00"
     },
     "9000-AO85": {
       "rin": "9000-AO85",
@@ -5918,7 +5878,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:18:33.160594+00:00"
+      "scraped_at": "2026-12-31T20:05:16.864623+00:00"
     },
     "9000-AO89": {
       "rin": "9000-AO89",
@@ -6018,7 +5978,7 @@
         }
       ],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:18:35.006798+00:00"
+      "scraped_at": "2026-12-31T20:05:18.712612+00:00"
     },
     "1018-ZA20": {
       "rin": "1018-ZA20",
@@ -6026,7 +5986,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:18:36.854794+00:00"
+      "scraped_at": "2026-12-31T20:05:20.562407+00:00"
     },
     "0583-AE02": {
       "rin": "0583-AE02",
@@ -6539,7 +6499,7 @@
         }
       ],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:18:38.702469+00:00"
+      "scraped_at": "2026-12-31T20:05:22.410919+00:00"
     },
     "3147-AA30": {
       "rin": "3147-AA30",
@@ -6547,7 +6507,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:18:40.548688+00:00"
+      "scraped_at": "2026-12-31T20:05:24.257174+00:00"
     },
     "1205-AC33": {
       "rin": "1205-AC33",
@@ -6555,7 +6515,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:18:42.394508+00:00"
+      "scraped_at": "2026-12-31T20:05:26.103346+00:00"
     },
     "3060-AL12": {
       "rin": "3060-AL12",
@@ -6563,7 +6523,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:18:44.240294+00:00"
+      "scraped_at": "2026-12-31T20:05:27.949330+00:00"
     },
     "3060-AM36": {
       "rin": "3060-AM36",
@@ -6571,15 +6531,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:18:46.088406+00:00"
-    },
-    "3150-ZA35": {
-      "rin": "3150-ZA35",
-      "meeting_count": 0,
-      "last_meeting_date": null,
-      "meetings": [],
-      "has_more": false,
-      "scraped_at": "2026-12-29T20:18:47.934165+00:00"
+      "scraped_at": "2026-12-31T20:05:29.797145+00:00"
     },
     "2050-AH52": {
       "rin": "2050-AH52",
@@ -6587,7 +6539,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:18:49.783060+00:00"
+      "scraped_at": "2026-12-31T20:05:31.643030+00:00"
     },
     "2060-AW91": {
       "rin": "2060-AW91",
@@ -6595,7 +6547,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:18:51.629105+00:00"
+      "scraped_at": "2026-12-31T20:05:33.490558+00:00"
     },
     "0906-AB34": {
       "rin": "0906-AB34",
@@ -6603,7 +6555,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:18:53.476845+00:00"
+      "scraped_at": "2026-12-31T20:05:35.337470+00:00"
     },
     "1400-AG29": {
       "rin": "1400-AG29",
@@ -6611,7 +6563,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:18:55.342702+00:00"
+      "scraped_at": "2026-12-31T20:05:37.185546+00:00"
     },
     "2060-AW45": {
       "rin": "2060-AW45",
@@ -6632,7 +6584,7 @@
         }
       ],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:18:57.187800+00:00"
+      "scraped_at": "2026-12-31T20:05:39.033754+00:00"
     },
     "0910-ZE08": {
       "rin": "0910-ZE08",
@@ -6640,7 +6592,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:18:59.034410+00:00"
+      "scraped_at": "2026-12-31T20:05:40.879692+00:00"
     },
     "1625-AD02": {
       "rin": "1625-AD02",
@@ -6648,7 +6600,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:19:00.880017+00:00"
+      "scraped_at": "2026-12-31T20:05:42.755269+00:00"
     },
     "3206-AO87": {
       "rin": "3206-AO87",
@@ -6656,7 +6608,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:19:02.727642+00:00"
+      "scraped_at": "2026-12-31T20:05:44.601750+00:00"
     },
     "1014-AA44": {
       "rin": "1014-AA44",
@@ -6664,7 +6616,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:19:04.572566+00:00"
+      "scraped_at": "2026-12-31T20:05:46.450244+00:00"
     },
     "1004-AF38": {
       "rin": "1004-AF38",
@@ -6672,7 +6624,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:19:06.418477+00:00"
+      "scraped_at": "2026-12-31T20:05:48.296661+00:00"
     },
     "1024-ZA05": {
       "rin": "1024-ZA05",
@@ -6680,7 +6632,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:19:08.263968+00:00"
+      "scraped_at": "2026-12-31T20:05:50.142576+00:00"
     },
     "1615-ZC12": {
       "rin": "1615-ZC12",
@@ -6688,7 +6640,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:19:10.112100+00:00"
+      "scraped_at": "2026-12-31T20:05:51.988135+00:00"
     },
     "1205-ZA02": {
       "rin": "1205-ZA02",
@@ -6696,7 +6648,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:19:11.957377+00:00"
+      "scraped_at": "2026-12-31T20:05:53.836975+00:00"
     },
     "2590-AB65": {
       "rin": "2590-AB65",
@@ -6704,7 +6656,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:19:13.803101+00:00"
+      "scraped_at": "2026-12-31T20:05:55.683099+00:00"
     },
     "0910-ZE05": {
       "rin": "0910-ZE05",
@@ -6798,7 +6750,7 @@
         }
       ],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:19:15.650663+00:00"
+      "scraped_at": "2026-12-31T20:05:57.531663+00:00"
     },
     "0584-AF21": {
       "rin": "0584-AF21",
@@ -6806,7 +6758,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:19:17.496757+00:00"
+      "scraped_at": "2026-12-31T20:05:59.378557+00:00"
     },
     "0790-AK98": {
       "rin": "0790-AK98",
@@ -6814,7 +6766,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:19:19.343725+00:00"
+      "scraped_at": "2026-12-31T20:06:01.223750+00:00"
     },
     "1190-ZA13": {
       "rin": "1190-ZA13",
@@ -6822,7 +6774,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:19:21.189334+00:00"
+      "scraped_at": "2026-12-31T20:06:03.084074+00:00"
     },
     "1904-AF36": {
       "rin": "1904-AF36",
@@ -6830,7 +6782,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:19:23.034851+00:00"
+      "scraped_at": "2026-12-31T20:06:04.930574+00:00"
     },
     "0790-AL85": {
       "rin": "0790-AL85",
@@ -6838,7 +6790,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:19:24.881753+00:00"
+      "scraped_at": "2026-12-31T20:06:06.776182+00:00"
     },
     "1006-ZA03": {
       "rin": "1006-ZA03",
@@ -6846,7 +6798,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:19:26.730141+00:00"
+      "scraped_at": "2026-12-31T20:06:08.622022+00:00"
     },
     "0583-AE01": {
       "rin": "0583-AE01",
@@ -7310,7 +7262,7 @@
         }
       ],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:19:28.589670+00:00"
+      "scraped_at": "2026-12-31T20:06:10.474892+00:00"
     },
     "3052-ZA06": {
       "rin": "3052-ZA06",
@@ -7318,7 +7270,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:19:30.434890+00:00"
+      "scraped_at": "2026-12-31T20:06:12.320599+00:00"
     },
     "1004-AF32": {
       "rin": "1004-AF32",
@@ -7326,7 +7278,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:19:32.280970+00:00"
+      "scraped_at": "2026-12-31T20:06:14.165953+00:00"
     },
     "1093-ZA01": {
       "rin": "1093-ZA01",
@@ -7334,7 +7286,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:19:34.127340+00:00"
+      "scraped_at": "2026-12-31T20:06:16.011974+00:00"
     },
     "3060-AM53": {
       "rin": "3060-AM53",
@@ -7342,7 +7294,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:19:35.974633+00:00"
+      "scraped_at": "2026-12-31T20:06:17.858422+00:00"
     },
     "3070-AA01": {
       "rin": "3070-AA01",
@@ -7350,7 +7302,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:19:37.820961+00:00"
+      "scraped_at": "2026-12-31T20:06:19.706949+00:00"
     },
     "1018-ZA18": {
       "rin": "1018-ZA18",
@@ -7358,7 +7310,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:19:39.666102+00:00"
+      "scraped_at": "2026-12-31T20:06:21.552595+00:00"
     },
     "3072-AD06": {
       "rin": "3072-AD06",
@@ -7366,7 +7318,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:19:41.532084+00:00"
+      "scraped_at": "2026-12-31T20:06:23.399574+00:00"
     },
     "2900-AS02": {
       "rin": "2900-AS02",
@@ -7374,7 +7326,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:19:43.380840+00:00"
+      "scraped_at": "2026-12-31T20:06:25.246112+00:00"
     },
     "0938-AW10": {
       "rin": "0938-AW10",
@@ -7382,7 +7334,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:19:45.228045+00:00"
+      "scraped_at": "2026-12-31T20:06:27.093730+00:00"
     },
     "0648-BN90": {
       "rin": "0648-BN90",
@@ -7390,7 +7342,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:19:47.074277+00:00"
+      "scraped_at": "2026-12-31T20:06:28.969247+00:00"
     },
     "1190-AA85": {
       "rin": "1190-AA85",
@@ -7398,7 +7350,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:19:48.919241+00:00"
+      "scraped_at": "2026-12-31T20:06:30.816394+00:00"
     },
     "3046-AB43": {
       "rin": "3046-AB43",
@@ -7406,7 +7358,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:19:50.765106+00:00"
+      "scraped_at": "2026-12-31T20:06:32.664087+00:00"
     },
     "2060-AX08": {
       "rin": "2060-AX08",
@@ -7883,7 +7835,7 @@
         }
       ],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:19:52.614526+00:00"
+      "scraped_at": "2026-12-31T20:06:34.514063+00:00"
     },
     "1010-AE27": {
       "rin": "1010-AE27",
@@ -7891,7 +7843,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:19:54.460529+00:00"
+      "scraped_at": "2026-12-31T20:06:36.362242+00:00"
     },
     "0625-AB33": {
       "rin": "0625-AB33",
@@ -7899,7 +7851,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:19:56.305638+00:00"
+      "scraped_at": "2026-12-31T20:06:38.207760+00:00"
     },
     "0648-BO21": {
       "rin": "0648-BO21",
@@ -7907,7 +7859,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:19:58.153684+00:00"
+      "scraped_at": "2026-12-31T20:06:40.057316+00:00"
     },
     "0925-ZA28": {
       "rin": "0925-ZA28",
@@ -7915,7 +7867,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:20:00.002061+00:00"
+      "scraped_at": "2026-12-31T20:06:41.904181+00:00"
     },
     "0938-AW00": {
       "rin": "0938-AW00",
@@ -7923,7 +7875,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:20:01.850011+00:00"
+      "scraped_at": "2026-12-31T20:06:43.752545+00:00"
     },
     "0581-AE52": {
       "rin": "0581-AE52",
@@ -7931,7 +7883,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:20:03.696051+00:00"
+      "scraped_at": "2026-12-31T20:06:45.599324+00:00"
     },
     "1670-AA04": {
       "rin": "1670-AA04",
@@ -8458,7 +8410,7 @@
         }
       ],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:20:05.545943+00:00"
+      "scraped_at": "2026-12-31T20:06:47.450214+00:00"
     },
     "1105-AB80": {
       "rin": "1105-AB80",
@@ -8632,7 +8584,7 @@
         }
       ],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:20:07.395465+00:00"
+      "scraped_at": "2026-12-31T20:06:49.298634+00:00"
     },
     "2060-AW72": {
       "rin": "2060-AW72",
@@ -9090,7 +9042,7 @@
         }
       ],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:20:09.244638+00:00"
+      "scraped_at": "2026-12-31T20:06:51.150039+00:00"
     },
     "3150-AL57": {
       "rin": "3150-AL57",
@@ -9098,7 +9050,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:20:11.090017+00:00"
+      "scraped_at": "2026-12-31T20:06:52.996476+00:00"
     },
     "0720-AB94": {
       "rin": "0720-AB94",
@@ -9106,7 +9058,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:20:12.935831+00:00"
+      "scraped_at": "2026-12-31T20:06:54.842308+00:00"
     },
     "1018-BJ06": {
       "rin": "1018-BJ06",
@@ -9164,7 +9116,7 @@
         }
       ],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:20:14.781682+00:00"
+      "scraped_at": "2026-12-31T20:06:56.690361+00:00"
     },
     "1903-AA20": {
       "rin": "1903-AA20",
@@ -9172,7 +9124,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:20:16.627994+00:00"
+      "scraped_at": "2026-12-31T20:06:58.535536+00:00"
     },
     "1400-AG18": {
       "rin": "1400-AG18",
@@ -9180,7 +9132,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:20:18.474027+00:00"
+      "scraped_at": "2026-12-31T20:07:00.383554+00:00"
     },
     "0910-AI42": {
       "rin": "0910-AI42",
@@ -9274,7 +9226,7 @@
         }
       ],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:20:20.320624+00:00"
+      "scraped_at": "2026-12-31T20:07:02.232984+00:00"
     },
     "0648-BN63": {
       "rin": "0648-BN63",
@@ -9362,7 +9314,7 @@
         }
       ],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:20:22.166818+00:00"
+      "scraped_at": "2026-12-31T20:07:04.083170+00:00"
     },
     "1615-AD00": {
       "rin": "1615-AD00",
@@ -9370,7 +9322,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:20:24.015338+00:00"
+      "scraped_at": "2026-12-31T20:07:05.930677+00:00"
     },
     "1004-AE83": {
       "rin": "1004-AE83",
@@ -9555,7 +9507,7 @@
         }
       ],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:20:25.862335+00:00"
+      "scraped_at": "2026-12-31T20:07:07.781198+00:00"
     },
     "2090-AA42": {
       "rin": "2090-AA42",
@@ -9563,7 +9515,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:20:27.728701+00:00"
+      "scraped_at": "2026-12-31T20:07:09.627561+00:00"
     },
     "0970-AD43": {
       "rin": "0970-AD43",
@@ -9571,7 +9523,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:20:29.574194+00:00"
+      "scraped_at": "2026-12-31T20:07:11.474110+00:00"
     },
     "0910-AI83": {
       "rin": "0910-AI83",
@@ -9579,7 +9531,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:20:31.421166+00:00"
+      "scraped_at": "2026-12-31T20:07:13.321026+00:00"
     },
     "3170-AB39": {
       "rin": "3170-AB39",
@@ -10135,7 +10087,7 @@
         }
       ],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:20:33.274823+00:00"
+      "scraped_at": "2026-12-31T20:07:15.204557+00:00"
     },
     "1105-AB70": {
       "rin": "1105-AB70",
@@ -10143,7 +10095,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:20:35.120566+00:00"
+      "scraped_at": "2026-12-31T20:07:17.051344+00:00"
     },
     "0960-AI92": {
       "rin": "0960-AI92",
@@ -10151,7 +10103,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:20:36.965926+00:00"
+      "scraped_at": "2026-12-31T20:07:18.897810+00:00"
     },
     "3010-AA10": {
       "rin": "3010-AA10",
@@ -10654,7 +10606,7 @@
         }
       ],
       "has_more": true,
-      "scraped_at": "2026-12-29T20:20:38.824546+00:00"
+      "scraped_at": "2026-12-31T20:07:20.754739+00:00"
     },
     "0651-AD89": {
       "rin": "0651-AD89",
@@ -11229,7 +11181,7 @@
         }
       ],
       "has_more": true,
-      "scraped_at": "2026-12-29T20:20:40.675224+00:00"
+      "scraped_at": "2026-12-31T20:07:22.612321+00:00"
     },
     "0648-BN79": {
       "rin": "0648-BN79",
@@ -11237,7 +11189,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:20:42.521709+00:00"
+      "scraped_at": "2026-12-31T20:07:24.459337+00:00"
     },
     "1018-BI75": {
       "rin": "1018-BI75",
@@ -11452,7 +11404,7 @@
         }
       ],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:20:44.368059+00:00"
+      "scraped_at": "2026-12-31T20:07:26.307197+00:00"
     },
     "3170-ZA54": {
       "rin": "3170-ZA54",
@@ -11460,7 +11412,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:20:46.214230+00:00"
+      "scraped_at": "2026-12-31T20:07:28.154024+00:00"
     },
     "0575-AC86": {
       "rin": "0575-AC86",
@@ -11560,7 +11512,7 @@
         }
       ],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:20:48.061108+00:00"
+      "scraped_at": "2026-12-31T20:07:30.004391+00:00"
     },
     "1010-AE38": {
       "rin": "1010-AE38",
@@ -11568,7 +11520,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:20:49.910672+00:00"
+      "scraped_at": "2026-12-31T20:07:31.863998+00:00"
     },
     "0938-AV74": {
       "rin": "0938-AV74",
@@ -12415,7 +12367,7 @@
         }
       ],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:20:51.762836+00:00"
+      "scraped_at": "2026-12-31T20:07:33.716073+00:00"
     },
     "1904-AF71": {
       "rin": "1904-AF71",
@@ -12423,7 +12375,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:15:48.508366+00:00"
+      "scraped_at": "2026-12-31T20:02:45.240592+00:00"
     },
     "1218-AD00": {
       "rin": "1218-AD00",
@@ -12431,7 +12383,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:15:50.354699+00:00"
+      "scraped_at": "2026-12-31T20:02:47.086769+00:00"
     },
     "1218-AD04": {
       "rin": "1218-AD04",
@@ -12439,7 +12391,7 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:15:52.200525+00:00"
+      "scraped_at": "2026-12-31T20:02:48.933694+00:00"
     },
     "0938-AV44": {
       "rin": "0938-AV44",
@@ -12708,7 +12660,7 @@
         }
       ],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:15:57.981435+00:00"
+      "scraped_at": "2026-12-31T20:02:50.784913+00:00"
     },
     "1557-AF65": {
       "rin": "1557-AF65",
@@ -12716,7 +12668,621 @@
       "last_meeting_date": null,
       "meetings": [],
       "has_more": false,
-      "scraped_at": "2026-12-29T20:15:59.827746+00:00"
+      "scraped_at": "2026-12-31T20:02:52.632234+00:00"
+    },
+    "2050-AH39": {
+      "rin": "2050-AH39",
+      "meeting_count": 7,
+      "last_meeting_date": "2026-03-31",
+      "meetings": [
+        {
+          "meeting_id": "1351674",
+          "date": "2026-03-31",
+          "time": "15:30",
+          "stage": "Proposed Rule Stage",
+          "type": "Completed",
+          "requestor_org": "American Cement Association",
+          "requestor_name": "Leah Pilconis",
+          "attendees": [
+            {
+              "name": "Rick Bohan",
+              "affiliation": "American Cement Association",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Curtis Lesslie",
+              "affiliation": "Amrize",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Mark Wenclawiak",
+              "affiliation": "Quikrete",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Kristin Stein",
+              "affiliation": "Quikrete",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Scott Nielson",
+              "affiliation": "Ash Grove",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Kathyrn Jost",
+              "affiliation": "Heidelberg Materials",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Brian Schmidt",
+              "affiliation": "American Cement Association",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Christine McCarthy",
+              "affiliation": "American Cement Association",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Leah Pilconis",
+              "affiliation": "American Cement Association",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "David Perkins",
+              "affiliation": "Heidelberg Materials",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Desirea Haggard",
+              "affiliation": "UNACEM North America",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Kathleen Vello",
+              "affiliation": "EPA",
+              "participation": "Teleconference",
+              "is_government": true
+            },
+            {
+              "name": "Laurel Celeste",
+              "affiliation": "EPA",
+              "participation": "Teleconference",
+              "is_government": true
+            },
+            {
+              "name": "Nathan Wittstruck",
+              "affiliation": "EPA",
+              "participation": "Teleconference",
+              "is_government": true
+            },
+            {
+              "name": "Taylor Holt",
+              "affiliation": "EPA",
+              "participation": "Teleconference",
+              "is_government": true
+            },
+            {
+              "name": "Frank Behan",
+              "affiliation": "EPA",
+              "participation": "Teleconference",
+              "is_government": true
+            },
+            {
+              "name": "Tiffany Crawford",
+              "affiliation": "OMB",
+              "participation": "Teleconference",
+              "is_government": true
+            },
+            {
+              "name": "Sean O\u2019Neill",
+              "affiliation": "American Cement Association",
+              "participation": "Teleconference",
+              "is_government": false
+            }
+          ],
+          "documents": [],
+          "fetched_at": "2026-12-31T20:02:28.554457+00:00"
+        },
+        {
+          "meeting_id": "1344173",
+          "date": "2026-03-26",
+          "time": "11:00",
+          "stage": "Proposed Rule Stage",
+          "type": "Completed",
+          "requestor_org": "Vistra Corp",
+          "requestor_name": "Susana Hildebrand",
+          "attendees": [
+            {
+              "name": "Daisy Gordon",
+              "affiliation": "Duke Energy",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "David Paulin",
+              "affiliation": "Talen Energy",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Michael Kafka",
+              "affiliation": "Duke Energy",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "David Mitchell",
+              "affiliation": "Vistra Corp",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Megan Toomey",
+              "affiliation": "Talen Energy",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Kayla Mcmurry",
+              "affiliation": "AEP",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Patii Hershey",
+              "affiliation": "LCRA",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Tom Oney",
+              "affiliation": "LCRA",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Vicky Sullivan",
+              "affiliation": "Duke Energy",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Susana Hildebrand",
+              "affiliation": "Vistra Corp",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Nathan Wittstruck",
+              "affiliation": "EPA",
+              "participation": "Teleconference",
+              "is_government": true
+            },
+            {
+              "name": "Taylor Holt",
+              "affiliation": "EPA",
+              "participation": "Teleconference",
+              "is_government": true
+            },
+            {
+              "name": "Frank Behan",
+              "affiliation": "EPA",
+              "participation": "Teleconference",
+              "is_government": true
+            },
+            {
+              "name": "Laurel Celeste",
+              "affiliation": "EPA",
+              "participation": "Teleconference",
+              "is_government": true
+            },
+            {
+              "name": "Tiffany Crawford",
+              "affiliation": "OMB",
+              "participation": "Teleconference",
+              "is_government": true
+            }
+          ],
+          "documents": [],
+          "fetched_at": "2026-12-31T20:02:30.413315+00:00"
+        },
+        {
+          "meeting_id": "1329873",
+          "date": "2026-03-11",
+          "time": "14:00",
+          "stage": "Proposed Rule Stage",
+          "type": "Completed",
+          "requestor_org": "NRECA",
+          "requestor_name": "Vlad Dorjets",
+          "attendees": [
+            {
+              "name": "Kathleen Vello",
+              "affiliation": "USEPA",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Laurel Celeste",
+              "affiliation": "USEPA",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Frank Behan",
+              "affiliation": "USEPA",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Taylor Holt",
+              "affiliation": "USEPA",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Tiffany Crawford",
+              "affiliation": "OMB",
+              "participation": "Teleconference",
+              "is_government": true
+            },
+            {
+              "name": "Jerry Purvis",
+              "affiliation": "East Kentucky Power Cooperative",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Blake Pinkerton",
+              "affiliation": "Associated Electric Co-Op",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Vlad Dorjets",
+              "affiliation": "NRECA",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Michelle Freeark",
+              "affiliation": "Arizona G&T Cooperatives",
+              "participation": "Teleconference",
+              "is_government": false
+            }
+          ],
+          "documents": [],
+          "fetched_at": "2026-12-31T20:02:32.271062+00:00"
+        },
+        {
+          "meeting_id": "1329575",
+          "date": "2026-03-09",
+          "time": "14:00",
+          "stage": "Proposed Rule Stage",
+          "type": "Completed",
+          "requestor_org": "Venable LLP",
+          "requestor_name": "Maggie Fawal",
+          "attendees": [
+            {
+              "name": "Carolyn Slaughter",
+              "affiliation": "American Public Power Association",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Maggie Fawal",
+              "affiliation": "NONE",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Vlad Dorjects",
+              "affiliation": "National Rural Electric Cooperative",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Daniel Chartier",
+              "affiliation": "Utility Solid Waste Activities Group",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Harold (JR) Register",
+              "affiliation": "Utility Solid Waste Activities Group",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Emma Bunin",
+              "affiliation": "Venable LLP",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Kathleen Vello",
+              "affiliation": "USEPA",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Laurel Celeste",
+              "affiliation": "USEPA",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Nathan Wittstruck",
+              "affiliation": "USEPA",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Taylor Holt",
+              "affiliation": "USEPA",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Frank Behan",
+              "affiliation": "USEPA",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Tiffany Crawford",
+              "affiliation": "OMB",
+              "participation": "Teleconference",
+              "is_government": true
+            }
+          ],
+          "documents": [],
+          "fetched_at": "2026-12-31T20:02:34.129064+00:00"
+        },
+        {
+          "meeting_id": "1324173",
+          "date": "2026-03-06",
+          "time": "14:00",
+          "stage": "Proposed Rule Stage",
+          "type": "Completed",
+          "requestor_org": "PPL Corporation",
+          "requestor_name": "Daniel O'Neill",
+          "attendees": [
+            {
+              "name": "Kathleen Vello",
+              "affiliation": "USEPA",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Laurel Celeste",
+              "affiliation": "USEPA",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Nathan Wittstruck",
+              "affiliation": "USEPA",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Tiffany Crawford",
+              "affiliation": "OMB",
+              "participation": "Teleconference",
+              "is_government": true
+            },
+            {
+              "name": "Mr. Philip Imber",
+              "affiliation": "PPL Corporation",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Mr. Kenneth Lynch",
+              "affiliation": "PPL Corporation",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Mr. Daniel O'Neill",
+              "affiliation": "SELF",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Ms. Rebecca Cash",
+              "affiliation": "PPL Corporation",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Mr. Paul Puckett",
+              "affiliation": "PPL Corporation",
+              "participation": "Teleconference",
+              "is_government": false
+            }
+          ],
+          "documents": [],
+          "fetched_at": "2026-12-31T20:02:35.984683+00:00"
+        },
+        {
+          "meeting_id": "1309123",
+          "date": "2026-03-06",
+          "time": "13:30",
+          "stage": "Proposed Rule Stage",
+          "type": "Completed",
+          "requestor_org": "John Ward Inc",
+          "requestor_name": "John Ward",
+          "attendees": [
+            {
+              "name": "Documents: List of Documents ACAA OIRA Legacy-CCRMU 03062026 ACAA Harvesting White Paper",
+              "affiliation": "FINAL 12-22-25",
+              "participation": "",
+              "is_government": false
+            },
+            {
+              "name": "ACAA Harvesting White Paper",
+              "affiliation": "FINAL 12-22-25",
+              "participation": "",
+              "is_government": false
+            },
+            {
+              "name": "Kathleen Vello",
+              "affiliation": "USEPA",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Laurel Celeste",
+              "affiliation": "USEPA",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Nathan Wittstruck",
+              "affiliation": "USEPA",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Taylor Holt",
+              "affiliation": "USEPA",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Jessica Young",
+              "affiliation": "USEPA",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Alan Sasso",
+              "affiliation": "OMB",
+              "participation": "Teleconference",
+              "is_government": true
+            },
+            {
+              "name": "Tiffany Crawford",
+              "affiliation": "OMB",
+              "participation": "Teleconference",
+              "is_government": true
+            },
+            {
+              "name": "John Ward",
+              "affiliation": "Government Relations Committee Chairman",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Thomas Adams",
+              "affiliation": "Executive Director",
+              "participation": "Teleconference",
+              "is_government": false
+            }
+          ],
+          "documents": [],
+          "fetched_at": "2026-12-31T20:02:37.839709+00:00"
+        },
+        {
+          "meeting_id": "1304023",
+          "date": "2026-03-03",
+          "time": "14:30",
+          "stage": "Proposed Rule Stage",
+          "type": "Completed",
+          "requestor_org": "Talen Energy",
+          "requestor_name": "Megan Toomey",
+          "attendees": [
+            {
+              "name": "Laurel Celeste",
+              "affiliation": "USEPA",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Megan Toomey",
+              "affiliation": "Talen Energy",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Kathleen Vello",
+              "affiliation": "USEPA",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Nathan Wittstruck",
+              "affiliation": "USEPA",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Frank Behan",
+              "affiliation": "USEPA",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Taylor Holt",
+              "affiliation": "USEPA",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Tiffany Crawford",
+              "affiliation": "OMB",
+              "participation": "Teleconference",
+              "is_government": true
+            },
+            {
+              "name": "David Paulin",
+              "affiliation": "Talen Energy",
+              "participation": "Teleconference",
+              "is_government": false
+            },
+            {
+              "name": "Ben Wilburn",
+              "affiliation": "Talen Energy",
+              "participation": "Teleconference",
+              "is_government": false
+            }
+          ],
+          "documents": [],
+          "fetched_at": "2026-12-31T20:02:39.694083+00:00"
+        }
+      ],
+      "has_more": false,
+      "scraped_at": "2026-12-31T20:02:39.694114+00:00"
+    },
+    "1090-ZA04": {
+      "rin": "1090-ZA04",
+      "meeting_count": 0,
+      "last_meeting_date": null,
+      "meetings": [],
+      "has_more": false,
+      "scraped_at": "2026-12-31T20:02:41.542211+00:00"
+    },
+    "0910-ZE34": {
+      "rin": "0910-ZE34",
+      "meeting_count": 0,
+      "last_meeting_date": null,
+      "meetings": [],
+      "has_more": false,
+      "scraped_at": "2026-12-31T20:02:43.391507+00:00"
     }
   },
   "meetings_by_id": {
@@ -33909,7 +34475,596 @@
       ],
       "documents": [],
       "fetched_at": "2026-12-29T20:15:57.981398+00:00"
+    },
+    "1351674": {
+      "meeting_id": "1351674",
+      "date": "2026-03-31",
+      "time": "15:30",
+      "stage": "Proposed Rule Stage",
+      "type": "Completed",
+      "requestor_org": "American Cement Association",
+      "requestor_name": "Leah Pilconis",
+      "attendees": [
+        {
+          "name": "Rick Bohan",
+          "affiliation": "American Cement Association",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Curtis Lesslie",
+          "affiliation": "Amrize",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Mark Wenclawiak",
+          "affiliation": "Quikrete",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Kristin Stein",
+          "affiliation": "Quikrete",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Scott Nielson",
+          "affiliation": "Ash Grove",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Kathyrn Jost",
+          "affiliation": "Heidelberg Materials",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Brian Schmidt",
+          "affiliation": "American Cement Association",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Christine McCarthy",
+          "affiliation": "American Cement Association",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Leah Pilconis",
+          "affiliation": "American Cement Association",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "David Perkins",
+          "affiliation": "Heidelberg Materials",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Desirea Haggard",
+          "affiliation": "UNACEM North America",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Kathleen Vello",
+          "affiliation": "EPA",
+          "participation": "Teleconference",
+          "is_government": true
+        },
+        {
+          "name": "Laurel Celeste",
+          "affiliation": "EPA",
+          "participation": "Teleconference",
+          "is_government": true
+        },
+        {
+          "name": "Nathan Wittstruck",
+          "affiliation": "EPA",
+          "participation": "Teleconference",
+          "is_government": true
+        },
+        {
+          "name": "Taylor Holt",
+          "affiliation": "EPA",
+          "participation": "Teleconference",
+          "is_government": true
+        },
+        {
+          "name": "Frank Behan",
+          "affiliation": "EPA",
+          "participation": "Teleconference",
+          "is_government": true
+        },
+        {
+          "name": "Tiffany Crawford",
+          "affiliation": "OMB",
+          "participation": "Teleconference",
+          "is_government": true
+        },
+        {
+          "name": "Sean O\u2019Neill",
+          "affiliation": "American Cement Association",
+          "participation": "Teleconference",
+          "is_government": false
+        }
+      ],
+      "documents": [],
+      "fetched_at": "2026-12-31T20:02:28.554457+00:00"
+    },
+    "1344173": {
+      "meeting_id": "1344173",
+      "date": "2026-03-26",
+      "time": "11:00",
+      "stage": "Proposed Rule Stage",
+      "type": "Completed",
+      "requestor_org": "Vistra Corp",
+      "requestor_name": "Susana Hildebrand",
+      "attendees": [
+        {
+          "name": "Daisy Gordon",
+          "affiliation": "Duke Energy",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "David Paulin",
+          "affiliation": "Talen Energy",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Michael Kafka",
+          "affiliation": "Duke Energy",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "David Mitchell",
+          "affiliation": "Vistra Corp",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Megan Toomey",
+          "affiliation": "Talen Energy",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Kayla Mcmurry",
+          "affiliation": "AEP",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Patii Hershey",
+          "affiliation": "LCRA",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Tom Oney",
+          "affiliation": "LCRA",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Vicky Sullivan",
+          "affiliation": "Duke Energy",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Susana Hildebrand",
+          "affiliation": "Vistra Corp",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Nathan Wittstruck",
+          "affiliation": "EPA",
+          "participation": "Teleconference",
+          "is_government": true
+        },
+        {
+          "name": "Taylor Holt",
+          "affiliation": "EPA",
+          "participation": "Teleconference",
+          "is_government": true
+        },
+        {
+          "name": "Frank Behan",
+          "affiliation": "EPA",
+          "participation": "Teleconference",
+          "is_government": true
+        },
+        {
+          "name": "Laurel Celeste",
+          "affiliation": "EPA",
+          "participation": "Teleconference",
+          "is_government": true
+        },
+        {
+          "name": "Tiffany Crawford",
+          "affiliation": "OMB",
+          "participation": "Teleconference",
+          "is_government": true
+        }
+      ],
+      "documents": [],
+      "fetched_at": "2026-12-31T20:02:30.413315+00:00"
+    },
+    "1329873": {
+      "meeting_id": "1329873",
+      "date": "2026-03-11",
+      "time": "14:00",
+      "stage": "Proposed Rule Stage",
+      "type": "Completed",
+      "requestor_org": "NRECA",
+      "requestor_name": "Vlad Dorjets",
+      "attendees": [
+        {
+          "name": "Kathleen Vello",
+          "affiliation": "USEPA",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Laurel Celeste",
+          "affiliation": "USEPA",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Frank Behan",
+          "affiliation": "USEPA",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Taylor Holt",
+          "affiliation": "USEPA",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Tiffany Crawford",
+          "affiliation": "OMB",
+          "participation": "Teleconference",
+          "is_government": true
+        },
+        {
+          "name": "Jerry Purvis",
+          "affiliation": "East Kentucky Power Cooperative",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Blake Pinkerton",
+          "affiliation": "Associated Electric Co-Op",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Vlad Dorjets",
+          "affiliation": "NRECA",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Michelle Freeark",
+          "affiliation": "Arizona G&T Cooperatives",
+          "participation": "Teleconference",
+          "is_government": false
+        }
+      ],
+      "documents": [],
+      "fetched_at": "2026-12-31T20:02:32.271062+00:00"
+    },
+    "1329575": {
+      "meeting_id": "1329575",
+      "date": "2026-03-09",
+      "time": "14:00",
+      "stage": "Proposed Rule Stage",
+      "type": "Completed",
+      "requestor_org": "Venable LLP",
+      "requestor_name": "Maggie Fawal",
+      "attendees": [
+        {
+          "name": "Carolyn Slaughter",
+          "affiliation": "American Public Power Association",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Maggie Fawal",
+          "affiliation": "NONE",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Vlad Dorjects",
+          "affiliation": "National Rural Electric Cooperative",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Daniel Chartier",
+          "affiliation": "Utility Solid Waste Activities Group",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Harold (JR) Register",
+          "affiliation": "Utility Solid Waste Activities Group",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Emma Bunin",
+          "affiliation": "Venable LLP",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Kathleen Vello",
+          "affiliation": "USEPA",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Laurel Celeste",
+          "affiliation": "USEPA",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Nathan Wittstruck",
+          "affiliation": "USEPA",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Taylor Holt",
+          "affiliation": "USEPA",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Frank Behan",
+          "affiliation": "USEPA",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Tiffany Crawford",
+          "affiliation": "OMB",
+          "participation": "Teleconference",
+          "is_government": true
+        }
+      ],
+      "documents": [],
+      "fetched_at": "2026-12-31T20:02:34.129064+00:00"
+    },
+    "1324173": {
+      "meeting_id": "1324173",
+      "date": "2026-03-06",
+      "time": "14:00",
+      "stage": "Proposed Rule Stage",
+      "type": "Completed",
+      "requestor_org": "PPL Corporation",
+      "requestor_name": "Daniel O'Neill",
+      "attendees": [
+        {
+          "name": "Kathleen Vello",
+          "affiliation": "USEPA",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Laurel Celeste",
+          "affiliation": "USEPA",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Nathan Wittstruck",
+          "affiliation": "USEPA",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Tiffany Crawford",
+          "affiliation": "OMB",
+          "participation": "Teleconference",
+          "is_government": true
+        },
+        {
+          "name": "Mr. Philip Imber",
+          "affiliation": "PPL Corporation",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Mr. Kenneth Lynch",
+          "affiliation": "PPL Corporation",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Mr. Daniel O'Neill",
+          "affiliation": "SELF",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Ms. Rebecca Cash",
+          "affiliation": "PPL Corporation",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Mr. Paul Puckett",
+          "affiliation": "PPL Corporation",
+          "participation": "Teleconference",
+          "is_government": false
+        }
+      ],
+      "documents": [],
+      "fetched_at": "2026-12-31T20:02:35.984683+00:00"
+    },
+    "1309123": {
+      "meeting_id": "1309123",
+      "date": "2026-03-06",
+      "time": "13:30",
+      "stage": "Proposed Rule Stage",
+      "type": "Completed",
+      "requestor_org": "John Ward Inc",
+      "requestor_name": "John Ward",
+      "attendees": [
+        {
+          "name": "Documents: List of Documents ACAA OIRA Legacy-CCRMU 03062026 ACAA Harvesting White Paper",
+          "affiliation": "FINAL 12-22-25",
+          "participation": "",
+          "is_government": false
+        },
+        {
+          "name": "ACAA Harvesting White Paper",
+          "affiliation": "FINAL 12-22-25",
+          "participation": "",
+          "is_government": false
+        },
+        {
+          "name": "Kathleen Vello",
+          "affiliation": "USEPA",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Laurel Celeste",
+          "affiliation": "USEPA",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Nathan Wittstruck",
+          "affiliation": "USEPA",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Taylor Holt",
+          "affiliation": "USEPA",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Jessica Young",
+          "affiliation": "USEPA",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Alan Sasso",
+          "affiliation": "OMB",
+          "participation": "Teleconference",
+          "is_government": true
+        },
+        {
+          "name": "Tiffany Crawford",
+          "affiliation": "OMB",
+          "participation": "Teleconference",
+          "is_government": true
+        },
+        {
+          "name": "John Ward",
+          "affiliation": "Government Relations Committee Chairman",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Thomas Adams",
+          "affiliation": "Executive Director",
+          "participation": "Teleconference",
+          "is_government": false
+        }
+      ],
+      "documents": [],
+      "fetched_at": "2026-12-31T20:02:37.839709+00:00"
+    },
+    "1304023": {
+      "meeting_id": "1304023",
+      "date": "2026-03-03",
+      "time": "14:30",
+      "stage": "Proposed Rule Stage",
+      "type": "Completed",
+      "requestor_org": "Talen Energy",
+      "requestor_name": "Megan Toomey",
+      "attendees": [
+        {
+          "name": "Laurel Celeste",
+          "affiliation": "USEPA",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Megan Toomey",
+          "affiliation": "Talen Energy",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Kathleen Vello",
+          "affiliation": "USEPA",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Nathan Wittstruck",
+          "affiliation": "USEPA",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Frank Behan",
+          "affiliation": "USEPA",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Taylor Holt",
+          "affiliation": "USEPA",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Tiffany Crawford",
+          "affiliation": "OMB",
+          "participation": "Teleconference",
+          "is_government": true
+        },
+        {
+          "name": "David Paulin",
+          "affiliation": "Talen Energy",
+          "participation": "Teleconference",
+          "is_government": false
+        },
+        {
+          "name": "Ben Wilburn",
+          "affiliation": "Talen Energy",
+          "participation": "Teleconference",
+          "is_government": false
+        }
+      ],
+      "documents": [],
+      "fetched_at": "2026-12-31T20:02:39.694083+00:00"
     }
   },
-  "generated_at": "2026-12-29T20:21:17.310386+00:00"
+  "generated_at": "2026-12-31T20:07:59.254588+00:00"
 }

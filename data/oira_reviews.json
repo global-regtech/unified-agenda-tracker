@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-29T20:15:47Z",
-  "count": 176,
+  "generated_at": "2026-12-31T20:02:25Z",
+  "count": 173,
   "reviews": [
+    {
+      "rin": "2050-AH39",
+      "agency_code": "2050",
+      "agency": "EPA/OLEM",
+      "title": "Hazardous and Solid Waste Management System: Disposal of Coal Combustion Residuals from Electric Utilities; Legacy/ CCRMU Amendments",
+      "received_date": "2026-12-29",
+      "rrid": "1641967",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1641967"
+    },
+    {
+      "rin": "1090-ZA04",
+      "agency_code": "1090",
+      "agency": "DOI/ASPMB",
+      "title": "Federal Register Notice: Completion of Final Mississippi Restoration Plan 5 and Environmental Assessment",
+      "received_date": "2026-12-29",
+      "rrid": "1642213",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1642213"
+    },
+    {
+      "rin": "0910-ZE34",
+      "agency_code": "0910",
+      "agency": "HHS/FDA",
+      "title": "Submission of Patent Information for Listing in the Orange Book--Questions and Answers; Draft Guidance for Industry; Availability",
+      "received_date": "2026-12-29",
+      "rrid": "1642214",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1642214"
+    },
     {
       "rin": "1904-AF71",
       "agency_code": "1904",
@@ -66,15 +93,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1641963"
     },
     {
-      "rin": "1400-AE37",
-      "agency_code": "1400",
-      "agency": "STATE",
-      "title": "Passports: Procedures for Passport Couriers",
-      "received_date": "2026-12-23",
-      "rrid": "1638416",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1638416"
-    },
-    {
       "rin": "1205-AC24",
       "agency_code": "1205",
       "agency": "DOL/ETA",
@@ -82,6 +100,15 @@
       "received_date": "2026-12-23",
       "rrid": "1638414",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1638414"
+    },
+    {
+      "rin": "1400-AE37",
+      "agency_code": "1400",
+      "agency": "STATE",
+      "title": "Passports: Procedures for Passport Couriers",
+      "received_date": "2026-12-23",
+      "rrid": "1638416",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1638416"
     },
     {
       "rin": "3064-AG29",
@@ -145,15 +172,6 @@
       "received_date": "2026-12-21",
       "rrid": "1635913",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1635913"
-    },
-    {
-      "rin": "2120-AM52",
-      "agency_code": "2120",
-      "agency": "DOT/FAA",
-      "title": "Extension of the Prohibition Against Certain Flights in the Territory and Airspace of Somalia",
-      "received_date": "2026-12-18",
-      "rrid": "1638413",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1638413"
     },
     {
       "rin": "1904-AF72",
@@ -687,42 +705,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1612812"
     },
     {
-      "rin": "3150-AL53",
-      "agency_code": "3150",
-      "agency": "NRC",
-      "title": "Modernizing Security Requirements [NRC-2025-1303]",
-      "received_date": "2026-11-25",
-      "rrid": "1602667",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1602667"
-    },
-    {
-      "rin": "1557-AF14",
-      "agency_code": "1557",
-      "agency": "TREAS/OCC",
-      "title": "Anti-Money Laundering and Countering the Financing of Terrorism Program Requirements",
-      "received_date": "2026-11-25",
-      "rrid": "1610113",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1610113"
-    },
-    {
-      "rin": "3133-AG08",
-      "agency_code": "3133",
-      "agency": "NCUA",
-      "title": "Anti-Money Laundering and Countering the Financing of Terrorism Programs",
-      "received_date": "2026-11-25",
-      "rrid": "1612614",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1612614"
-    },
-    {
-      "rin": "3064-AF34",
-      "agency_code": "3064",
-      "agency": "FDIC",
-      "title": "Anti-Money Laundering and Countering the Financing of Terrorism Program Requirements",
-      "received_date": "2026-11-25",
-      "rrid": "1607673",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1607673"
-    },
-    {
       "rin": "0910-ZE11",
       "agency_code": "0910",
       "agency": "HHS/FDA",
@@ -856,15 +838,6 @@
       "received_date": "2026-11-20",
       "rrid": "1602270",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1602270"
-    },
-    {
-      "rin": "3150-ZA35",
-      "agency_code": "3150",
-      "agency": "NRC",
-      "title": "Civilian Maritime Nuclear Licensing Considerations",
-      "received_date": "2026-11-19",
-      "rrid": "1607265",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1607265"
     },
     {
       "rin": "2050-AH52",
