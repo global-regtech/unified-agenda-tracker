@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-31T20:02:25Z",
+  "generated_at": "2027-01-01T20:12:39Z",
   "count": 173,
   "reviews": [
+    {
+      "rin": "1685-AA52",
+      "agency_code": "1685",
+      "agency": "DHS/CUSTREV",
+      "title": "Phased Enforcement for Heightened Requirements for Foreign Importers of Record",
+      "received_date": "2026-12-31",
+      "rrid": "1642664",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1642664"
+    },
+    {
+      "rin": "1545-BS25",
+      "agency_code": "1545",
+      "agency": "TREAS/IRS",
+      "title": "Revising Certain Section 6033 Reporting Requirements",
+      "received_date": "2026-12-31",
+      "rrid": "1642662",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1642662"
+    },
     {
       "rin": "2050-AH39",
       "agency_code": "2050",
@@ -93,15 +111,6 @@
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1641963"
     },
     {
-      "rin": "1205-AC24",
-      "agency_code": "1205",
-      "agency": "DOL/ETA",
-      "title": "Adverse Effect Wage Rate Methodology for the Temporary Employment of H-2A Nonimmigrants in Non-Range Occupations in the United States",
-      "received_date": "2026-12-23",
-      "rrid": "1638414",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1638414"
-    },
-    {
       "rin": "1400-AE37",
       "agency_code": "1400",
       "agency": "STATE",
@@ -109,6 +118,15 @@
       "received_date": "2026-12-23",
       "rrid": "1638416",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1638416"
+    },
+    {
+      "rin": "1205-AC24",
+      "agency_code": "1205",
+      "agency": "DOL/ETA",
+      "title": "Adverse Effect Wage Rate Methodology for the Temporary Employment of H-2A Nonimmigrants in Non-Range Occupations in the United States",
+      "received_date": "2026-12-23",
+      "rrid": "1638414",
+      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1638414"
     },
     {
       "rin": "3064-AG29",
@@ -442,15 +460,6 @@
       "received_date": "2026-12-08",
       "rrid": "1623419",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1623419"
-    },
-    {
-      "rin": "1004-ZB09",
-      "agency_code": "1004",
-      "agency": "DOI/BLM",
-      "title": "Draft Resource Management Plan Amendment and Environmental Assessment for the Rock Springs Field Office, Wyoming",
-      "received_date": "2026-12-08",
-      "rrid": "1618413",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1618413"
     },
     {
       "rin": "0925-ZA33",
@@ -1324,15 +1333,6 @@
       "received_date": "2026-08-11",
       "rrid": "1497866",
       "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1497866"
-    },
-    {
-      "rin": "0970-AD43",
-      "agency_code": "0970",
-      "agency": "HHS/ACF",
-      "title": "Unaccompanied Alien Children Bureau Reunification of Certain Unaccompanied Alien Children with a Parent or Legal Guardian in a Country Other Than the United States",
-      "received_date": "2026-08-07",
-      "rrid": "1497863",
-      "detail_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1497863"
     },
     {
       "rin": "0910-AI83",
